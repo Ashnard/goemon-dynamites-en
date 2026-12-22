@@ -1,0 +1,375 @@
+@131
+{num13}
+
+{nl1}{num13}
+
+{nl1}{num13}{end}
+@132
+{c}Rogues' Gallery
+
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{var 04 d007 42}{cells 12}{num10}{end}
+@133
+-----{end}
+@134
+{num10}:{num13}{end}
+@135
+{num13}{end}
+@136
+{num13}
+{num13}{end}
+@137
+{num13}
+{num13}
+{num13}{end}
+@138
+{num13}
+{num13}
+{num13}
+{num13}{end}
+@139
+{num13}
+{num13}
+{num13}
+{num13}
+{num13}{end}
+@140
+{num13}
+{num13}
+{num13}
+{num13}
+{num13}
+{num13}{end}
+@141
+{num10}
+{end}
+@142
+{num10}
+{num10}
+{end}
+@143
+{num10}
+{num10}
+{num10}
+{end}
+@144
+{num10}
+{num10}
+{num10}
+{num10}
+{end}
+@145
+{num10}
+{num10}
+{num10}
+{num10}
+{num10}
+{end}
+@146
+{num10}
+{num10}
+{num10}
+{num10}
+{num10}
+{num10}
+{end}
+@147
+Lute: {end}
+@148
+Liara: {end}
+@149
+Well: {end}
+@150
+Met: {end}
+@151
+Stan: {end}
+@152
+Hugh: {end}
+@153
+Garai: {end}
+@154
+Graba: {end}
+@155
+Rugol: {end}
+@156
+Copea: {end}
+@157
+Lime: {end}
+@158
+Tohrth: {end}
+@159
+Vee: {end}
+@160
+Eeg: {end}
+@161
+New Game{end}
+@162
+Smoky Highway{end}
+@163
+Blazing Town{end}
+@164
+Snort Bridge{end}
+@165
+Pennyland{end}
+@166
+Mt. Snowhush{end}
+@167
+Shiver Village{end}
+@168
+Slip-n-Chill Hill{end}
+@169
+Chillyland{end}
+@170
+Glare Bros. Desert{end}
+@171
+Lonesome Woods{end}
+@172
+Dango Pass{end}
+@173
+Helter-Skelter Hill{end}
+@174
+Fake Hagure Town{end}
+@175
+Tunnel Road{end}
+@176
+Primeval Hagure{end}
+@177
+Road of Trials{end}
+@178
+Giddy-Up{end}
+@179
+Moooon Highway{end}
+@180
+Hopyonder City{end}
+@181
+Hopyonder Ruins{end}
+@182
+Star Dynamites{end}
+@183
+Not-a-Chance Stairs{end}
+@184
+Two Bosses Cave{end}
+@185
+Nyapon{end}
+@186
+Nyadon Blue{end}
+@187
+Nyadon Red{end}
+@188
+Nyadon Yellow{end}
+@189
+Cat Cannon{end}
+@190
+Catcopter{end}
+@191
+Nyaguard Yellow{end}
+@192
+Nyaguard Purple{end}
+@193
+Cat Ring{end}
+@194
+Nyamite{end}
+@195
+Nyappo Gunner{end}
+@196
+Katana Nyapon{end}
+@197
+Nyahover{end}
+@198
+Gun Catcopter{end}
+@199
+Lantern Kid{end}
+@200
+Dr. Lantern{end}
+@201
+Lady Lantern{end}
+@202
+Hyottoko Cannon{end}
+@203
+Coin Runner{end}
+@204
+Wimpy Wisp{end}
+@205
+Snownyan{end}
+@206
+Hockey Mask{end}
+@207
+Primarole{end}
+@208
+Hockey Striker{end}
+@209
+Flying Fish Fry{end}
+@210
+Flying Shrimp Fry{end}
+@211
+Ice Golem{end}
+@212
+Hell Ant Saburo{end}
+@213
+Hell Ant Jiro{end}
+@214
+Hell Ant Ichiro{end}
+@215
+Pyramidoh{end}
+@216
+Sky Pyramidoh{end}
+@217
+Fire Pyramidoh{end}
+@218
+Cat Scorpion{end}
+@219
+Mecha Monkey{end}
+@220
+Kinyako{end}
+@221
+Kicking Tengu{end}
+@222
+Cat Ball{end}
+@223
+Cat Swimmer{end}
+@224
+Typichi{end}
+@225
+Nyambow{end}
+@226
+Divebooo{end}
+@227
+Spynya{end}
+@228
+Owl Cat{end}
+@229
+Mecha Cop M-1{end}
+@230
+Townsman Tank T-2{end}
+@231
+Gyro Man H-3{end}
+@232
+Hagane P-4{end}
+@233
+Cat Missile{end}
+@234
+Nyappo Gunner Mk.2{end}
+@235
+Meowbat{end}
+@236
+Mognyan{end}
+@237
+Catranodon{end}
+@238
+Catrex{end}
+@239
+Catosaurus{end}
+@240
+Totem{end}
+@241
+Totem Top{end}
+@242
+Totem Body{end}
+@243
+Totem Bottom{end}
+@244
+Flying Cat{end}
+@245
+Nyakker{end}
+@246
+Neo Cat Cannon{end}
+@247
+Nyamper{end}
+@248
+Cat Shuriken{end}
+@249
+Screwy{end}
+@250
+Cat Minus{end}
+@251
+Cat Plus{end}
+@252
+Tank Alien{end}
+@253
+Space Frog{end}
+@254
+Squidcopter Alien{end}
+@255
+Space Mantis{end}
+@256
+V-Golem{end}
+@257
+Nyoro{end}
+@258
+Bunny Cannon{end}
+@259
+Karrotee{end}
+@260
+Bunny Ghost{end}
+@261
+Cat Trooper{end}
+@262
+Cat Saucer Purple{end}
+@263
+Cat Saucer Red{end}
+@264
+Cat Saucer Green{end}
+@265
+Cat Dancer Purple{end}
+@266
+Cat Dancer Red{end}
+@267
+Cat Dancer Green{end}
+@268
+Spin Cat Pink{end}
+@269
+Spin Cat Blue{end}
+@270
+Red Bomb{end}
+@271
+Blue Bomb{end}
+@272
+Cat Rider John{end}
+@273
+Cat Rider Johnny{end}
+@274
+Cat Dark{end}
+@275
+Smoochonaut{end}
+@276
+Jumbo Nyarmor X{end}
+@277
+Bullnyago G{end}
+@278
+Nyagal W{end}
+@279
+Locat V3{end}
+@280
+Dadan Dynamites ZX{end}
+@281
+Bell{end}
+@282
+Kettle{end}
+@283
+16 Tons{end}
+@284
+Urchicken{end}
+@285
+Mini-Nyago{end}
+@286
+Mini-Pon{end}
+@287
+Dried Squid{end}
+@288
+Saw{end}
+@289
+Daruma{end}
+@290
+Roof Tile{end}
+@291
+Shy Beetle{end}
+@292
+Anemic Beetle{end}
+@293
+Spikezack{end}
+@294
+Nyazzam{end}

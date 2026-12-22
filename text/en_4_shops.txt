@@ -1,0 +1,578 @@
+@295
+{clr}Storekeep: Howdy!
+What can I get y'all today?{wait}
+{end}
+@296
+{bb 06}{if 01 d09a 1 #297}{bb 07}{if 01 d09a 1 #298}{clr}<0c.08>Sorry, friend, but you ain't got the money...
+|Want somethin' else instead?
+(A: Yes  B: Leave){wait}
+{end}
+@297
+{clr}<0c.08>Hold on now, friend. You already got one of them!
+|Want somethin' else instead?
+(A: Yes  B: Leave){wait}
+{end}
+@298
+{clr}<0c.27>Much obliged to ya!
+|Y'all need anything else?
+(A: Yes  B: Leave){wait}
+{end}
+@299
+{clr}Storekeep: Well, hey there!
+What'll it be, then?{wait}
+{end}
+@300
+{bb 06}{if 01 d09a 1 #301}{bb 07}{if 01 d09a 1 #302}{clr}<0c.08>Oh gee, sorry, but that's not enough money, don'cha know.
+|Something else, then?
+(A: Yes  B: Leave){wait}
+{end}
+@301
+{clr}<0c.08>Oh, you've already got one of those there.
+|Something else, then?
+(A: Yes  B: Leave){wait}
+{end}
+@302
+{clr}<0c.27>Well, thanks a bunch!
+|Need anything else there?
+(A: Yes  B: Leave){wait}
+{end}
+@303
+Storekeep: Welcome, welcome!
+What would you like, sonny?{wait}
+{end}
+@304
+{bb 0e}{if 01 d09a 1 #307}{bb 06}{if 01 d09a 1 #305}{bb 07}{if 01 d09a 1 #306}{clr}<0c.08>Sorry, sonny, but you seem to be short on money.
+|Would you like something else?
+(A: Yes  B: Leave){wait}
+{end}
+@305
+{clr}<0c.08>It looks like you already have one of those, sonny.
+|Would you like something else?
+(A: Yes  B: Leave){wait}
+{end}
+@306
+{clr}<0c.27>Thank you kindly, sonny!
+|Do you need anything else?
+(A: Yes  B: Leave){wait}
+{end}
+@307
+{clr}<0c.08>Buying more of those won't get you any more lives, sonny.
+|Do you need anything else?
+(A: Yes  B: Leave){wait}
+{end}
+@308
+Storekeep: Welcome, ooga!
+What you want, ooga-ooga?{wait}
+{end}
+@309
+{bb 06}{if 01 d09a 1 #310}{bb 07}{if 01 d09a 1 #311}{clr}<0c.08>Oh no!
+You no have enough money, ooga!
+|You want other thing, ooga?
+(A: Yes  B: Leave){wait}
+{end}
+@310
+{clr}<0c.08>You already have that, ooga-ooga!
+|You want other thing, ooga?
+(A: Yes  B: Leave){wait}
+{end}
+@311
+{clr}<0c.27>Thank you berry much, ooga!
+|You want more, ooga-ooga?
+(A: Yes  B: Leave){wait}
+{end}
+@319
+Innkeeper: Howdy, y'all!
+|What can I do for ya today?
+{choice 02}{goto #320}Stay{goto #321}Leave{goto #322}Diary{choose}
+@320
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #325}{clr}<0c.27>Then right this way, and I'll show ya to your room!{wait}
+{bb 17}{end}
+@321
+{clr}<0c.03>Y'all come back now, ya hear?{wait}
+{end}
+@322
+{clr}<0c.03>Your old save'll be gone. Okay?
+{choice 02}{goto #323}Sure!{goto #326}No{choose}
+@323
+{clr}{bb 13}{if 01 d09a 1 #324}<0c.24>There, it's all saved up!{wait}
+{goto #326}
+@324
+{clr}<0c.08>Shoot, it wouldn't save...{wait}
+{goto #326}
+@325
+{clr}<0c.08>We ain't got rooms for under 60 ryo, so that won't do...{wait}
+{goto #326}
+@326
+{clr}Anything else I can do for ya?
+{choice 02}{goto #320}Stay{goto #321}Leave{goto #322}Diary{choose}
+@327
+Innkeeper: Well, hey there! Come on in!
+|What can I do for you, then?
+{choice 02}{goto #328}Stay{goto #329}Leave{goto #330}Diary{choose}
+@328
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #333}{clr}<0c.27>You betcha! I'll show you right to your room there!{wait}
+{bb 17}{end}
+@329
+{clr}<0c.03>Okey-doke, you come back soon!{wait}
+{end}
+@330
+{clr}<0c.03>Your old save'll go away. Okay?
+{choice 02}{goto #331}Sure!{goto #334}No{choose}
+@331
+{clr}{bb 13}{if 01 d09a 1 #332}<0c.24>There now, all saved for you!{wait}
+{goto #334}
+@332
+{clr}<0c.08>Oh, for Pete's sake, it didn't save...{wait}
+{goto #334}
+@333
+{clr}<0c.08>Oh gee, you need at least 60 ryo to stay here, don'cha know...{wait}
+{goto #334}
+@334
+{clr}Anything else you need there?
+{choice 02}{goto #328}Stay{goto #329}Leave{goto #330}Diary{choose}
+@335
+Innkeeper: Welcome!
+|What can I do for you today?
+{choice 02}{goto #336}Stay{goto #337}Leave{goto #338}Diary{choose}
+@336
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #341}{clr}<0c.27>Very good. Allow me to show you to your room.{wait}
+{bb 17}{end}
+@337
+{clr}<0c.03>We hope to see you again!{wait}
+{end}
+@338
+{clr}<0c.03>Overwrite your previous save?
+{choice 02}{goto #339}Yes{goto #342}No{choose}
+@339
+{clr}{bb 13}{if 01 d09a 1 #340}<0c.24>Your progress was saved!{wait}
+{goto #342}
+@340
+{clr}<0c.08>The save failed...{wait}
+{goto #342}
+@341
+{clr}<0c.08>Oh, my. I'm afraid we can't take anyone with less than 60 ryo...{wait}
+{goto #342}
+@342
+{clr}Anything else I can help with?
+{choice 02}{goto #336}Stay{goto #337}Leave{goto #338}Diary{choose}
+@343
+Innkeeper: Grk grk! Welcome!
+|What you need today, grk grk?
+{choice 02}{goto #344}Stay{goto #345}Leave{goto #346}Diary{choose}
+@344
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #349}{clr}<0c.27>Then me show you to room, heh heh heh, grk grk grk!{wait}
+{bb 17}{end}
+@345
+{clr}<0c.03>Then you come again, grk grk grk!{wait}
+{end}
+@346
+{clr}<0c.03>Old save go bye-bye, grk. Okay?
+{choice 02}{goto #347}Yes{goto #350}No{choose}
+@347
+{clr}{bb 13}{if 01 d09a 1 #348}<0c.24>Me save for you, grk grk!{wait}
+{goto #350}
+@348
+{clr}<0c.08>Save no work, grk grk...{wait}
+{goto #350}
+@349
+{clr}<0c.08>Graaagh~~~!
+You no have 60 ryo, grk!{wait}
+{goto #350}
+@350
+{clr}You need other thing, grk grk?
+{choice 02}{goto #344}Stay{goto #345}Leave{goto #346}Diary{choose}
+@351
+{win 02 01 ff}{c}☠ Plum Room ☠
+{T60}{end}
+@352
+{win 02 01 ff}{c}☆ Bamboo Room ☆
+{T60}{end}
+@353
+{win 02 01 ff}{c}♥ Pine Room ♥
+{T60}{end}
+@354
+{ifset 0020 #358}Fortune Teller: Hoonyaraka-hoooh!
+|Want your fortune for 25 ryo?
+{choice 02}{goto #355}Yes, please{goto #356}No, thanks{choose}
+@355
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #357}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Then I'll get right to it, y'all!
+|Fingyaaah! Honyaraka!
+Hoh-hoh-hoooy!
+|"When the snorting wind falls still, the way forward lies below!"
+|...And there ya have it!{wait}
+{end}
+@356
+{clr}<0c.03>Well then, bye-bye now!{wait}
+{end}
+@357
+{clr}<0c.08>No money, no fortune!!{wait}
+{end}
+@358
+Shooting Fortune Teller:
+BANG! BANG!
+|Go shooting for 30 ryo?
+{choice 02}{goto #359}Yae{goto #360}Sasuke{goto #356}No{choose}
+@359
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #357}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Well then, let's go
+WATERFALL SHOOTING!{wait}
+<0c.25><14.0b>{end}
+@360
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #357}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Well then, let's go
+SKY SHOOTING!{wait}
+<0c.25><14.0c>{end}
+@361
+{ifset 0020 #365}Fortune Teller: Buuuuurp!
+|Get thy fortune told for 25 ryo?
+{choice 02}{goto #362}Yes, please{goto #363}No, thanks{choose}
+@362
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #364}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Now then, I shall tell thy fortune!
+|Kitsune udon! Tempura soba!
+Spaghetti, and extra-large ramen!
+|Sluuurp! Sluuurp!
+SLURRRRRRP~~~!
+|"When thou slippest and slidest, a {dA}JUMP{dB} shall stop thee~~~!!"
+|...Thus it is foretold!{wait}
+{end}
+@363
+{clr}<0c.03>Then fare thee well!{wait}
+{end}
+@364
+{clr}<0c.08>Thou hast not the coin!
+Go and get thee a job!!{wait}
+{end}
+@365
+Shooting Fortune Teller:
+BOING! BOI-OI-OING!
+|Wouldst thou shoot for 30 ryo?
+{choice 02}{goto #366}Yae{goto #367}Sasuke{goto #363}No{choose}
+@366
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #364}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}WATERFALL SHOOTING,
+GOOOOOOOOOOOO!{wait}
+<0c.25><14.0b>{end}
+@367
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #364}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}SKY SHOOTING,
+GOOOOOOOOOOOO!{wait}
+<0c.25><14.0c>{end}
+@368
+{ifset 0020 #372}Fortune Teller: Ula-ula-ulaaa!
+|You want fortune, 25 ryo, ula?
+{choice 02}{goto #369}Yes, please{goto #370}No, thanks{choose}
+@369
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #371}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Ula, ula!
+Me tell fortune, ulaaa!
+|Ula, ula, ula, ula,
+ula, ula, ula, ula...
+|{blink<}Ulaaaaa~~~!{blink>}
+|"Hot magma kill you in one touch! You {dA}OUT{dB}! Watch step, ulaaa!!"
+|...That what it say, ula!{wait}
+{end}
+@370
+{clr}<0c.03>Then goodbye, ulaaa!{wait}
+{end}
+@371
+{clr}<0c.08>You no have money, ula!
+Ula, ula! Money, ula!!{wait}
+{end}
+@372
+Shooting Fortune Teller:
+Me shoot-ula! Shoot-ula!!
+|You shoot for 30 ryo, ula?
+{choice 02}{goto #373}Yae{goto #374}Sasuke{goto #370}No{choose}
+@373
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #371}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Ula! Ula!
+WATERFALL SHOOTING, ula!{wait}
+<0c.25><14.0b>{end}
+@374
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #371}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Ula! Ula!
+SKY SHOOTING, ula!{wait}
+<0c.25><14.0c>{end}
+@375
+{ifset 0020 #379}Fortune Teller: Hop-hop-hoppity!
+|A fortune for 25 ryo, all ears?
+{choice 02}{goto #376}Yes, please{goto #377}No, thanks{choose}
+@376
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #378}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Okay, let me have a listen, ears!
+|Ears, hop, ear-ear-ears,
+hop, ear-ear-ear-eaaars...
+|... ... ...
+|You're not a Bunnarian, so I can't get a clear reading, ears...
+|...But I'll give you a lucky tip instead, ears!
+|If you manage to beat Dynamites...
+|the fortune tellers all over will turn into a whole new kind of shop, ears!
+|...So I hear, ears!{wait}
+{end}
+@377
+{clr}<0c.03>Then bye-bye, eeears!{wait}
+{end}
+@378
+{clr}<0c.08>Why, you little...!
+You ain't got the cash, EARS!!{wait}
+{end}
+@379
+Shooting Fortune Teller:
+Ear shot! BANG BANG!
+|Go shooting for 30 ryo, ears?
+{choice 02}{goto #380}Yae{goto #381}Sasuke{goto #377}No{choose}
+@380
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #378}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Eeeears!
+WATERFALL SHOOTING, ears!{wait}
+<0c.25><14.0b>{end}
+@381
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #378}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Eeeears!
+SKY SHOOTING, ears!{wait}
+<0c.25><14.0c>{end}
+@382
+Library: Foes you have beaten are added to the gallery!{wait}
+{goto #383}
+@383
+{clr}View the [Rogues' Gallery]?
+{choice 02}{goto #384}Yes, please!{goto #385}No, thanks{choose}
+@384
+{clr}<0c.03>{bb 15}{end}
+@385
+{clr}<0c.03>Please come again ♥{wait}
+{end}
+@386
+Cook: Howdy, y'all!
+What're ya havin'?{wait}
+{end}
+@387
+{clr}{bb 16}{if 01 d09a 1 #388}<0c.0d>Much obliged to ya!
+{var 84 d095 300}{bb 01}{clr}Still hungry, are ya?
+(A: Yes  B: Leave){wait}
+{end}
+@388
+{clr}<0c.08>You ain't got enough money to eat that!{wait}
+{end}
+@389
+Cook: Well, hey there!
+What'll it be, then?{wait}
+{end}
+@390
+{clr}{bb 16}{if 01 d09a 1 #391}<0c.0d>Well, thanks a bunch there!
+{var 84 d095 300}{bb 01}{clr}Got room for some more?
+(A: Yes  B: Leave){wait}
+{end}
+@391
+{clr}<0c.08>Oh gee, you're a little short on money for that, don'cha know...{wait}
+{end}
+@392
+Cook: Welcome!
+May I take your order?{wait}
+{end}
+@393
+{clr}{bb 16}{if 01 d09a 1 #394}<0c.0d>Thank you very much!
+{var 84 d095 300}{bb 01}{clr}Would you like anything else?
+(A: Yes  B: Leave){wait}
+{end}
+@394
+{clr}<0c.08>I'm sorry, but you don't have enough money!{wait}
+{end}
+@395
+Cook: Welcome, bleep-bloop ♪
+What is your order?{wait}
+{end}
+@396
+{clr}{bb 16}{if 01 d09a 1 #397}<0c.0d>Was it yummy, bleep-pyoo ♪
+Thank you, pyoo-pyoo ♪♪
+{var 84 d095 300}{bb 01}{clr}Will you eat more, bleep-bloop?
+(A: Yes  B: Leave){wait}
+{end}
+@397
+{clr}<0c.08>No can do, pyoo ♪ You are short on money, pyoo-pyoo ♪{wait}
+{end}
+@398
+Teahouse: Our dango's the pride of the house! Which'll it be?{wait}
+{end}
+@399
+{clr}{bb 16}{if 01 d09a 1 #400}<0c.0d>Thanks a million!!
+{var 84 d095 300}{bb 01}{clr}Want some more dango?
+(A: Yes  B: Leave){wait}
+{end}
+@400
+{clr}<0c.08>Hey, you don't have the money for that!{wait}
+{end}
+@416
+Gamester: Boom, boom! Blow them fireworks sky-high, you should!{wait}
+{goto #417}
+@417
+{clr}Fireworks Kaboom: 10 ryo a go
+{choice 02}{goto #418}Play{goto #419}Don't{goto #420}Rules{choose}
+@418
+{var 84 d097 10}{bb 02}{if 01 d09a 1 #421}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.00>{end}
+@419
+{clr}<0c.03>When you're in the mood, come back you should!{wait}
+{end}
+@420
+{clr}<0c.03><14.05>{end}
+@421
+{clr}<0c.08>Whoops!
+More money, have you should!!{wait}
+{end}
+@422
+Gamester: Guess which way the spinning cat'll end up facing!{wait}
+{goto #423}
+@423
+{clr}Lucky Cat Twirl: 10 ryo a go
+{choice 02}{goto #424}Play{goto #425}Don't{goto #426}Rules{choose}
+@424
+{var 84 d097 10}{bb 02}{if 01 d09a 1 #427}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.02>{end}
+@425
+{clr}<0c.03>If you get the itch, come back and see me, topknot!{wait}
+{end}
+@426
+{clr}<0c.03><14.07>{end}
+@427
+{clr}<0c.08>Grrrrr!
+You don't have enough money!!{wait}
+{end}
+@428
+Gamester: Munch, munch! Y'all eat just as much as ya can!{wait}
+{goto #429}
+@429
+{clr}Wanko Soba Rush: 10 ryo a go
+{choice 02}{goto #430}Play{goto #431}Don't{goto #432}Rules{choose}
+@430
+{var 84 d097 10}{bb 02}{if 01 d09a 1 #433}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.01>{end}
+@431
+{clr}<0c.03>Y'all come on back when you're in the mood!{wait}
+{end}
+@432
+{clr}<0c.03><14.06>{end}
+@433
+{clr}<0c.08>What's this?
+You ain't got enough money!!{wait}
+{end}
+@434
+Gamester: Row that raft, row! And don't you go crashin' it!!{wait}
+{goto #435}
+@435
+{clr}Speedy Raft King: 10 ryo a go
+{choice 02}{goto #436}Play{goto #437}Don't{goto #438}Rules{choose}
+@436
+{var 84 d097 10}{bb 02}{if 01 d09a 1 #439}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.03>{end}
+@437
+{clr}<0c.03>When you're good and ready, get yourself back here!{wait}
+{end}
+@438
+{clr}<0c.03><14.08>{end}
+@439
+{clr}<0c.08>Nwoooooh!
+You ain't got the money!!{wait}
+{end}
+@440
+Gamester: Whoa, whoa! You there, that ain't the right move!{wait}
+{goto #441}
+@441
+{clr}Odd Dancer Out: 10 ryo a go
+{choice 02}{goto #442}Play{goto #443}Don't{goto #444}Rules{choose}
+@442
+{var 84 d097 10}{bb 02}{if 01 d09a 1 #445}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.04>{end}
+@443
+{clr}<0c.03>Swing by again if you're feelin' it, yeah?{wait}
+{end}
+@444
+{clr}<0c.03><14.09>{end}
+@445
+{clr}<0c.08>Hey, buddy!
+You're short on cash!!{wait}
+{end}
+@446
+Link Master: Battle a friend at the minigames by Game Link!{wait}
+{goto #447}
+@447
+{clr}Play a Game Link match?
+{choice 02}{goto #448}Play{goto #449}No, thanks{choose}
+@448
+{clr}{ifset 0021 #450}<0c.08>Hm? You haven't played any of the minigames yet!
+|You need to play one at least once before you can register it here!{wait}
+{end}
+@449
+{clr}<0c.03>Do come back when you're in the mood for a match!{wait}
+{end}
+@450
+{clr}<0c.03>Wait just a moment!
+<14.0a>{end}
+@451
+{clr}<0c.08>The [Game Link Cable] doesn't seem to be connected!{wait}
+{goto #447}
+@452
+{clr}<0c.08>That's a [Link Error]...{wait}
+{goto #447}
+@453
+{clr}<0c.08>Hm? You can't link up unless you both have the same minigame!{wait}
+{goto #447}
+@454
+Robo Master: Fight two giant clockwork robots in a row!{wait}
+{goto #455}
+@455
+{clr}Up for a challenge, robo?
+{choice 02}{goto #456}Let's go!{goto #457}No, thanks{choose}
+@456
+{clr}<0c.03>Then let the battle begin, robo!{wait}
+<0c.25><14.0d>{end}
+@457
+{clr}<0c.03>Come again, robo!!{wait}
+{end}
+@458
+{clr}Your technique is worthy of a true robomaniac, robo!{wait}
+{goto #455}
+@459
+{clr}<0c.08>What a feeble robo you are, robo...{wait}
+{goto #455}
+@460
+Lonely Boss: This is where you fight a single boss!{wait}
+{goto #461}
+@461
+{clr}Which [boss] will you fight?
+{choice 02}{goto #462}X{goto #463}G{goto #464}W{goto #465}Leave{choose}
+@462
+{noskip}<0c.03>{clr}From this point on...
+|your weapon and health will be reset to how they were at the start.
+|You will fight with no items and no extra lives!
+|Now, let the battle begin!{wait}
+<0c.25><14.0f>{end}
+@463
+{noskip}<0c.03>{clr}From this point on...
+|your weapon and health will be reset to how they were at the start.
+|You will fight with no items and no extra lives!
+|Now, let the battle begin!{wait}
+<0c.25><14.10>{end}
+@464
+{noskip}<0c.03>{clr}From this point on...
+|your weapon and health will be reset to how they were at the start.
+|You will fight with no items and no extra lives!
+|Now, let the battle begin!{wait}
+<0c.25><14.11>{end}
+@465
+{clr}<0c.03>Come again! I'll be waitin' for ya!!{wait}
+{end}
+@466
+{clr}Youngster!
+That was very great good!!{wait}
+{goto #461}
+@467
+{clr}<0c.08>Weak! Too weak by half!!
+You greenhorn!!!{wait}
+{goto #461}
+@468
+Triple Boss: This is where you fight three bosses!{wait}
+{goto #469}
+@469
+{clr}It's [three] battles in a row!
+{choice 02}{goto #470}Bring it on!{goto #471}No, thanks{choose}
+@470
+{noskip}<0c.03>{clr}From this point on...
+|your weapon and health will be reset to how they were at the start.
+|You will fight with no items and no extra lives!
+|Now, let the battle begin!{wait}
+<0c.25><14.0e>{end}
+@471
+{clr}<0c.03>Come back once you have steeled your heart!!{wait}
+{end}
+@472
+{clr}Now you're a true boss buddy!!{wait}
+{goto #469}
+@473
+{clr}<0c.08>You stink!!{wait}
+{goto #469}

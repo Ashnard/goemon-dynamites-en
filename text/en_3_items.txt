@@ -1,0 +1,66 @@
+@312
+{clr}☆Onigiri{r}70 ryo
+{end}
+@313
+{clr}☆Pickled Plum Onigiri{r}200 ryo
+{end}
+@314
+{clr}☆Straw Hat{r}70 ryo
+{end}
+@315
+{clr}☆Helmet{r}200 ryo
+{end}
+@316
+{clr}☆Straw Raincoat{r}100 ryo
+{end}
+@317
+{clr}☆Armor{r}280 ryo
+{end}
+@318
+{clr}☆Lucky Money Bag{r}500 ryo
+{end}
+@401
+{clr}☆Castella Cake{r}20 ryo
+{end}
+@402
+{clr}☆Piping Hot Oden{r}35 ryo
+{end}
+@403
+{clr}☆Champon Noodles{r}50 ryo
+{end}
+@404
+{clr}☆Apple{r}20 ryo
+{end}
+@405
+{clr}☆Hot Pot Udon{r}35 ryo
+{end}
+@406
+{clr}☆Salmon Roe Bowl{r}50 ryo
+{end}
+@407
+{clr}☆Boulder Fish{r}20 ryo
+{end}
+@408
+{clr}☆Magma Crab{r}35 ryo
+{end}
+@409
+{clr}☆Caveman Meat{r}50 ryo
+{end}
+@410
+{clr}☆Space Carrot{r}20 ryo
+{end}
+@411
+{clr}☆Rice Bowl Alien{r}35 ryo
+{end}
+@412
+{clr}☆Space Chicken{r}50 ryo
+{end}
+@413
+{clr}☆Mugwort Dango{r}20 ryo
+{end}
+@414
+{clr}☆Red Bean Dango{r}35 ryo
+{end}
+@415
+{clr}☆Sweet Soy Dango{r}50 ryo
+{end}

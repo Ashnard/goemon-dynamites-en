@@ -1,0 +1,11 @@
+# game data: never commit
+*.gb
+*.gbc
+*.sav
+*.ss[0-9]
+text/script_jp.txt
+# generated
+build/
+release/
+work/
+__pycache__/

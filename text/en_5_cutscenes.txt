@@ -1,0 +1,128 @@
+@474
+{noskip}This is Oedo's own
+[Hagure Town]...
+^The town is always full of life, but today it's a little quiet...
+^And there's a reason for that...
+{T60}{clr}The lively duo, Goemon and Ebisumaru, are nowhere to be seen...
+^{end}
+@475
+{noskip}Goemon is off in the
+[South Country] for...
+^the All-Japan Coin-Tossing Championship...
+^{end}
+@476
+{noskip}And Ebisumaru is away in the
+[Snow Country]...
+^to compete in the National Gourmet Speed-Eating Contest.
+^{end}
+@477
+{noskip}But the peace and quiet was not to last...
+^{end}
+@478
+{noskip}From the far reaches of space, a mysterious object came flying to Earth...
+^{end}
+@479
+{noskip}Mysterious Voice:
+MWAHA HA HA HA HA HA HA!
+^People of Eeearth!
+Listen, and listen well!!
+^{end}
+@480
+{noskip}From one end of the universe to the other...
+^I go from star to star conquering them all! The {c0C}Conquest King{c0D}...
+^the Galaxy Knight,
+{c0C}Dynamites{c0D}!!
+^To the legendary planet that no other alien could conquer, Eeearth...
+^I have come all this way, just to conquer it!!
+^And I shall begin by conquering this place called Jaaapan! It'll be DYNAMIIIIITES!!
+^{end}
+@481
+{noskip}HAAA HA HA HA HA HA HA
+HA HA HA HA HA HA HA HA
+HA HA HA HA HA HA HA!
+{T60}{clr}{end}
+@482
+{noskip}Yae: This is terrible! We have to do something, quick!
+^Sasuke: Hmmmm...
+A most brazen alien indeed.
+^I do believe...
+{T60}{clr}we should enlist the aid of Master Goemon and Master Ebisumaru...
+^Yae: You're right.
+{T60}{clr}We don't know how strong this Dynamites alien is...
+^Sasuke: Yet today, I have seen neither Master Goemon...
+^nor Master Ebisumaru, anywhere at all.
+^Yae: We've got no choice... Let's split up and look for them!
+^{end}
+@483
+{noskip}Dynamites used his Clockwork Cat Corps...
+^to conquer one part of Japan after another!
+^The contests in the South Country and the Snow Country were ruined...
+^and the rage of Goemon and Ebisumaru reached its peak...
+^{end}
+@484
+{noskip}Goemon: Why, you...! Those rotten cats are gonna pay for this!!
+^Ebisumaru: Hell hath no fury like a man denied his dinner...
+{T90}{setf 001f}{end}
+@485
+{noskip}Dynamites: Hmph!
+{T60}{clr}I've used up all the conquest gear I brought this time...
+^so I'll be back next week with some more! It'll be DYNAMIIIITES!
+^Until then, farewell!
+MWAHA HA HA HA HA!!
+^Ebisumaru: What a bother! We can't have you dropping by so often!
+^Goemon: Why, you...!
+Get back heeere!!
+^{end}
+@486
+{noskip}<0c.20>Danger Timer:
+IT IS GETTING DANGEROUS, MEOW.
+^<0c.20>Danger Timer:
+ACTUALLY, THIS MIGHT BE RATHER BAD, MEOW...
+^{end}
+@487
+{noskip}Dynamites: {blink<}Oh, nooo!{blink>}
+{T60}{clr}If I use the space rocket on my back for more than three minutes...
+{T60}{clr}then strapped around my waist...
+{T60}{clr}I have a belt powerful enough to destroy the whole universe...
+{T60}{clr}my {dA}Super Dynamite Belt{dB}! And I forgot that it would ignite!
+^Goemon: Wh-what did you say?!
+{T60}{clr}{end}
+@488
+{noskip}Dynamites: Wah! W-wah...!
+^Ebisumaru: Oh, dear. This doesn't look good at aaall...
+^Dynamites: Wah! W-wah!
+Wawawawawawa...!
+^{end}
+@489
+{noskip}Goemon & Ebisumaru: Huh...?
+^{end}
+@490
+{noskip}Dynamites:
+{cells 2}{blink<}NWOOOOOOOOOOOOH!{blink>}
+^S-somebody
+stop meeeeeeee~~~!!
+^Although...
+{T60}{clr}my tummy hurts a bit, but I'm so glad I've been doing my sit-uuuuuuuuuuups!
+^{end}
+@491
+{noskip}Ebisumaru: Oh, my, my, my...
+He's gone and blown himself clean away...
+^{end}
+@492
+{noskip}Goemon: So that's the explosion that can destroy the universe?
+^Ebisumaru: He never used it, so I expect...
+^the gunpowder must have gone damp on him...
+^Goemon: But still... Is this really how it's gonna end?
+^{end}
+@493
+{noskip}Meanwhile...
+^{end}
+@494
+{noskip}{dA}Yae{dB} and {dA}Sasuke{dB} were still searching all over Japan for Goemon and Ebisumaru...
+^{end}
+@495
+{noskip}Goemon: Hey, hey, hey! Are you SURE this is okaaay?!
+^{end}
+@496
+{noskip}Ebisumaru: Oh, I think it'll do nicely...
+{T90}{setf 0020}{end}

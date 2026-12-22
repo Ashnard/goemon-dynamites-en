@@ -1,0 +1,19 @@
+# Technical notes
+
+Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/goemon-en.gbc` and needs only Python 3 with Pillow. The original is never modified.
+
+**Text.** Message table `25:4000`, 497 entries of (bank, lo, hi). Shown by `call $36D2` (A = window type, BC = id).
+English scripts are in `text/en_*.txt`, names in `text/glossary.md`, control codes in `tools/script.py`.
+New text sits in the formerly empty banks 3C-3E; the variable-width drawing code is `asm/vwf.asm`.
+
+**Compressed graphics.** Format and job lists are described at the top of `tools/lz.py`. Job lists live in bank 0E.
+`tools/gfx.py` unpacks a screen, lets it be redrawn, and re-packs tiles and maps. `tools/extra.py` has one function per screen.
+Some maps are first built in WRAM and copied by code (`staged=`). Some status bars use fixed tile numbers (`stable`).
+
+**Uncompressed graphics.** Status bar tiles have two copies: compressed `13:5AC1` and raw `17:5260`.
+The pause bar tiles are raw at `17:56E0`, its four layouts at `17:5B00` (128 bytes each: 64 tiles, 64 attributes).
+
+**Street signs.** The same tiles recur in many stage tile sets, some with reordered colours.
+They are matched by content through `tools/signs.json`.
+
+**Useful RAM.** `C14D` game state, `C14E` step, `C170` stage, `CB66-CB68` lucky cats (BCD).

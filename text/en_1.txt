@@ -1,0 +1,694 @@
+@0
+Goemon{end}
+@1
+Ebisumaru{end}
+@2
+Dynamites{end}
+@3
+You{end}
+@4
+I{end}
+@5
+Sasuke{end}
+@6
+HA HA HA{end}
+@7
+conquest{end}
+@8
+you{end}
+@9
+duel{end}
+@10
+~~~{end}
+@11
+...{end}
+@12
+{end}
+@13
+{end}
+@14
+{end}
+@15
+{end}
+@16
+{win 01 04 ff}{c}Smoky Highway{pause}
+{end}
+@17
+{win 01 04 ff}{c}[Blazing Town]{pause}
+{end}
+@18
+{win 01 04 ff}{c}Snort Bridge{pause}
+{end}
+@19
+{win 01 04 ff}{c}{dA}Meowvelous Pennyland{dB}{pause}
+{end}
+@20
+{win 01 04 ff}{c}Mt. Snowhush{pause}
+{end}
+@21
+{win 01 04 ff}{c}[Shiver Village]{pause}
+{end}
+@22
+{win 01 04 ff}{c}Slip-n-Chill Hill{pause}
+{end}
+@23
+{win 01 04 ff}{c}{dA}Frostbitten Chillyland{dB}{pause}
+{end}
+@24
+{win 01 04 ff}{c}Glare Brothers Desert{pause}
+{end}
+@25
+{win 01 04 ff}{c}Spooky Lonesome Woods{pause}
+{end}
+@26
+{win 01 04 ff}{c}Dango Pass{pause}
+{end}
+@27
+{win 01 04 ff}{c}Helter-Skelter Hill{pause}
+{end}
+@28
+{win 01 04 ff}{c}(Fake) Oedo Hagure Town{pause}
+{end}
+@29
+{win 01 04 ff}{c}Underground Tunnel Road{pause}
+{end}
+@30
+{win 01 04 ff}{c}[Primeval Hagure Town]{pause}
+{end}
+@31
+{win 01 04 ff}{c}Great Road of Trials{pause}
+{end}
+@32
+{win 01 04 ff}{c}Sky Fortress {dA}Giddy-Up{dB}{pause}
+{end}
+@33
+{win 01 04 ff}{c}Moooon Highway{pause}
+{end}
+@34
+{win 01 04 ff}{c}[Hopyonder City]{pause}
+{end}
+@35
+{win 01 04 ff}{c}Hopyonder Ruins{pause}
+{end}
+@36
+{win 01 04 ff}{c}Mothership {dA}Star Dynamites{dB}{pause}
+{end}
+@37
+{win 01 04 ff}{c}Not-a-Chance Stairs{pause}
+{end}
+@38
+{win 01 04 ff}{c}Cave of the Two Bosses{pause}
+{end}
+@39
+{clr}{c}Smoky Highway
+{end}
+@40
+{clr}{c}[Blazing Town]
+{end}
+@41
+{clr}{c}Snort Bridge
+{end}
+@42
+{clr}{c}{dA}Meowvelous Pennyland{dB}
+{end}
+@43
+{clr}{c}Mt. Snowhush
+{end}
+@44
+{clr}{c}[Shiver Village]
+{end}
+@45
+{clr}{c}Slip-n-Chill Hill
+{end}
+@46
+{clr}{c}{dA}Frostbitten Chillyland{dB}
+{end}
+@47
+{clr}{c}Glare Brothers Desert
+{end}
+@48
+{clr}{c}Spooky Lonesome Woods
+{end}
+@49
+{clr}{c}Dango Pass
+{end}
+@50
+{clr}{c}Helter-Skelter Hill
+{end}
+@51
+{clr}{c}(Fake) Oedo Hagure Town
+{end}
+@52
+{clr}{c}Underground Tunnel Road
+{end}
+@53
+{clr}{c}[Primeval Hagure Town]
+{end}
+@54
+{clr}{c}Great Road of Trials
+{end}
+@55
+{clr}{c}Sky Fortress {dA}Giddy-Up{dB}
+{end}
+@56
+{clr}{c}Moooon Highway
+{end}
+@57
+{clr}{c}[Hopyonder City]
+{end}
+@58
+{clr}{c}Hopyonder Ruins
+{end}
+@59
+{clr}{c}Mothership {dA}Star Dynamites{dB}
+{end}
+@60
+{clr}{c}Not-a-Chance Stairs
+{end}
+@61
+{clr}{c}Cave of the Two Bosses
+{end}
+@62
+{win 03 06 ff}{noskip}<11.1e>Ebisumaru: Hoo-wha?!
+Why, if it isn't little Yae!!{wait}
+<11.1d>{clr}<12.01>Yae: Thank goodness!
+I've finally found you!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: What's this? You were out looking for little old me?
+|Yae... could it be that you... that you and I...
+Nyo-ho-ho-ho-ho-ho ♥{wait}
+{clr}<11.1d>{clr}<12.01>Yae: Oh, come ON!
+What on earth are you imagining?!
+|It's nothing like that... Listen. Right now, all of Oedo is in terrible trouble!
+|An alien appeared out of nowhere, the Galaxy Knight Dynamites, and it's all his doing!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Wh-what did you say?! The...
+|the Ga-la-{dA}SEXY{dB} Dynamites?!
+Oh my! What a name! Be still, my beating heart!{wait}
+<11.1d>{clr}<12.01>Yae: Not "sexy"! GALAXY!
+Galaxy KNIGHT!
+|Anyway, we have to get to Oedo, and fast! Come on, grab on to me!
+|Here we go!
+|
+{cells 4}{blink<}Mermaid Magic!!{blink>}{wait}
+{end}
+@63
+{win 03 06 ff}{noskip}<12.01>Yae: By the way, where's Goemon?{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Goemon? He's away down in the South Country.
+|By now he'll have himself a nice tropical tan...
+|and be a regular Hunk of Endless Summer!{wait}
+<11.1d>{clr}Yae: ... ... ...{wait}
+<12.01>{clr}Let's leave the "hunk" part out of it...
+|So Goemon's in the South Country. Got it.
+|I'll go and fetch him, too. You head on to Oedo ahead of us, Ebisumaru!{wait}
+{end}
+@64
+{noskip}{win 03 06 ff}<0c.22><0b.03>{bb 0d}{if 01 d09a 1 #65}<12.01>Sasuke: Master Goemon!
+I have been searching for you!{wait}
+<12.00>{clr}<11.1e>Goemon: Hey, it's Sasuke!
+What're you doin' way out here?{wait}
+<11.1d>{clr}<12.01>Sasuke: Just now, I discovered the way into Dynamites's flying fortress!{wait}
+<12.00>{clr}<11.1e>Goemon: What'd you say?!
+|A fortress...
+|Ain't that the place with all the pine trees and the squirrels?{wait}
+<11.1d>{clr}<12.01>Sasuke: Sir, that is a FOREST.
+|Although I grant you, most of the letters are there...{wait}
+<12.00>{clr}<11.1f>Goemon: ... ... ...{wait}
+<11.1e>{clr}A-anyway! We'll bust right into this flying fortress...
+|and give that Dynamites guy what's comin' to him!{wait}
+<11.1d>{clr}<12.01>Sasuke: Understood!
+|Pray hold on to me, sir!
+It is but a single leap to Dynamites's fortress!{wait}
+<12.00><0c.1d><0b.19>{end}
+@65
+{noskip}<12.01>Sasuke: Master Ebisumaru!
+I have been searching for you!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Well, if it isn't Sasuke! What brings you all the way out here?{wait}
+<11.1d>{clr}<12.01>Sasuke: Just now, I discovered the way into Dynamites's flying fortress!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: What?! Really?!
+A FRYING fortress?!
+|It must be packed to the rafters with croquettes and tempura!!{wait}
+<11.1d>{clr}<12.01>Sasuke: By any chance...
+|did you mistake "flying" for "frying", sir?
+|That joke is rather a stretch. I fear the children may not get it...{wait}
+<12.00>{clr}<11.1f>Ebisumaru: ... ... ...
+|<11.1e>...Ny-nyo-ho-ho-ho-ho!
+|Well, never mind that. Let's go and pay this flying fortress a visit!{wait}
+<11.1d>{clr}<12.01>Sasuke: Understood!
+|Pray hold on to me, sir!
+It is but a single leap to Dynamites's fortress!{wait}
+<12.00><0c.1d><0b.19>{end}
+@66
+{noskip}{win 03 06 ff}<12.01>Sasuke: I shall go and fetch Lady Yae.{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #67}<11.1e>Goemon: Then we'll go on ahead!{wait}
+<11.1d>{clr}<12.01>Sasuke: Understood!
+Farewell for now!{wait}
+<12.00>{end}
+@67
+{noskip}<11.1e>Ebisumaru: Righty-ho!
+We'll go on ahead, then!{wait}
+<11.1d>{clr}<12.01>Sasuke: Understood!
+Farewell for now!{wait}
+<12.00>{end}
+@68
+{win 03 06 ff}{noskip}<0b.04><12.01>Dynamites: What?! You made it all the way here?!
+|You're the very first to do it. You Eeearthlings aren't half bad!
+|<12.03>MWAHA HA HA HA HA HA HA
+HA HA HA HA HA HA HA HA!{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #70}<11.1e>Goemon: So YOU'RE Dynamites!{wait}
+<11.1d>{clr}<12.01>Dynamites: Positively!
+OCTO-positively!!
+|I come from the far, far reaches of Planet Conquest! The Conquest King of all space!
+|The Galaxy Knight, Dynamites!!{wait}
+<12.00>{clr}<11.1e>Goemon: You think you're so high and mighty, huh?!
+|Conquest King, Corn-Quest King, I don't care WHAT you are!
+You're a pain in my neck!!
+|Listen up, pal! You put Hagure Town back the way it was, and make it snappy!!{wait}
+<11.1d>{clr}<12.03>Dynamites: MWAHA HA HA
+HA HA HA HA HA HA HA HA!
+|<12.04>I don't {dA}wanna{dB}!
+|Conquest is my {c0C}reason for being{c0D}! My hobby! MY LIFE!!{wait}
+<12.00>{clr}<11.1e>Goemon: Then I'll make ya put it back by force!{wait}
+<11.1d>{clr}<12.01>Dynamites: Oho! By force, you say?
+|How amusing! No conquest story is complete without a good fight scene!
+|<12.04>Just a moment!
+|<12.08>Errr, I'm sure I had it...
+|... ... ☠{wait}
+<0c.1f><12.09>{T90}<12.04>{clr}H-how unlike me...
+I left my Ultimate Weapon at home!
+|I'll just pop back and get it...
+|<12.01>So farewell, for now~~~!{wait}<12.00>{end}
+@69
+{win 03 06 ff}{noskip}{bb 0d}{if 01 d09a 1 #71}<11.1e>Goemon: Wh-why, that no-good...!
+|All that big talk, and then he runs for it!!
+|You ain't gettin' away from me!
+|
+{cells 1}{blink<}Come on! Impaaaaact!!{blink>}{wait}
+<0a.04><11.1d>{end}
+@70
+{noskip}<11.1d>Ebisumaru: Hoo-wha?
+Then you must be Dynamites?{wait}
+<11.1d>{clr}<12.01>Dynamites: Positively!
+OCTO-positively!!
+|I come from the far, far reaches of Planet Conquest! The Conquest King of all space!
+|The Galaxy Knight, Dynamites!!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Thanks to you, my contest is ruined!
+|All the nation's tastiest foods...{wait}
+<11.1d>{clr}<12.01>Dynamites: And before long, all the food in Jaaapan...
+|will be conquered by ME!
+|<12.04>I am, after all, the Conquest King!!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: You'll do no such thing!
+|Conquering the nation's food is the sacred duty of the Ebisumaru clan...
+|a secret handed down to me from father to only son!
+|I'll never forgive you for this! Never!!{wait}
+<11.1d>{clr}<12.01>Dynamites: Ohooo!
+|In other words, you wish to challenge me... How amusing!
+|No conquest story is complete without a challenger!
+|<12.04>Just a moment!
+|<12.08>Errr, I'm sure I had it...
+|... ... ☠{wait}
+<0c.1f><12.09>{T90}<12.04>{clr}H-how unlike me...
+I left my Ultimate Weapon at home...
+|I'll just pop back and get it...
+|<12.01>So farewell, for now~~~!{wait}<12.00>{end}
+@71
+{noskip}<11.1e>Ebisumaru: W-wait right there~~~!
+|You won't get away from meee~~~!!
+|
+{cells 1}{blink<}Come on! Impaaaaact!!{blink>}{wait}
+<0a.04><11.1d>{end}
+@72
+{win 03 06 ff}{noskip}<0b.04><12.03>Dynamites: MWAHA HA HA HA HA...
+|<12.01>I've been waiting for you...
+|It's pests like you that make conquest so much fun!{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #73}<11.1e>Goemon: Ah, put a sock in it!
+|This time I'm gonna beat ya to a pulp!{wait}
+<11.1d>{clr}<12.03>Dynamites: MWAHA HA HA HA HA...
+|<12.01>Pulp? I take my orange juice without, thank you...
+|And now...
+|<12.06>with this Ultimate Weapon, I shall conquer you all!
+|<12.07><0c.24>
+{cells 5}{blink<}Ding-dong ♪{blink>}{wait}
+{clr}<11.1f>Goemon: Huh?
+|<12.03>Dynamites: MWAHA HA HA HA HA...
+|<12.01>Wrong one...
+|That was my quiz show buzzer...
+|<12.08>Errr~~~, now where...
+|... ... ...
+|... ...
+|<12.09><0c.1f>(Ah! ...Found it ♥)
+|<12.01>Phew! Thank you for waiting.
+|You there!
+Do you care for zero gravity?{wait}
+<12.00>{clr}<11.1e>Goemon: Zero gravity?{wait}
+<11.1d>{clr}<12.04>Dynamites: Exactly! Zero gravity, and maximum SMOOCH-ity!
+|<12.01>Come forth, Smoochonaut!!
+|<12.06>{T60}<12.07><0c.27>
+{cells 6}{dA}Click!{dB}{wait}
+<12.01>{clr}Take your time and enjoy yourselves!{wait}
+<12.00><0a.04>{end}
+@73
+{noskip}<11.1e>Ebisumaru: What's that?!
+|This time I'm going to cream you!{wait}
+<11.1d>{clr}<12.03>Dynamites: MWAHA HA HA HA HA...
+|<12.01>I must say, I prefer custard cream to being creamed...{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Ooh! {dA}Me too!{dB} ♥{wait}
+<11.1d>{clr}<12.01>Dynamites: Hmmmm...
+|...Well, be that as it may...
+|<12.06>With this Ultimate Weapon, I shall conquer you all!
+|<12.07><0c.24>
+{cells 5}{blink<}Ding-dong ♪{blink>}{wait}
+{clr}<11.1f>Ebisumaru: Hoo-wha?
+|<12.03>Dynamites: MWAHA HA HA HA HA...
+|<12.01>Wrong one...
+|That was my quiz show buzzer...
+|<12.08>Errr~~~, now where...
+|... ... ...
+|... ...
+|<12.09><0c.1f>(Ah! ...Found it ♥)
+|<12.01>Phew! Thank you for waiting.
+|You there!
+Do you care for zero gravity?{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Zero gravity?{wait}
+<11.1d>{clr}<12.04>Dynamites: Exactly! Zero gravity, and maximum SMOOCH-ity!
+|<12.01>Come forth, Smoochonaut!!
+|<12.06>{T60}<12.07><0c.27>
+{cells 6}{dA}Click!{dB}{wait}
+<12.01>{clr}Take your time and enjoy yourselves!{wait}
+<12.00><0a.04>{end}
+@74
+{win 03 06 ff}{noskip}<0b.04>{bb 0d}{if 01 d09a 1 #75}<11.1e>Goemon: Bleeeugh, that was gross... ☠
+|Darn it! Now you've really gone and done it!!
+|
+{cells 1}{blink<}Come on! Impaaaaact!!{blink>}{wait}
+<0a.04><11.1d>{end}
+@75
+{noskip}<11.1e>Ebisumaru: M-my poor head is spinning...
+|But I'm not beaten yet~~~!
+|
+{cells 1}{blink<}Come on! Impaaaaact!!{blink>}{wait}
+<0a.04><11.1d>{end}
+@76
+They say them clockwork cats are makin' mischief all over.
+|Heard tell the Coin-Tossing Championship's a plumb disaster, too.{hold}{end}
+@77
+Now listen here. Don't you go whackin' folks willy-nilly in town!
+|Do that, and the constables'll whup you black and blue!{hold}{end}
+@78
+Watch yourself! There's pickpockets about in this here town!
+|But if one robs ya, a real man goes and takes it right back!{hold}{end}
+@79
+They say if you pick up the Lucky Cats you find on your travels...
+|something good will happen!
+|That's a lucky cat for you ♪{hold}{end}
+@80
+Them clockwork cats causin' all the trouble...
+|come down from some big ol' flyin' machine up in the sky over Oedo, so they saaay.{hold}{end}
+@81
+The kitties shouldn't oughta be bad...
+|They should come and get all warm under the kotatsu with us ♪{hold}{end}
+@82
+What's always "two", even when there's only one of it?
+|... ... ...
+|... ... ... ... ...
+|The answer is... a TUTU!
+|... ...
+|Just kidding...{hold}{end}
+@83
+They say the Lucky Cats have a super miracle power...
+|that can draw out your hidden strength.{hold}{end}
+@84
+Brrr, I can't STAND the cold~~~!
+|And when it's so cold that the roads go all slippery...
+|I hate that even MOOORE! ☠{hold}{end}
+@85
+They conquered our town in the blink of an eye...
+|then hauled us all off to this place in some secret train...
+|I feel as sad as when you stub your little toe on the corner of a dresser...{hold}{end}
+@86
+It's a little warm here, what with all the magma flowing in.
+|That's why nobody's wearing very much, you see.
+|...Hm? Then why am I in an ordinary kimono?
+|Tee-hee...
+|That's a grown-up's S-E-C-R-E-T ♥{hold}{end}
+@87
+Sure, it's all rocks and it's burning hot...
+|but once you settle in, it's a pretty fun place to live!{hold}{end}
+@88
+Omitsu: It gave me a bit of a shock when those kitties brought us here...
+|but I've got a brand new shop...
+|and we're open for business, same as ever!
+|...Although...
+|it's a shame that we don't get quite so many customers now.{hold}{end}
+@89
+Elder Hopp, who lives here in the city...
+|is the only Bunnarian ever to pound the mysterious Space-Time Mochi, hop!{hold}{end}
+@90
+Those Pilferians have legs for eating their dinner with...
+|and separate legs just for picking pockets, so be careful, hop!{hold}{end}
+@91
+Elder Hopp: Hoppity, hoppity...
+|In the Hopyonder Ruins, beyond this city...
+|there is a dynamically squishy Space-Time Mochi...
+|that lets one leap across time and space, hop.
+|If you are brave enough, try pounding that mochi, hop.{hold}{end}
+@92
+Earth is known all through the universe as the legendary planet...
+|that nobody has ever been able to conquer, hop.{hold}{end}
+@93
+Planet Conquest, where Dynamites is from...
+|is ridiculously faaar away, hop.
+|Unless you warp through space and time...
+|you'd be a wrinkly old prune before you got there, hop.{hold}{end}
+@94
+{win 03 06 ff}{noskip}<12.01>Nyapon: Mya nya nya nya nya!!
+|You've come all this way already? Meowza~~~!{wait}
+<12.00>{clr}<11.1e>Goemon: Who the heck are you bums?!
+|The Coin-Tossing Championship was gonna be MY chance to shine...
+|and you went and wrecked the whole thing!
+|Just what are you up to?!{wait}
+<11.1d>{clr}<12.01>Nyapon: I am a space conquest robot, meow!
+|By order of the Galaxy Knight, Master Dynamites, we're conquering Jaaapan, meow!
+|Anyone who gets in his way will have to deal with me, meow!!
+|<0c.27>
+{blink<}Clockwork Kitty, TRANSFORM!{blink>}
+{wait}<12.00>{end}
+@95
+{win 03 06 ff}{noskip}<12.01>Nyahover: Nya-nyow!
+|You're the first one ever to get this far, meow~~~!!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: You lot...
+|My one great joy... tasting all the nation's finest foods...
+And you spoiled it~~~!!
+|I will never, EVER forgive you for this!!{wait}
+<11.1d>{clr}<12.01>Nyahover: Meow, meow!
+|It sounds like you have a complaint about our conquest, meow.
+|Then I'll just have to make sure you can't complain any meow~~~!!
+|<0c.27>
+{blink<}Clockwork Kitty, TRANSFORM!{blink>}
+{wait}<12.00>{end}
+@96
+{win 03 06 ff}{noskip}{bb 0d}{if 01 d09a 1 #97}<11.1e>Goemon: Hey, you!
+|What've you done with Hagure Town?!
+|And where'd you take my sweet Omitsu?!{wait}
+<11.1d>{clr}<12.01>Hagane: Nya, nya, nya, nya!
+|Never mind that Omitsu woman...
+|I'm much cuter than she is, meow!
+|So come here and let me play with you, meow~~~!
+|<0c.27>
+{blink<}Clockwork Kitty, TRANSFORM!{blink>}
+{wait}<12.00>{end}
+@97
+{noskip}<11.1e>Ebisumaru: So it was you who turned Hagure Town into this?!
+|Once again, my one great joy...
+|Omitsu's dango, the love of my life... What have you done with them~~~?!{wait}
+<11.1d>{clr}<12.01>Hagane: Nya, nya, nya, nya!
+|Never mind that Omitsu woman's dango...
+|I've got something much better to stuff you with, meow!
+|<0c.27>
+{blink<}Clockwork Kitty, TRANSFORM!{blink>}
+{wait}<12.00>{end}
+@98
+{win 02 05 ff}{noskip}{cells 2}{dA}[{dB}{cells 2}{blink<}Area Clear!{blink>}{cell}{dA}]{dB}
+{var 84 d095 f0}{bb 01}{end}
+@99
+{noskip}{win 02 05 03 ff}I told you to wait
+a moment!!
+|To think you would chase me all this way...
+|{win 04 05 01 ff}You think we're gonna sit around...
+|and wait for you to finish your conquest?!
+|{win 04 05 02 ff}Too right!
+|And besides, I'm absolutely starving!
+|{win 04 05 03 ff}Hmph!
+|How impatient you are!
+|Then you leave me no choice...
+|I'll take you on right here!!
+|{blink<}Escape Robot!{blink>}{wait}
+{clr}Battle Mode...
+{cells 2}{blink<}Switch ON!{blink>}{wait}
+<0c.27>{end}
+@100
+{noskip}<0b.04>{win 02 05 03 ff}<12.01>Hmph!
+|That's quite some power for a comedy robot!
+|But it ends here!
+|The legendary planet, Eeearth...
+|WILL be conquered by me!
+|And now...{wait}
+<12.00>{clr}{blink<}Joe-aaaaaay!!{blink>}{wait}
+{end}
+@101
+{noskip}{win 02 05 02 ff}Ah! Dynamites is getting away...
+|He's headed for the moon!
+|{win 04 05 01 ff}All right! We're goin' to the moon, too!!
+|{win 04 05 00 ff}{cells 2}{dA}[{dB}{cells 2}{blink<}Area Clear!{blink>}{cell}{dA}]{dB}
+<0b.14>{var 84 d095 f0}{bb 01}{end}
+@102
+{noskip}{win 02 05 03 ff}So you got away from my Smoochonaut!
+|{win 04 05 01 ff}Hah!
+|That lippy freak was a piece of cake!
+|{win 04 05 02 ff}Actually, I'm quite done in...
+|{win 04 05 03 ff}MWAHA HA HA HA
+HA HA HA HA!
+|Yes! Good! Very good!!
+|That's the spirit...
+|You're worth conquering after all!!
+|You've kept me so well entertained...
+|that I'll show you my true power...
+|Feast your eyes on my SEXY BATTLE ACTION!!{wait}
+<0c.27>{end}
+@103
+{noskip}{win 02 05 03 ff}MWAHA HA HA
+HA HA HA HA HA!
+|In the end, you too will be conquered!{wait}
+{end}
+@104
+{win 03 06 ff}{noskip}Goemon: Hey! A teahouse...
+|I'm starvin' anyway. Might as well stop in!
+|{win 00 ff}{win 03 06 ff}<0c.22>☆ Meanwhile, Ebisumaru
+was...{hold}
+{setf 0019}{end}
+@105
+{noskip}{win 03 06 ff}<11.1e>Ebisumaru: Hoo-wha?!
+Goemon!!{wait}
+<11.1d>{clr}<12.01>Goemon: Well, if it ain't Ebisumaru! What're you doin' in a place like this?{wait}
+<12.00>{clr}{win 00 ff}{win 03 06 ff}<0c.22>☆ Goemon and Ebisumaru told each other all that had happened...
+|<12.01>Goemon: So this Dynamites guy is behind the whole thing!
+|We can't just sit here! Let's get back to Hagure Town!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Before that, I'd like some dango... *GRUMBLE*{wait}
+<11.1d>{clr}<0b.14>Goemon and Ebisumaru can now trade places!
+(Pause the game to switch!)
+{var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}
+@106
+{win 03 06 ff}{noskip}Ebisumaru: Nyo-ho ♥
+Dango!
+|(GRUUUUUMBLE)
+|I know I ought to hurry, but one can't fight on an empty stomach...
+|{win 00 ff}{win 03 06 ff}<0c.22>☆ Meanwhile, Goemon was...{hold}
+{setf 001a}{end}
+@107
+{noskip}{win 03 06 ff}<11.1e>Goemon: Well, if it ain't Ebisumaru! What're you doin' in a place like this?{wait}
+<11.1d>{clr}<12.01>Ebisumaru: Hoo-wha?!
+Goemon!!
+|Oh? But isn't Yae with you?{wait}
+<12.00>{clr}<11.1e>Goemon: Nah, I haven't seen Yae...
+|Never mind that. What's the deal with all these clockwork cat creeps runnin' around?{wait}
+<11.1d>{clr}{win 00 ff}{win 03 06 ff}<0c.22>☆ Goemon and Ebisumaru told each other all that had happened...
+|<11.1e>Goemon: So this Dynamites guy is behind the whole thing!
+|We can't just sit here! Let's get back to Hagure Town!{wait}
+<11.1d>{clr}<12.01>Ebisumaru: Goemon...
+|Before that, I'd like just ten more dango...{wait}
+<12.00>{clr}<0b.14>Goemon and Ebisumaru can now trade places!
+(Pause the game to switch!)
+{var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}
+@108
+{noskip}{win 03 06 ff}{var 02 cb67 -}{if 01 cb67 5 #112}{if 01 cb67 4 #111}{if 01 cb67 3 #110}{if 01 cb67 2 #109}You got your first
+[Silver Lucky Cat]!{wait}
+<0c.03>{end}
+@109
+{noskip}You got your second
+[Silver Lucky Cat]!{wait}
+<0c.03>{end}
+@110
+{noskip}You got your third
+[Silver Lucky Cat]!{wait}
+<0c.03>{end}
+@111
+{noskip}You got your fourth
+[Silver Lucky Cat]!{wait}
+<0c.03>{end}
+@112
+{noskip}You collected all five
+[Silver Lucky Cats]!{wait}
+{clr}<0c.17>Goemon's pipe has powered up into the [Fire Pipe]!
+|(Now you can destroy certain walls!){hold}
+<0c.03>{setf 001d}{bb 10}{end}
+@113
+{noskip}{win 03 06 ff}{var 02 cb66 -}{if 01 cb66 5 #117}{if 01 cb66 4 #116}{if 01 cb66 3 #115}{if 01 cb66 2 #114}You got your first
+[Black Lucky Cat]!{wait}
+<0c.03>{end}
+@114
+{noskip}You got your second
+[Black Lucky Cat]!{wait}
+<0c.03>{end}
+@115
+{noskip}You got your third
+[Black Lucky Cat]!{wait}
+<0c.03>{end}
+@116
+{noskip}You got your fourth
+[Black Lucky Cat]!{wait}
+<0c.03>{end}
+@117
+{noskip}You collected all five
+[Black Lucky Cats]!{wait}
+{clr}<0c.17>Ebisumaru can now use
+[Mini-Ebisu Magic]!
+|Take care: Mini-Ebisu can't attack!
+|(Choose Mini-Ebisu when you switch characters!){hold}
+<0c.03>{setf 001c}{end}
+@118
+{noskip}{win 03 06 ff}{var 02 cb68 -}{var 02 cb69 -}{if 01 cb69 5 #122}{if 01 cb69 4 #121}{if 01 cb69 3 #120}{if 01 cb69 2 #119}You got your first
+[Gold Lucky Cat]!{wait}
+<0c.03>{end}
+@119
+{noskip}You got your second
+[Gold Lucky Cat]!{wait}
+<0c.03>{end}
+@120
+{noskip}You got your third
+[Gold Lucky Cat]!{wait}
+<0c.03>{end}
+@121
+{noskip}You got your fourth
+[Gold Lucky Cat]!{wait}
+<0c.03>{end}
+@122
+{noskip}You collected all five
+[Gold Lucky Cats]!{wait}
+{clr}<0c.28>
+Your [Life Gauge] went up by one!{hold}
+<0c.03>{var 01 cb69 -}{bb 0f}{end}
+@123
+{noskip}{win 03 06 ff}{noskip}
+You got [Mr. Thisaphant]!{wait}
+{clr}<0c.03>(When you continue, you will restart from this point!){hold}
+{end}
+@124
+{noskip}{ifset 0017 #125}<0c.27>{cells 5}{blink<}{dA}Perfect Clear{dB}{blink>}{wait}
+{clr}<0c.0d>[Two] new stages have appeared on the area map!{wait}
+{setf 0017}{end}
+@125
+{noskip}<0c.27>{cells 5}{blink<}You're amazing!{blink>}{wait}
+{end}
+@126
+{win 02 05 ff}Write in your Travel Diary?
+{choice 02}{goto #127}Yes{goto #130}No{choose}
+@127
+{clr}<0c.03>Overwrite your previous save?
+{choice 02}{goto #128}Yes{goto #130}No{choose}
+@128
+{clr}{bb 13}{if 01 d09a 1 #129}<0c.24>Your progress was saved!{wait}
+{end}
+@129
+{clr}<0c.08>The save failed...{wait}
+{end}
+@130
+{clr}<0c.03>Then take care out there...{wait}
+{end}
