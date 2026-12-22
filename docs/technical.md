@@ -13,6 +13,9 @@ Some maps are first built in WRAM and copied by code (`staged=`). Some status ba
 **Uncompressed graphics.** Status bar tiles have two copies: compressed `13:5AC1` and raw `17:5260`.
 The pause bar tiles are raw at `17:56E0`, its four layouts at `17:5B00` (128 bytes each: 64 tiles, 64 attributes).
 
+**Title logo.** Background palettes 0-3 are raw at file offset `3CE31`. Each 8x8 cell takes the palette that fits it best; the original sprites are
+kept only where the old artwork still shows. Colour 0 of palettes 4-7 is the sky, recoloured per line by the game.
+
 **Street signs.** The same tiles recur in many stage tile sets, some with reordered colours.
 They are matched by content through `tools/signs.json`.
 

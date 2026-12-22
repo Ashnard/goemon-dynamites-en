@@ -32,43 +32,127 @@ BIG = {
 }
 
 
+# --- title logo ---------------------------------------------------------------
+# Colour 0 of palettes 4-7 is the sky (recoloured per line by the game); 0-3 are free for the lettering.
+SKY = '2020ff'
+TITLE_PAL_AT = 0x3ce31
+TITLE_PAL = ['ffde10 000000 ff8400 ffffff', 'ff8400 000000 ee1000 ffffff', 'ee1000 000000 94002a ffffff', 'ff63bd 18004a 42ceff ffffff',
+             '2020ff 000000 ee0000 ffbd00', '2020ff 000000 008300 ffffff', '2020ff 00397b 8bdeee ffffff', '2020ff ff5a00 ffbd00 ffffff']
+OLD_PAL = ['ffbd00 000000 ee0000 ffffff', '2994de 00397b 8bdeee ffffff', 'ffbd00 00397b 8bdeee ffffff', '525252 000000 008300 ffffff'] + TITLE_PAL[4:]
+OBJ_PAL = ['ee3141 000000 525252 008300', 'ffde29 ff5a00 8bdeee ffffff', '3108ee 00397b 8bdeee 2994de', 'e62929 ff5a00 ffbd00 ee0000',
+           '830829 525252 8bdeee ee0000', '0083d5 ff5a00 ffbd00 525252', 'de6ae6 ffffff 525252 008300', 'ded5a4 ff5a00 525252 8bdeee']
+# the logo's sprites: x, y, tile, palette
+LOGO_OBJ = [(32,80,0x3a,1),(32,48,0x98,5),(32,64,0x2a,2),(120,32,0x1a,6),(80,64,0x20,5),(96,88,0x4c,2),(88,88,0x4a,2),(80,80,0x48,0),(72,72,0x46,0),
+            (56,80,0x44,2),(48,80,0x42,2),(40,80,0x40,2),(136,64,0x3e,5),(136,48,0x3c,0),(24,72,0x38,1),(80,48,0x36,3),(72,48,0x34,3),(64,48,0x32,3),
+            (56,48,0x30,3),(48,48,0x2e,3),(40,64,0x2c,3),(24,56,0x28,1),(16,56,0x26,1),(16,40,0x24,7),(13,40,0x22,0),(128,48,0x1e,0),(128,32,0x1c,4),
+            (112,32,0x18,0),(40,32,0x16,4),(32,32,0x14,7),(24,32,0x12,4),(96,16,0x10,0),(88,16,0x0e,0),(80,16,0x0c,4),(72,16,0x0a,4),(56,24,0x08,4),
+            (48,16,0x06,4),(24,16,0x04,4)]
+MID = dict(BIG, D=(17, [[(3.4, 3.4), (3.4, 18.6), (8.5, 18.6), (13.4, 15), (13.8, 11), (13.4, 7), (8.5, 3.4), (3.4, 3.4)]]),
+           Y=(17, [[(3, 3.2), (8.5, 11.5), (14, 3.2)], [(8.5, 11.5), (8.5, 19)]]), I=(8, [[(4, 3.2), (4, 19)]]))
+
+
+def rgb(h): return tuple(bytes.fromhex(h))
+def pals(p): return [[rgb(c) for c in l.split()] for l in p]
+
+
+def grow(px, n=1, corners=True):
+    """Pixels within n steps of a pixel set."""
+    for _ in range(n):
+        px = px | {(x + i, y + j) for x, y in px for i in (-1, 0, 1) for j in (-1, 0, 1) if corners or not i * j}
+    return px
+
+
+def word(text, x, y, font, sx, sy, pen, bounce=(0,), gap=0):
+    """Set of pixels for a word in the brush letters."""
+    out = set()
+    for n, c in enumerate(text):
+        w, sh = font[c]; W = round(w * sx); m = strokes([[(px * sx, py * sy) for px, py in l] for l in sh], W, round(22 * sy) + 1, pen); k = m.load()
+        out |= {(x + i, y + bounce[n % len(bounce)] + j) for i in range(m.width) for j in range(m.height) if k[i, j]}; x += W + gap
+    return out
+
+
+def ink(text, x, y, **kw):
+    m = mask(text, **kw); k = m.load(); return {(x + i, y + j) for i in range(m.width) for j in range(m.height) if k[i, j]}, m.width
+
+
+def paint_logo(T):
+    """Draw the English lettering on T {(x, y): rgb}; returns the set of painted pixels."""
+    A, B, C, G = pals(TITLE_PAL)[:4]; done = set()
+    def put(px, c):
+        for p in px:
+            if 0 <= p[0] < 160: T[p] = c(*p) if callable(c) else c; done.add(p)
+    def box(x, y, X, Y): return {(i, j) for i in range(x, X) for j in range(y, Y)}
+    white, black = A[3], A[1]
+    # GANBARE on the green board
+    put(box(32, 17, 68, 27), rgb('008300')); m, w = ink('GANBARE', 0, 0, name='game')
+    m = {(x + 32 + (36 - w) // 2, y + 19) for x, y in m}; put({(x + 1, y + 1) for x, y in m}, black); put(m, white)
+    # GOEMON: yellow > orange > red > crimson, black edge and drop shadow, on white
+    L = word('GOEMON', 31, 32, BIG, .97, 1, 5.1, (0, 1, 0, 1, 0, 1))
+    put(box(30, 31, 136, 56) | grow(L, 2) - box(0, 56, 160, 60), white)
+    edge = grow(L, 1, False); put(edge | {(x + 1, y + 1) for x, y in edge}, black)
+    ramp = [A[0], A[2], B[2], C[2]]; stops = [(36, 38), (43, 45), (50, 52)]
+    def fire(x, y):
+        n = sum(y >= b for a, b in stops)
+        for a, b in stops:
+            if a <= y < b: n += (x + y) & 1
+        if (x, y - 1) not in L and n: n -= 1            # lit upper edge
+        return ramp[n]
+    put(L, fire)
+    # GALAXY KNIGHT / DYNAMITES on a ribbon of night sky
+    pink, night, cyan, _ = G
+    R1 = {(x, y) for x, y in box(40, 56, 136, 80)}
+    put(R1, night)
+    put({(42, 60), (133, 58), (131, 64), (44, 65)}, white)
+    m, w = ink('GALAXY KNIGHT', 0, 0, name='RetroSans'); h = max(y for x, y in m) + 1; m = {(x + 88 - w // 2, y + 57) for x, y in m}
+    put(m, lambda x, y: white if y < 57 + h // 2 else cyan)
+    D = word('DYNAMITES', 0, 0, MID, .64, .62, 3.0); w = max(x for x, y in D) + min(x for x, y in D) + 1; D = {(x + 88 - w // 2, y + 65) for x, y in D}
+    put(grow(D, 1), night)
+    put(D, lambda x, y: white if y < 70 or (x, y - 1) not in D and y < 74 else cyan if y < 74 or (y == 74 and x & 1) else pink)
+    # APPEARS!! on a gold burst
+    sky4, _, red, gold = pals(TITLE_PAL)[4]
+    m, w = ink('APPEARS!!', 0, 0, name='game', bold=1); X = 80 + (56 - w) // 2; m = {(x + X, y + 83) for x, y in m}
+    put(box(80, 80, 136, 94), black); put(box(81, 81, 135, 93), gold); put(m, red)
+    return done
+
+
 def title(R):
-    s = Screen(R, [0x5218]); q = s.im.load()
-    # --- green board: GANBARE
-    s.fill(32, 17, 36, 10, 2)
-    s.text(33, 19, 'GANBARE', 3, align='c', width=36, name='game')
-    # --- GOEMON: clear the old letters to white, then red with a black drop edge
-    at = s.at[0, 0x1800]; P0 = [(x, y) for y in range(30, 56) for x in range(29, 137)]
-    for x, y in P0:
-        p = at[y // 8 * 32 + x // 8] & 7
-        if y >= 31 and x < 134: q[x, y] = 3
-    for y in range(31, 46):
-        for x in range(134, 141):
-            if q[x, y] != 0: q[x, y] = 0 if at[y // 8 * 32 + x // 8] & 7 in (4, 7) else 3
-    x = 30
-    for c in 'GOEMON':
-        w, sh = BIG[c]; m = strokes(sh, w, 22, 5.4)
-        k = m.load()
-        for j in range(22):
-            for i in range(w):
-                if k[i, j]:
-                    for dx, dy in ((1, 1), (1, 0), (0, 1), (2, 1)):
-                        if 0 <= x + i + dx < 160: s.im.putpixel((x + i + dx, 31 + j + dy), 1)
-        x += w
-    x = 30
-    for c in 'GOEMON':
-        w, sh = BIG[c]; m = strokes(sh, w, 22, 5.4); s.im.paste(2, (x, 31), m); x += w
-    s.pal(120, 32, 16, 8, 0); s.fill(136, 32, 6, 8, 0)
-    # --- lower band
-    s.fill(40, 63, 97, 17, 2)
-    for i in range(40, 137):
-        for j in range(76, 80):
-            if (i + j) & 1: s.im.putpixel((i, j), 3)
-    s.fill(86, 80, 49, 12, 2); 
-    d = ImageDraw.Draw(s.im); d.line((85, 80, 85, 91), fill=1); d.line((86, 92, 134, 92), fill=1); d.line((135, 80, 135, 91), fill=1)
-    s.text(40, 61, 'GALAXY KNIGHT', 3, line=1, align='c', width=96, name='RetroSans')
-    s.text(40, 69, 'DYNAMITES', 3, line=1, align='c', width=96, name='NanoPlus', bold=1, gap=1)
-    s.text(86, 84, 'APPEARS!!', 3, line=1, align='c', width=49, name='game', bold=0)
+    s = Screen(R, [0x5218]); q = s.im.load(); at = s.at[0, 0x1800]; vm = s.pages[0]
+    old, obj, new = pals(OLD_PAL), pals(OBJ_PAL), pals(TITLE_PAL); sky = rgb(SKY)
+    T = {(x, y): old[at[y // 8 * 32 + x // 8] & 7][q[x, y]] for y in range(8, 104) for x in range(160)}
+    T = {p: rgb('000000') if c == rgb('525252') else c for p, c in T.items()}; over = {}
+    for x, y, t, p in reversed(LOGO_OBJ):
+        for r in range(16):
+            l, h = vm.v[0][t * 16 + r * 2], vm.v[0][t * 16 + r * 2 + 1]
+            for c in range(8):
+                v = (l >> 7 - c & 1) | (h >> 7 - c & 1) << 1
+                if v: over[x + c, y + r] = obj[p][v]
+    # leftovers of the Japanese lettering around the new one
+    blue = {rgb('2994de'), rgb('00397b'), rgb('3108ee')}; pale = rgb('8bdeee'); wipe = {}
+    for p in T:
+        x, y = p; c = over.get(p, T[p])
+        if 40 <= x < 90 and 80 <= y < 96 and (c in blue or c == pale):
+            wipe[p] = rgb('ee0000') if any(over.get((x, j), T[x, j]) == rgb('ffbd00') for j in range(y, 100)) else sky
+        elif 32 <= x < 40 and 56 <= y < 80 and (c in blue or c == pale) and x > 33.5 + (y - 68) * .6: wipe[p] = rgb('000000')
+        elif 136 <= x < 144 and 56 <= y < 80 and c in blue: wipe[p] = rgb('ffffff')
+        elif 44 <= x < 62 and 27 <= y < 31 and c[0] > 200 and c[1] < 80: wipe[p] = rgb('ffffff')
+    T.update(wipe); done = paint_logo(T) | set(wipe)
+    # sprites stay only where the original art still shows
+    for x, y, t, p in LOGO_OBJ:
+        for r in range(16):
+            for c in range(8):
+                if (x + c, y + r) in done:
+                    for k in (0, 1):
+                        o, i = vm.vp[0, t * 16 + r * 2 + k]; R.block(o)[i] &= ~(0x80 >> c)
+    # every cell takes the palette that fits it best
+    def dist(a, b): return 1 << 20 if (a == sky) != (b == sky) else sum((u - v) ** 2 for u, v in zip(a, b))
+    for cy in range(1, 12):
+        for cx in range(20):
+            cell = [(x, y) for y in range(cy * 8, cy * 8 + 8) for x in range(cx * 8, cx * 8 + 8)]
+            see = [p for p in cell if p in done or p not in over]; c0 = at[cy * 32 + cx] & 7
+            if not any(p in done for p in cell) and c0 > 3: continue
+            err = [sum(min(dist(T[p], c) for c in P) for p in see) for P in new]; b = min(range(8), key=lambda n: (err[n], n != c0))
+            at[cy * 32 + cx] = at[cy * 32 + cx] & 0xf8 | b
+            for p in cell: q[p] = min(range(4), key=lambda n: dist(T[p], new[b][n]))
     # --- the PUSH START plate: 10x2 tiles, 14..0B over 0A..01, copied into the map by the game
     vm = s.pages[0]; im = Image.new('P', (80, 16)); q2 = im.load(); cell = [(i, r, (0x14 if r == 0 else 0x0a) - i) for r in (0, 1) for i in range(10)]
     for i, r, t in cell:
@@ -82,18 +166,15 @@ def title(R):
             row = [q2[i * 8 + x, r * 8 + y] for x in range(8)]
             for k in (0, 1):
                 o, j = vm.vp[0, 0x1000 + t * 16 + y * 2 + k]; R.block(o)[j] = sum((v >> k & 1) << 7 - n for n, v in enumerate(row))
-    # --- sprites add colour to the old lettering: remove their pixels where the new letters are
-    keep = [(33, 18, 68, 27), (30, 31, 140, 56), (38, 62, 138, 93)]
-    P = [(120,32,0x1a),(80,64,0x20),(96,88,0x4c),(88,88,0x4a),(80,80,0x48),(72,72,0x46),(56,80,0x44),(48,80,0x42),(40,80,0x40),(136,64,0x3e),
-         (136,48,0x3c),(80,48,0x36),(72,48,0x34),(64,48,0x32),(56,48,0x30),(48,48,0x2e),(40,64,0x2c),(128,48,0x1e),(128,32,0x1c),(112,32,0x18),
-         (40,32,0x16),(32,32,0x14),(24,32,0x12),(56,24,0x08),(48,16,0x06),(24,16,0x04),(32,64,0x2a),(32,48,0x98)]
-    for x, y, t in P:
-        for r in range(16):
-            for c in range(8):
-                if any(X <= x + c < X2 and Y <= y + r < Y2 for X, Y, X2, Y2 in keep):
-                    for k in (0, 1):
-                        o, i = s.pages[0].vp[0, t * 16 + r * 2 + k]; b = R.block(o); b[i] &= ~(0x80 >> c)
     return s
+
+
+def title_palette(rom):
+    """Raw patch: background palettes 0-3 of the title screen."""
+    w = lambda c: sum((v * 31 + 127) // 255 << 5 * i for i, v in enumerate(c)).to_bytes(2, 'little')
+    old, new = (b''.join(w(c) for p in pals(P[:4]) for c in p) for P in (OLD_PAL, TITLE_PAL))
+    assert rom[TITLE_PAL_AT:TITLE_PAL_AT + 32] == old, 'title palette moved'
+    rom[TITLE_PAL_AT:TITLE_PAL_AT + 32] = new
 
 
 def continue_(R):
@@ -180,7 +261,7 @@ def bosses(R):
             (0x488d, 109, 8, 'Bonito-Flake Robo', (1, 1), 10, 'JUMBO NYARMOR X'),
             (0x49c3, 101, 16, 'Chilly-Toes Robo', (3, 1), 40, 'BULLNYAGO G'),
             (0x4aed, 109, 24, 'Valley Girl Robo', (3, 1), 40, 'NYAGAL W'),
-            (0x50fd, 109, 16, 'Science Escape Robo', (3, 1), 42, 'LOCAT V3'),
+            (0x50fd, 109, 16, 'Science Escape Robo', (3, 1), 38, 'ROCKAT V3'),
             (0x519d, 109, 8, 'Conquest Kitty King Robo', (3, 1), 8, 'DADAN DYNAMITES ZX')):
         s = Screen(R, [a]); q = s.im.load()
         s.small = small
@@ -585,7 +666,7 @@ def apply(rom, S, warn, only=None, show=None):
         rom[o:o + len(b)] = b; pos[k] += len(b); return k, a
     def patch(o, b):
         assert rom[o:o + 3] == base[o:o + 3]; rom[o:o + 3] = b
-    R.store(alloc, patch); raw(rom)
+    R.store(alloc, patch); raw(rom); title_palette(rom)
     print('  gfx space:', sum(pos[k] - start[k] for k in pos), 'bytes used,', sum(0x8000 - pos[k] for k in pos), 'left')
 
 

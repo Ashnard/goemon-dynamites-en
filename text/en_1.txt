@@ -210,7 +210,7 @@ What're you doin' way out here?{wait}
 |A fortress...
 |Ain't that the place with all the pine trees and the squirrels?{wait}
 <11.1d>{clr}<12.01>Sasuke: Sir, that is a FOREST.
-|Although I grant you, most of the letters are there...{wait}
+|Although I grant you, all of its letters are in "fortress"...{wait}
 <12.00>{clr}<11.1f>Goemon: ... ... ...{wait}
 <11.1e>{clr}A-anyway! We'll bust right into this flying fortress...
 |and give that Dynamites guy what's comin' to him!{wait}
@@ -254,8 +254,8 @@ Farewell for now!{wait}
 |<12.03>MWAHA HA HA HA HA HA HA
 HA HA HA HA HA HA HA HA!{wait}
 <12.00>{clr}{bb 0d}{if 01 d09a 1 #70}<11.1e>Goemon: So YOU'RE Dynamites!{wait}
-<11.1d>{clr}<12.01>Dynamites: Positively!
-OCTO-positively!!
+<11.1d>{clr}<12.01>Dynamites: Abso-SQUID-ly!
+And OCTO-lutely!!
 |I come from the far, far reaches of Planet Conquest! The Conquest King of all space!
 |The Galaxy Knight, Dynamites!!{wait}
 <12.00>{clr}<11.1e>Goemon: You think you're so high and mighty, huh?!
@@ -286,8 +286,8 @@ I left my Ultimate Weapon at home!
 @70
 {noskip}<11.1d>Ebisumaru: Hoo-wha?
 Then you must be Dynamites?{wait}
-<11.1d>{clr}<12.01>Dynamites: Positively!
-OCTO-positively!!
+<11.1d>{clr}<12.01>Dynamites: Abso-SQUID-ly!
+And OCTO-lutely!!
 |I come from the far, far reaches of Planet Conquest! The Conquest King of all space!
 |The Galaxy Knight, Dynamites!!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: Thanks to you, my contest is ruined!
@@ -531,7 +531,7 @@ a moment!!
 |The legendary planet, Eeearth...
 |WILL be conquered by me!
 |And now...{wait}
-<12.00>{clr}{blink<}Joe-aaaaaay!!{blink>}{wait}
+<12.00>{clr}{blink<}Zwoaaaaaay!!{blink>}{wait}
 {end}
 @101
 {noskip}{win 02 05 02 ff}Ah! Dynamites is getting away...
@@ -667,7 +667,7 @@ Your [Life Gauge] went up by one!{hold}
 <0c.03>{var 01 cb69 -}{bb 0f}{end}
 @123
 {noskip}{win 03 06 ff}{noskip}
-You got [Mr. Thisaphant]!{wait}
+You got [Mr. Herephant]!{wait}
 {clr}<0c.03>(When you continue, you will restart from this point!){hold}
 {end}
 @124

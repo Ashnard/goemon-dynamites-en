@@ -174,7 +174,7 @@ Cat Ring{end}
 @194
 Nyamite{end}
 @195
-Nyappo Gunner{end}
+Meowsketeer{end}
 @196
 Katana Nyapon{end}
 @197
@@ -194,11 +194,11 @@ Coin Runner{end}
 @204
 Wimpy Wisp{end}
 @205
-Snownyan{end}
+Darumeow{end}
 @206
 Hockey Mask{end}
 @207
-Primarole{end}
+Prima Roll{end}
 @208
 Hockey Striker{end}
 @209
@@ -224,7 +224,7 @@ Cat Scorpion{end}
 @219
 Mecha Monkey{end}
 @220
-Kinyako{end}
+Mewshroom{end}
 @221
 Kicking Tengu{end}
 @222
@@ -232,11 +232,11 @@ Cat Ball{end}
 @223
 Cat Swimmer{end}
 @224
-Typichi{end}
+Floppy Bream{end}
 @225
 Nyambow{end}
 @226
-Divebooo{end}
+Diiiver{end}
 @227
 Spynya{end}
 @228
@@ -252,11 +252,11 @@ Hagane P-4{end}
 @233
 Cat Missile{end}
 @234
-Nyappo Gunner Mk.2{end}
+Meowsketeer Mk.2{end}
 @235
 Meowbat{end}
 @236
-Mognyan{end}
+Meowle{end}
 @237
 Catranodon{end}
 @238
@@ -278,7 +278,7 @@ Nyakker{end}
 @246
 Neo Cat Cannon{end}
 @247
-Nyamper{end}
+Jumpurr{end}
 @248
 Cat Shuriken{end}
 @249
@@ -298,11 +298,11 @@ Space Mantis{end}
 @256
 V-Golem{end}
 @257
-Nyoro{end}
+Slither{end}
 @258
 Bunny Cannon{end}
 @259
-Karrotee{end}
+Rotcar{end}
 @260
 Bunny Ghost{end}
 @261
@@ -342,17 +342,17 @@ Bullnyago G{end}
 @278
 Nyagal W{end}
 @279
-Locat V3{end}
+Rockat V3{end}
 @280
 Dadan Dynamites ZX{end}
 @281
 Bell{end}
 @282
-Kettle{end}
+Rice Pot{end}
 @283
 16 Tons{end}
 @284
-Urchicken{end}
+Prickly Urchin{end}
 @285
 Mini-Nyago{end}
 @286

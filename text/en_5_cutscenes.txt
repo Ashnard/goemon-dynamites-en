@@ -28,7 +28,7 @@ MWAHA HA HA HA HA HA HA!
 Listen, and listen well!!
 ^{end}
 @480
-{noskip}From one end of the universe to the other...
+{noskip}I have the whole universe by the shoulders AND the shorts!
 ^I go from star to star conquering them all! The {c0C}Conquest King{c0D}...
 ^the Galaxy Knight,
 {c0C}Dynamites{c0D}!!
@@ -66,7 +66,7 @@ A most brazen alien indeed.
 @485
 {noskip}Dynamites: Hmph!
 {T60}{clr}I've used up all the conquest gear I brought this time...
-^so I'll be back next week with some more! It'll be DYNAMIIIITES!
+^so I'll be back to attack next WREAK with some more! It'll be DYNAMIIIITES!
 ^Until then, farewell!
 MWAHA HA HA HA HA!!
 ^Ebisumaru: What a bother! We can't have you dropping by so often!

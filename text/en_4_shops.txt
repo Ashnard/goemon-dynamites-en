@@ -229,7 +229,7 @@ SKY SHOOTING!{wait}
 |Kitsune udon! Tempura soba!
 Spaghetti, and extra-large ramen!
 |Sluuurp! Sluuurp!
-SLURRRRRRP~~~!
+SLURRR-SLIIIIP~~~!
 |"When thou slippest and slidest, a {dA}JUMP{dB} shall stop thee~~~!!"
 |...Thus it is foretold!{wait}
 {end}
@@ -418,7 +418,7 @@ Gamester: Guess which way the spinning cat'll end up facing!{wait}
 @424
 {var 84 d097 10}{bb 02}{if 01 d09a 1 #427}{var 84 d097 10}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}{setf 0021}<14.02>{end}
 @425
-{clr}<0c.03>If you get the itch, come back and see me, topknot!{wait}
+{clr}<0c.03>Come back when you get the itch, or I'll blow my topknot!{wait}
 {end}
 @426
 {clr}<0c.03><14.07>{end}

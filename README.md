@@ -3,7 +3,7 @@
 An unofficial English fan translation of *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 The story, towns, shops, minigames, menus, ending, credits and text drawn as graphics are in English.
 
-**Version 1.0-rc1** (release candidate) - [download the patch](https://github.com/Ashnard/goemon-dynamites-en/releases)
+**Version 1.0-rc2** (release candidate) - [download the patch](https://github.com/Ashnard/goemon-dynamites-en/releases)
 
 ## Screenshots
 
@@ -11,7 +11,7 @@ The story, towns, shops, minigames, menus, ending, credits and text drawn as gra
 |---|---|---|
 | ![Goemon is off in the South Country](screenshots/intro.png) | ![Dynamites, the Conquest King](screenshots/dynamites.png) | ![Innkeeper: Howdy, y'all!](screenshots/inn.png) |
 | ![Town with English inn curtains](screenshots/town.png) | ![Town shop sign](screenshots/shop.png) | ![Speed-eating minigame](screenshots/minigame.png) |
-| ![Minigame controls: mash it!!](screenshots/rules.png) | ![Boss card: Science Escape Robo Locat V3](screenshots/boss.png) | ![Giant robot battle](screenshots/impact.png) |
+| ![Minigame controls: mash it!!](screenshots/rules.png) | ![Boss card: Science Escape Robo Rockat V3](screenshots/boss.png) | ![Giant robot battle](screenshots/impact.png) |
 
 ## How to patch
 
@@ -23,11 +23,11 @@ You need your own copy of the Japanese ROM:
 | CRC32 | `2EA8D9D4` |
 | SHA-1 | `fc44dd6ac4a91ab32dc7096a364406433b48b7d8` |
 
-1. Download `goemon_dynamites_en_v1.0-rc1.bps` from the [releases page](https://github.com/Ashnard/goemon-dynamites-en/releases).
+1. Download `goemon_dynamites_en_v1.0-rc2.bps` from the [releases page](https://github.com/Ashnard/goemon-dynamites-en/releases).
 2. Open a BPS patcher, such as Floating IPS (Flips) or RomPatcher.js.
 3. Choose the patch and your Japanese ROM, then save the result as a new `.gbc` file.
 
-The patcher checks the ROM for you and refuses the wrong file. The patched ROM has SHA-1 `d81c6d327e59149be091ffd2fa7088b841fc8468`.
+The patcher checks the ROM for you and refuses the wrong file. The patched ROM has SHA-1 `ac803eb524e2ae701c64baa4dae6830e2c0df27c`.
 
 Start a fresh game or use a normal in-game save. Do not use emulator savestates made with the Japanese version.
 
