@@ -6,6 +6,8 @@ Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/goemon-en.
 English scripts are in `text/en_*.txt`, names in `text/glossary.md`, control codes in `tools/script.py`.
 New text sits in the formerly empty banks 3C-3E; the variable-width drawing code is `asm/vwf.asm`.
 
+**Choices.** The byte after a choice (`BF`) is always `00`: pressing B continues there, which closes the conversation. `build.py` adds it.
+
 **Compressed graphics.** Format and job lists are described at the top of `tools/lz.py`. Job lists live in bank 0E.
 `tools/gfx.py` unpacks a screen, lets it be redrawn, and re-packs tiles and maps. `tools/extra.py` has one function per screen.
 Some maps are first built in WRAM and copied by code (`staged=`). Some status bars use fixed tile numbers (`stable`).

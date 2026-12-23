@@ -154,6 +154,7 @@ def encode(toks):
         if t == '\n': b.append(7); continue
         if len(t) == 1: b.append(CODE[t]); continue
         p = t[1:-1].split(); n = p[0]
+        if n == 'choose': b += b'\xbf\0'   # the end code after a choice is where B goes: without it B runs on into the next message
         if n in SIMPLE: b.append(SIMPLE[n])
         elif re.match(r'T\d+$', n): b += bytes.fromhex('ba8495d0') + bytes([int(n[1:]), 0, 0xbb, 1])
         elif n == 'cells':

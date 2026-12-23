@@ -563,9 +563,10 @@ def streets(R):
         b = bytes(R.B[k[0] * 0x4000 + (k[1] | k[2] << 8) - 0x4000])
         for i in range(0, len(b) - 15, 16): where.setdefault(hashlib.md5(b[i:i + 16]).hexdigest()[:12], []).append((k, i, b[i:i + 16]))
     def px(b): return [[(b[2 * y] >> 7 - x & 1) | (b[2 * y + 1] >> 7 - x & 1) << 1 for x in range(8)] for y in range(8)]
-    def put(h, rows):
+    def put(h, rows, only=lambda k: True):
         n = b''.join(bytes((sum((v & 1) << 7 - i for i, v in enumerate(r)), sum((v >> 1) << 7 - i for i, v in enumerate(r)))) for r in rows)
         for k, i, old in where[h]:
+            if not only(k): continue
             for o in jobs[k]: R.block(o)[i:i + 16] = n
     def sign(name, draw):
         g = S[name]; im = Image.new('P', (len(g[0]) * 8, len(g) * 8)); q = im.load()
@@ -624,14 +625,18 @@ def streets(R):
                     if c == '#': im.putpixel((left + x, y), 3)
     def library(im, d): d.rectangle((2, 2, 45, 19), fill=3); word(im, 'LIBRARY', 1, 8, 46, 1, name='RetroSans')
     for n, f in (('inn', inn), ('shop', shop), ('food', food), ('library', library), ('shop2', shop2), ('food2', food)): sign(n, f)
-    # doorway plates: one tile per character of the vertical in/out signs -> arrows, EX, IT
-    art = {'6d0': (' #    # ', '##    ##', '########', '##    ##', ' #    # ', '        ', '        ', '        '),
-           '6f0': ('        ', '### # # ', '#   # # ', '##   #  ', '#   # # ', '### # # ', '        ', '        '),
-           '6e0': ('        ', ' # ###  ', ' #  #   ', ' #  #   ', ' #  #   ', ' #  #   ', '        ', '        ')}
+    # doorway plates, one tile per character: 入口 and 出口 (both leave the town) -> EX/IT, 出入口 -> arrows/EX/IT.
+    # 出 is thus EX in the towns, but arrows in the two tile sets whose plates have all three characters
+    THREE = ((0x3a, 0x67f3), (0x3b, 0x4260))
+    arrows = (' #    # ', '##    ##', '########', '##    ##', ' #    # ', '        ', '        ', '        ')
+    ex = ('        ', '### # # ', '#   # # ', '##   #  ', '#   # # ', '### # # ', '        ', '        ')
+    it = ('        ', ' # ###  ', ' #  #   ', ' #  #   ', ' #  #   ', ' #  #   ', '        ', '        ')
     b = bytes(R.B[0x30 * 0x4000 + 0x59ce - 0x4000])
-    for off, a in art.items():
-        t = b[int(off, 16):int(off, 16) + 16]; bg, ink = 3, 0
-        put(hashlib.md5(t).hexdigest()[:12], [[ink if c == '#' else bg for c in r] for r in a])
+    for off, a in ((0x6d0, None), (0x6f0, ex), (0x6e0, it)):
+        h = hashlib.md5(b[off:off + 16]).hexdigest()[:12]
+        three = lambda k: (k[0], k[1] | k[2] << 8) in THREE
+        assert {(k[0], k[1] | k[2] << 8) for k, _, _ in where[h] if three(k)} == set(THREE)
+        for t in (False, True): put(h, [[0 if c == '#' else 3 for c in r] for r in a or (arrows if t else ex)], lambda k: three(k) == t)
     return []
 
 
