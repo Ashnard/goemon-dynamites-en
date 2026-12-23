@@ -1,5 +1,7 @@
 # Ganbare Goemon: Galaxy Knight Dynamites Appears!! - English translation (Game Boy Color)
 
+[Español latino](README.es.md)
+
 An unofficial English fan translation of *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 The story, towns, shops, minigames, menus, ending, credits and text drawn as graphics are in English.
 
@@ -52,6 +54,7 @@ You need Python 3 with `Pillow`. Put your own Japanese ROM in this folder as `ro
 
 ```sh
 python -X utf8 tools/build.py    # build/goemon-en.gbc
+python -X utf8 tools/build.py es # build/goemon-es.gbc
 ```
 
 The English text is in `text/`. See the [technical notes](docs/technical.md) and [font licences](docs/fonts.md).

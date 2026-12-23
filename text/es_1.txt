@@ -1,0 +1,607 @@
+@3
+Tú{end}
+@4
+Yo{end}
+@6
+JAJAJA{end}
+@7
+conquista{end}
+@8
+tú{end}
+@9
+duelo{end}
+@16
+{win 01 04 ff}{c}Camino Humareda{pause}
+{end}
+@17
+{win 01 04 ff}{c}[Pueblo Calorón]{pause}
+{end}
+@18
+{win 01 04 ff}{c}Puente Resoplido{pause}
+{end}
+@19
+{win 01 04 ff}{c}{dA}Nyaravillosa Monedalandia{dB}{pause}
+{end}
+@20
+{win 01 04 ff}{c}Monte Nevadito{pause}
+{end}
+@21
+{win 01 04 ff}{c}[Aldea Tiritona]{pause}
+{end}
+@22
+{win 01 04 ff}{c}Loma Resbalafría{pause}
+{end}
+@23
+{win 01 04 ff}{c}{dA}Heladísima Friolandia{dB}{pause}
+{end}
+@24
+{win 01 04 ff}{c}Desierto Hermanos Fulgor{pause}
+{end}
+@25
+{win 01 04 ff}{c}Bosque Tenebrosolo{pause}
+{end}
+@26
+{win 01 04 ff}{c}Paso del Dango{pause}
+{end}
+@27
+{win 01 04 ff}{c}Cuesta Patas Arriba{pause}
+{end}
+@28
+{win 01 04 ff}{c}Pueblo Hagure de Oedo (Falso){pause}
+{end}
+@29
+{win 01 04 ff}{c}Carretera Subterránea{pause}
+{end}
+@30
+{win 01 04 ff}{c}[Pueblo Hagure Primitivo]{pause}
+{end}
+@31
+{win 01 04 ff}{c}Gran Camino de las Pruebas{pause}
+{end}
+@32
+{win 01 04 ff}{c}Fortaleza Aérea {dA}Yupi-Yupi{dB}{pause}
+{end}
+@33
+{win 01 04 ff}{c}Autopista Luuuna{pause}
+{end}
+@34
+{win 01 04 ff}{c}[Ciudad Brincópolis]{pause}
+{end}
+@35
+{win 01 04 ff}{c}Ruinas de Brincópolis{pause}
+{end}
+@36
+{win 01 04 ff}{c}Nave Madre {dA}Star Dynamites{dB}{pause}
+{end}
+@37
+{win 01 04 ff}{c}Escalera Ni Loco{pause}
+{end}
+@38
+{win 01 04 ff}{c}Cueva de los Dos Jefes{pause}
+{end}
+@62
+{win 03 06 ff}{noskip}<11.1e>Ebisumaru: ¡¿Honyo?!
+¡Pero si es Yae-chan!{wait}
+<11.1d>{clr}<12.01>Yae: ¡Qué bueno!
+¡Por fin te encuentro!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¿De veras me estabas buscando a mí?
+|No me digas, Yae-chan... que tú... que yo... que nosotros...
+¡Ñojojojojojojo! ♥{wait}
+{clr}<11.1d>{clr}<12.01>Yae: ¡Ay, por favor!
+¡¿Qué te estás imaginando?!
+|No es nada de eso... Escucha. ¡El pueblo de Oedo está en graves problemas!
+|¡De la nada apareció un alienígena, Dynamites, el Caballero Galáctico, y todo es culpa suya!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡¿Q-qué dices?!
+¡¿Dynamites, el...
+|...el Caballero {dA}ROMÁNTICO{dB}?!
+¡Ay, mamá! ¡Con ese nombre hasta me late el corazón!{wait}
+<11.1d>{clr}<12.01>Yae: ¡"Romántico" no!
+¡GALÁCTICO! ¡Ga-lác-ti-co!
+|Como sea, ¡tenemos que irnos a Oedo volando! ¡Vamos, agárrate de mí!
+|¡Ahí vamos!
+|
+{cells 3}{blink<}¡Magia de Sirena!{blink>}{wait}
+{end}
+@63
+{win 03 06 ff}{noskip}<12.01>Yae: Oye, ¿y Goemon-san dónde está?{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¿Goemon-han? Está allá en las Tierras del Sur.
+|A estas alturas ya debe estar bien bronceado, bien tropical...
+|¡hecho todo un Galán del Verano Eterno!{wait}
+<11.1d>{clr}Yae: ... ... ...{wait}
+<12.01>{clr}Bueno, lo de "galán" lo dejamos en veremos...
+|Entonces Goemon-san está en el Sur. Entendido.
+|Voy a traerlo también a él. ¡Tú adelántate a Oedo, Ebisumaru-san!{wait}
+{end}
+@64
+{noskip}{win 03 06 ff}<0c.22><0b.03>{bb 0d}{if 01 d09a 1 #65}<12.01>Sasuke: ¡Goemon-dono!
+¡Lo andaba buscando, de gozaru!{wait}
+<12.00>{clr}<11.1e>Goemon: ¡Hola, Sasuke!
+¿Qué haces por acá?{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites, de gozaru!{wait}
+<12.00>{clr}<11.1e>Goemon: ¡¿Qué dijiste?!
+|Una fortaleza...
+|¿No es esa hierba mala que crece sola en el jardín?{wait}
+<11.1d>{clr}<12.01>Sasuke: Eso no es una fortaleza, es MALEZA, de gozaru...
+|¡Y solo se parecen en el "-aleza", de gozaru!{wait}
+<12.00>{clr}<11.1f>Goemon: ... ... ...{wait}
+<11.1e>{clr}¡B-bueno, da igual! Nos metemos a esa fortaleza voladora...
+|¡y le damos su merecido al tal Dynamites!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+|¡Agárrese de este servidor!
+¡Llegamos a la fortaleza de un solo brinco, de gozaru!{wait}
+<12.00><0c.1d><0b.19>{end}
+@65
+{noskip}<12.01>Sasuke: ¡Ebisumaru-dono!
+¡Lo andaba buscando, de gozaru!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡Vaya, si es Sasuke! ¿Qué te trae por estos rumbos?{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites, de gozaru!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡¿Qué?! ¡¿En serio?!
+¡¿Una TORTALEZA voladora?!
+|¡Seguro está llenita de tortas de todos los sabores!{wait}
+<11.1d>{clr}<12.01>Sasuke: Disculpe, ¿de casualidad...
+|...está confundiendo "fortaleza" con "torta", de gozaru?
+|Ese chiste es muy rebuscado. Los niños no le van a entender, de gozaru...{wait}
+<12.00>{clr}<11.1f>Ebisumaru: ... ... ...
+|<11.1e>...¡Ñ-ñojojojojojo!
+|Bueno, dejemos eso de lado. ¡Vamos a meternos a esa fortaleza voladora!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+|¡Agárrese de este servidor!
+¡Llegamos a la fortaleza de un solo brinco, de gozaru!{wait}
+<12.00><0c.1d><0b.19>{end}
+@66
+{noskip}{win 03 06 ff}<12.01>Sasuke: Este servidor irá por Yae-chan-dono, de gozaru.{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #67}<11.1e>Goemon: ¡Bien! ¡Nosotros nos adelantamos!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+¡Con permiso!{wait}
+<12.00>{end}
+@67
+{noskip}<11.1e>Ebisumaru: ¡Pues nosotros nos vamos adelantando!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+¡Con permiso!{wait}
+<12.00>{end}
+@68
+{win 03 06 ff}{noskip}<0b.04><12.01>Dynamites: ¡Vaya! ¡Miren que llegar hasta acá!
+|Ustedes son los primeros que lo logran... ¡Los Teeerrícolas no son tan torpes!
+|<12.03>¡MUAJAJAJAJAJAJAJAJA
+JAJAJAJAJAJAJAJA!{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #70}<11.1e>Goemon: ¡¿Así que TÚ eres Dynamites?!{wait}
+<11.1d>{clr}<12.01>Dynamites: ¡CALAMARO que sí!
+¡¡PULPOr supuesto!!
+|¡Vengo de los confines del espacio, del Planeta Conquista! ¡El Rey de la Conquista!
+|¡¡Dynamites, el Caballero Galáctico!!{wait}
+<12.00>{clr}<11.1e>Goemon: ¡¿Y a ti qué te pasa, creído?!
+|¡Rey de la Conquista o Rey de la Cobija, me da igual!
+¡¡Eres un fastidio!!
+|¡A ver, a ver, a ver! ¡¡Me dejas el Pueblo Hagure como estaba, pero ya!!{wait}
+<11.1d>{clr}<12.03>Dynamites: ¡MUAJAJAJA
+JAJAJAJAJAJAJAJAJAJA!
+|<12.04>¡Pues {dA}no quiero{dB}!
+|¡Conquistar es mi {c0C}razón de vivir{c0D}! ¡Mi hobby! ¡¡MI VIDA!!{wait}
+<12.00>{clr}<11.1e>Goemon: ¡Entonces te voy a obligar por las malas!{wait}
+<11.1d>{clr}<12.01>Dynamites: ¡Ohooo! ¿Conque por las malas?
+|¡Qué divertido! ¡A toda buena conquista le hace falta un duelo!
+|<12.04>¡A ver, un momentito!
+|<12.08>Eeeh, si por aquí la traía...
+|... ... ☠{wait}
+<0c.1f><12.09>{T90}<12.04>{clr}¡P-pero qué vergüenza!
+¡Se me olvidó traer mi Arma Definitiva!
+|Voy rapidito por ella y ya vuelvo...
+|<12.01>¡Hasta entonces, sayonaraaa!{wait}<12.00>{end}
+@69
+{win 03 06 ff}{noskip}{bb 0d}{if 01 d09a 1 #71}<11.1e>Goemon: ¡E-ese desgraciado...!
+|¡Mucho bla, bla, bla, y se nos escapó!
+|¡Pero de mí no te escapas!
+|
+{cells 1}{blink<}¡Come on! ¡Impaaaaact!{blink>}{wait}
+<0a.04><11.1d>{end}
+@70
+{noskip}<11.1d>Ebisumaru: ¿Hoheee?
+¿De veras usted es Dynamites?{wait}
+<11.1d>{clr}<12.01>Dynamites: ¡CALAMARO que sí!
+¡¡PULPOr supuesto!!
+|¡Vengo de los confines del espacio, del Planeta Conquista! ¡El Rey de la Conquista!
+|¡¡Dynamites, el Caballero Galáctico!!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡Por su culpa se arruinó mi concurso!
+|Los manjares de todo el país...{wait}
+<11.1d>{clr}<12.01>Dynamites: Tarde o temprano, también la comida de Japooón...
+|¡será toda conquista mía!
+|<12.04>¡¡Por algo soy el Rey de la Conquista!!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡Ah, no! ¡Eso sí que no!
+|¡"Conquistar" los manjares de todo el país es la misión...
+|que en mi familia pasa de padre a hijo único!
+|¡Eso sí no se lo perdono, fíjese!{wait}
+<11.1d>{clr}<12.01>Dynamites: ¡Ohooo!
+|O sea que me estás retando... ¡Qué divertido!
+|¡A toda buena conquista le hace falta un retador!
+|<12.04>¡A ver, un momentito!
+|<12.08>Eeeh, si por aquí la traía...
+|... ... ☠{wait}
+<0c.1f><12.09>{T90}<12.04>{clr}¡P-pero qué vergüenza!
+Se me olvidó traer mi Arma Definitiva...
+|Voy rapidito por ella y ya vuelvo...
+|<12.01>¡Hasta entonces, sayonaraaa!{wait}<12.00>{end}
+@71
+{noskip}<11.1e>Ebisumaru: ¡E-espéreseee!
+|¡No se me va a escapaaar!
+|
+{cells 1}{blink<}¡Come on! ¡Impaaaaact!{blink>}{wait}
+<0a.04><11.1d>{end}
+@72
+{win 03 06 ff}{noskip}<0b.04><12.03>Dynamites: ¡MUAJAJAJAJA...!
+|<12.01>Te estaba esperando...
+|¡Con necios como tú, conquistar es más sabroso!{wait}
+<12.00>{clr}{bb 0d}{if 01 d09a 1 #73}<11.1e>Goemon: ¡Ya cállate!
+|¡Ahora sí te voy a hacer puré!{wait}
+<11.1d>{clr}<12.03>Dynamites: ¡MUAJAJAJAJA...!
+|<12.01>¿Puré? A mí me gusta con mantequilla...
+|Pues entonces...
+|<12.06>¡con esta Arma Definitiva los voy a conquistar a todos!
+|<12.07><0c.24>
+{cells 5}{blink<}¡Din-don! ♪{blink>}{wait}
+{clr}<11.1f>Goemon: ¿Eh?
+|<12.03>Dynamites: ¡MUAJAJAJAJA...!
+|<12.01>Me equivoqué...
+|Ese es mi botón para programas de concursos...
+|<12.08>Eeeeh, a ver...
+|... ... ...
+|... ...
+|<12.09><0c.1f>(¡Ah! ...Aquí está ♥)
+|<12.01>¡Fiu! Perdón por la demora.
+|¡Tú!
+¿Te gusta la gravedad cero?{wait}
+<12.00>{clr}<11.1e>Goemon: ¿Gravedad cero?{wait}
+<11.1d>{clr}<12.04>Dynamites: ¡Así es! ¡Gravedad cero, y besos al por MUAC-yor!
+|<12.01>¡Sal ya, Besonauta!
+|<12.06>{T60}<12.07><0c.27>
+{cells 6}{dA}¡Clic!{dB}{wait}
+<12.01>{clr}¡Disfrútenlo con calmita!{wait}
+<12.00><0a.04>{end}
+@73
+{noskip}<11.1e>Ebisumaru: ¡¿Cómo que "sabroso"?!
+|¡Ahora sí lo vamos a hacer migajas!{wait}
+<11.1d>{clr}<12.03>Dynamites: ¡MUAJAJAJAJA...!
+|<12.01>La verdad, más que las migajas, a mí me gusta el pan entero, calentito...{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡A mí también me {dA}encanta{dB}! ♥{wait}
+<11.1d>{clr}<12.01>Dynamites: Mmmmm...
+|...Bueno, dejando eso de lado...
+|<12.06>¡con esta Arma Definitiva los voy a conquistar a todos!
+|<12.07><0c.24>
+{cells 5}{blink<}¡Din-don! ♪{blink>}{wait}
+{clr}<11.1f>Ebisumaru: ¿Honyo?
+|<12.03>Dynamites: ¡MUAJAJAJAJA...!
+|<12.01>Me equivoqué...
+|Ese es mi botón para programas de concursos...
+|<12.08>Eeeeh, a ver...
+|... ... ...
+|... ...
+|<12.09><0c.1f>(¡Ah! ...Aquí está ♥)
+|<12.01>¡Fiu! Perdón por la demora.
+|¡Tú!
+¿Te gusta la gravedad cero?{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¿Gravedad cero, dice?{wait}
+<11.1d>{clr}<12.04>Dynamites: ¡Así es! ¡Gravedad cero, y besos al por MUAC-yor!
+|<12.01>¡Sal ya, Besonauta!
+|<12.06>{T60}<12.07><0c.27>
+{cells 6}{dA}¡Clic!{dB}{wait}
+<12.01>{clr}¡Disfrútenlo con calmita!{wait}
+<12.00><0a.04>{end}
+@74
+{win 03 06 ff}{noskip}<0b.04>{bb 0d}{if 01 d09a 1 #75}<11.1e>Goemon: Guácala, qué asco... ☠
+|¡Maldición! ¡¡Esta sí no te la perdono!!
+|
+{cells 1}{blink<}¡Come on! ¡Impaaaaact!{blink>}{wait}
+<0a.04><11.1d>{end}
+@75
+{noskip}<11.1e>Ebisumaru: A-ay, como que me da vueltas la cabeza...
+|¡Pero no me voy a rendiiir!
+|
+{cells 1}{blink<}¡Come on! ¡Impaaaaact!{blink>}{wait}
+<0a.04><11.1d>{end}
+@76
+Dicen que por todos lados andan unos michis mecánicos haciendo maldades.
+|Hasta el Campeonato de Lanzamiento de Monedas quedó hecho un desastre.{hold}{end}
+@77
+Óigame bien, compadre: ¡aquí en el pueblo no ande golpeando gente porque sí!
+|¡Si lo hace, los guardias lo van a dejar lleno de moretones!{hold}{end}
+@78
+¡Cuidado, compadre, que en el pueblo hay ladrones!
+|Pero si le roban, ¡un hombre de verdad va y lo recupera!{hold}{end}
+@79
+Dicen que si agarras los Maneki-neko que hay en el camino...
+|¡te pasan cosas buenas!
+|Por algo son gatitos de la suerte, ¿no? ♪{hold}{end}
+@80
+Esos michis mecánicos que andan de malvados...
+|dicen que bajan de una nave grandota que flota allá en el cielo de Oedooo...{hold}{end}
+@81
+Los michitos no debelían poltalse mal...
+|Mejol que se metan al kotatsu con nosotlos, ¿veldá? ♪{hold}{end}
+@82
+Adivina, adivinador: ¿qué cosa es una sola, pero siempre dice que son dos?
+|... ... ...
+|... ... ... ... ...
+|¡La DOS-is!
+|... ...
+|Ay, qué malo salió...{hold}{end}
+@83
+Se dice que los Maneki-neko tienen un súper poder milagroso...
+|que saca tu fuerza escondida.{hold}{end}
+@84
+¡Ay, nooo! ¡Yo odio el fríooo!
+|Y cuando hace tanto que el camino se pone todo resbaloso...
+|¡lo odio todavía más! ☠{hold}{end}
+@85
+Conquistaron el pueblo en un santiamén...
+|y luego nos trajeron hasta acá en un tren secreto...
+|Se siente tan feo como pegarte en el dedo chiquito del pie con la esquina del ropero...{hold}{end}
+@86
+Por aquí corre el magma, así que hace un poquito de calor, ¿verdaaad?
+|Por eso todos andamos con poquita ropa...
+|...¿Eh?
+|¿Que por qué yo llevo un kimono normal?
+|Ji, ji...
+|Eso es un S-E-C-R-E-T-O de adultos ♥{hold}{end}
+@87
+Pues sí, esto es puro pedregal y está VERY HOT...
+|¡pero cuando te acostumbras, se vive muy a gusto!{hold}{end}
+@88
+Omitsu-chan: Cuando los michis mecánicos nos trajeron hasta acá...
+|la verdad me asusté un poquito...
+|pero ya hasta estrenamos local...
+|¡y seguimos abiertos, como siempre!
+|...Aunque...
+|lo malo es que ya no viene tanta clientela.{hold}{end}
+@89
+El Venerable Pyon, que vive en esta ciudad...
+|¡es el único Conejiano que ha machacado el misterioso Mochi del Espacio-Tiempo, rabi!{hold}{end}
+@90
+Los Rateroides tienen patas para comer...
+|y otras patas especiales para robar carteras. ¡Cuidado, rabi!{hold}{end}
+@91
+Venerable Pyon: Usa, usa, usa, usa...
+|En las Ruinas de Brincópolis, más allá de esta ciudad...
+|hay un mochi dinámicamente blandibundo, el del Espacio-Tiempo...
+|que te deja brincar por el tiempo y el espacio, rabi.
+|Quien tenga valor, que vaya y machaque ese mochi, rabi.{hold}{end}
+@92
+La Tierra es famosa en todo el universo como el planeta legendario...
+|que nadie ha podido conquistar, rabi.{hold}{end}
+@93
+El Planeta Conquista, el de Dynamites...
+|está lejísimos, pero lejiiísimos, rabi.
+|Si no usas el warp para cruzar el espacio-tiempo...
+|llegas hecho una pasita, rabi.{hold}{end}
+@94
+{win 03 06 ff}{noskip}<12.01>Nyapon: ¡Anya nya nya nya nya!
+|¡Miren que ya llegaron hasta acá, nyaaa!{wait}
+<12.00>{clr}<11.1e>Goemon: ¡¿Y ustedes quiénes son, a ver?!
+|Yo que me iba a lucir en grande...
+|¡en el Campeonato de Lanzamiento de Monedas, y me lo echaron a perder!
+|¡¿Qué es lo que andan tramando?!{wait}
+<11.1d>{clr}<12.01>Nyapon: ¡Yo soy un robot conquistador espacial, nya!
+|¡Por órdenes de Dynamites-sama, el Caballero Galáctico, estamos conquistando Japooón, nya!
+|¡Nyadie estorba a Dynamites-sama mientras yo esté aquí, nyaaa!
+|<0c.27>
+{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{wait}<12.00>{end}
+@95
+{win 03 06 ff}{noskip}<12.01>Nyahover: ¡Nya, nyaaa!
+|¡Eres el primero que llega hasta acá, nyaaa!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: ¡Ustedes...!
+|Mi gran ilusión, probar los manjares de todo el país...
+¡y me la echaron a perdeeer!
+|¡¡Esta sí que no se las perdono, fíjense!!{wait}
+<11.1d>{clr}<12.01>Nyahover: ¡No me dinyas!
+|Parece que tienes quejas de nuestra conquista, nya.
+|¡Pues ahora te quito las nyanas de quejarte, nyaaa!
+|<0c.27>
+{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{wait}<12.00>{end}
+@96
+{win 03 06 ff}{noskip}{bb 0d}{if 01 d09a 1 #97}<11.1e>Goemon: ¡Oye, tú!
+|¡¿Qué le hicieron al Pueblo Hagure?!
+|¡¿Y dónde tienen a Omitsu-chan, la reina de mi corazón?!{wait}
+<11.1d>{clr}<12.01>Hagane-chan: ¡Nya, nya, nya, nya!
+|Ya olvida a esa tal Omitsu...
+|¡Yo estoy mucho más linda, nya!
+|¡Ven, que te hago cariñitos con las garras, nyaaa!
+|<0c.27>
+{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{wait}<12.00>{end}
+@97
+{noskip}<11.1e>Ebisumaru: ¡¿Usted fue quien dejó así al Pueblo Hagure?!
+|Otra vez, mi gran ilusión...
+|Mis adorados dangos de Omitsu-chan... ¡¿Dónde los metiooó?!{wait}
+<11.1d>{clr}<12.01>Hagane-chan: ¡Nya, nya, nya, nya!
+|Más que los dangos de esa tal Omitsu...
+|¡Yo te voy a servir algo mejor: golpes, hasta que te hartes, nya!
+|<0c.27>
+{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{wait}<12.00>{end}
+@98
+{win 02 05 ff}{noskip}{cells 2}{dA}[{dB}{cells 1}{blink<}¡Área superada!{blink>}{cell}{dA}]{dB}
+{var 84 d095 f0}{bb 01}{end}
+@99
+{noskip}{win 02 05 03 ff}¡¡Les dije que me
+esperaran!!
+|Miren que perseguirme hasta acá...
+|{win 04 05 01 ff}¡¿Y tú crees que vamos a estar aguantando...
+|tus jueguitos de conquista toda la vida?!
+|{win 04 05 02 ff}¡La pura verdad!
+|¡Además, ya me ruge la panza!
+|{win 04 05 03 ff}¡Hmpf!
+|¡Qué desesperados!
+|Pues no queda otra...
+|¡¡Aquí mismo acabo con ustedes!!
+|{blink<}¡Robot de Escape!{blink>}{wait}
+{clr}Modo Batalla...
+{cells 1}{blink<}¡ENCENDIDO!{blink>}{wait}
+<0c.27>{end}
+@100
+{noskip}<0b.04>{win 02 05 03 ff}<12.01>¡Hmpf!
+|¡Pega duro, para ser un robot de comedia!
+|¡Pero hasta aquí llegó!
+|A la Tieeerra, el planeta legendario...
+|¡la voy a conquistar, cueste lo que cueste!
+|Y ahora...{wait}
+<12.00>{clr}{blink<}¡JOEEEEEEI!{blink>}{wait}
+{end}
+@101
+{noskip}{win 02 05 02 ff}¡Ah! ¡Dynamites se nos escapa...
+|...y va para la Luna!
+|{win 04 05 01 ff}¡Bien! ¡¡Pues nosotros también vamos a la Luna!!
+|{win 04 05 00 ff}{cells 2}{dA}[{dB}{cells 1}{blink<}¡Área superada!{blink>}{cell}{dA}]{dB}
+<0b.14>{var 84 d095 f0}{bb 01}{end}
+@102
+{noskip}{win 02 05 03 ff}¡Así que se libraron de mi Besonauta!
+|{win 04 05 01 ff}¡Ja!
+|¡A ese trompudo me lo sacudí como si nada!
+|{win 04 05 02 ff}No, pues yo ya no puedo más...
+|{win 04 05 03 ff}¡MUAJAJAJAJA
+JAJAJAJAJA!
+|¡Mmm, bien! ¡¡Muy bien!!
+|¡Así me gusta...
+|¡¡Sí que vale la pena conquistarlos!!
+|Ya que me han divertido tanto...
+|les voy a mostrar mi verdadero poder...
+|¡¡Miren mi ACCIÓN DE COMBATE ROMÁNTICA!!{wait}
+<0c.27>{end}
+@103
+{noskip}{win 02 05 03 ff}¡MUAJAJAJA
+JAJAJAJA!
+|¡Al final, a ti también te voy a conquistar!{wait}
+{end}
+@104
+{win 03 06 ff}{noskip}Goemon: ¡Oh! ¿Una casa de té...?
+|Ya me ruge la panza. ¡Voy a comerme un dango!
+|{win 00 ff}{win 03 06 ff}<0c.22>☆ Mientras tanto,
+Ebisumaru...{hold}
+{setf 0019}{end}
+@105
+{noskip}{win 03 06 ff}<11.1e>Ebisumaru: ¡¿Hoheee?!
+¡¡Goemon-han!!{wait}
+<11.1d>{clr}<12.01>Goemon: ¡Pero si es Ebisumaru! ¿Qué haces en un lugar como este?{wait}
+<12.00>{clr}{win 00 ff}{win 03 06 ff}<0c.22>☆ Goemon y Ebisumaru se pusieron al tanto de todo lo ocurrido...
+|<12.01>Goemon: ¡O sea que todo es obra del tal Dynamites!
+|¡No hay tiempo que perder! ¡Vámonos volando al Pueblo Hagure de Oedo!{wait}
+<12.00>{clr}<11.1e>Ebisumaru: Pero antes, unos dangos... *GRUÑIDO*{wait}
+<11.1d>{clr}<0b.14>¡Ya puedes cambiar entre Goemon y Ebisumaru!
+(¡Hazlo desde la pausa!)
+{var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}
+@106
+{win 03 06 ff}{noskip}Ebisumaru: ¡Ñojo! ♥
+¡Unos dangos!
+|(GRRRUUUUUUÑIDO)
+|Sé que llevo prisa, pero ya sabe: panza vacía no gana... este... ¡no sé qué cosa!
+|{win 00 ff}{win 03 06 ff}<0c.22>☆ Mientras tanto,
+Goemon...{hold}
+{setf 001a}{end}
+@107
+{noskip}{win 03 06 ff}<11.1e>Goemon: ¡Pero si es Ebisumaru! ¿Qué haces en un lugar como este?{wait}
+<11.1d>{clr}<12.01>Ebisumaru: ¡¿Hoheee?!
+¡¡Goemon-han!!
+|¿Y eso? ¿No viene Yae-chan con usted?{wait}
+<12.00>{clr}<11.1e>Goemon: No, a Yae-chan no la he visto...
+|Mejor dime, ¿qué pasa con esos michis mecánicos que andan por todos lados?{wait}
+<11.1d>{clr}{win 00 ff}{win 03 06 ff}<0c.22>☆ Goemon y Ebisumaru se pusieron al tanto de todo lo ocurrido...
+|<11.1e>Goemon: ¡O sea que todo es obra del tal Dynamites!
+|¡No hay tiempo que perder! ¡Vámonos volando al Pueblo Hagure de Oedo!{wait}
+<11.1d>{clr}<12.01>Ebisumaru: Goemon-han...
+|Pero antes, solo otros diez dangos...{wait}
+<12.00>{clr}<0b.14>¡Ya puedes cambiar entre Goemon y Ebisumaru!
+(¡Hazlo desde la pausa!)
+{var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}
+@108
+{noskip}{win 03 06 ff}{var 02 cb67 -}{if 01 cb67 5 #112}{if 01 cb67 4 #111}{if 01 cb67 3 #110}{if 01 cb67 2 #109}¡Conseguiste el primer
+[Maneki-neko de Plata]!{wait}
+<0c.03>{end}
+@109
+{noskip}¡Conseguiste el segundo
+[Maneki-neko de Plata]!{wait}
+<0c.03>{end}
+@110
+{noskip}¡Conseguiste el tercer
+[Maneki-neko de Plata]!{wait}
+<0c.03>{end}
+@111
+{noskip}¡Conseguiste el cuarto
+[Maneki-neko de Plata]!{wait}
+<0c.03>{end}
+@112
+{noskip}¡Juntaste los cinco
+[Maneki-neko de Plata]!{wait}
+{clr}<0c.17>¡La pipa de Goemon es más poderosa! ¡Ahora es la [Pipa de Fuego]!
+|(¡Ya puedes destruir ciertas paredes!){hold}
+<0c.03>{setf 001d}{bb 10}{end}
+@113
+{noskip}{win 03 06 ff}{var 02 cb66 -}{if 01 cb66 5 #117}{if 01 cb66 4 #116}{if 01 cb66 3 #115}{if 01 cb66 2 #114}¡Conseguiste el primer
+[Maneki-neko Negro]!{wait}
+<0c.03>{end}
+@114
+{noskip}¡Conseguiste el segundo
+[Maneki-neko Negro]!{wait}
+<0c.03>{end}
+@115
+{noskip}¡Conseguiste el tercer
+[Maneki-neko Negro]!{wait}
+<0c.03>{end}
+@116
+{noskip}¡Conseguiste el cuarto
+[Maneki-neko Negro]!{wait}
+<0c.03>{end}
+@117
+{noskip}¡Juntaste los cinco
+[Maneki-neko Negros]!{wait}
+{clr}<0c.17>¡Ebisumaru ya puede usar el [Jutsu Chibi-Ebisun]!
+|¡Ojo: como Chibi-Ebisun no puedes atacar!
+|(¡Elige a Chibi-Ebisun al cambiar de personaje!){hold}
+<0c.03>{setf 001c}{end}
+@118
+{noskip}{win 03 06 ff}{var 02 cb68 -}{var 02 cb69 -}{if 01 cb69 5 #122}{if 01 cb69 4 #121}{if 01 cb69 3 #120}{if 01 cb69 2 #119}¡Conseguiste el primer
+[Maneki-neko de Oro]!{wait}
+<0c.03>{end}
+@119
+{noskip}¡Conseguiste el segundo
+[Maneki-neko de Oro]!{wait}
+<0c.03>{end}
+@120
+{noskip}¡Conseguiste el tercer
+[Maneki-neko de Oro]!{wait}
+<0c.03>{end}
+@121
+{noskip}¡Conseguiste el cuarto
+[Maneki-neko de Oro]!{wait}
+<0c.03>{end}
+@122
+{noskip}¡Juntaste los cinco
+[Maneki-neko de Oro]!{wait}
+{clr}<0c.28>
+¡Tu [Barra de Salud] aumentó en uno!{hold}
+<0c.03>{var 01 cb69 -}{bb 0f}{end}
+@123
+{noskip}{win 03 06 ff}{noskip}
+¡Conseguiste a [Aquielefante-kun]!{wait}
+{clr}<0c.03>(¡Si continúas, vuelves a empezar desde AQUÍ!){hold}
+{end}
+@124
+{noskip}{ifset 0017 #125}<0c.27>{cells 3}{blink<}{dA}¡Victoria perfecta!{dB}{blink>}{wait}
+{clr}<0c.0d>¡Aparecieron [dos] niveles nuevos en el mapa!{wait}
+{setf 0017}{end}
+@125
+{noskip}<0c.27>{cells 3}{blink<}¡Eres el mejor!{blink>}{wait}
+{end}
+@126
+{win 02 05 ff}¿Escribir en tu diario?
+{choice 02}{goto #127}Escribir{goto #130}No{choose}
+@127
+{clr}<0c.03>Se borra lo anterior. ¿Seguro?
+{choice 02}{goto #128}¡Sí!{goto #130}No{choose}
+@128
+{clr}{bb 13}{if 01 d09a 1 #129}<0c.24>¡Tu partida se guardó!{wait}
+{end}
+@129
+{clr}<0c.08>No se pudo guardar...{wait}
+{end}
+@130
+{clr}<0c.03>Pues váyase con cuidado...{wait}
+{end}

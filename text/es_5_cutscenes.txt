@@ -1,0 +1,130 @@
+@474
+{noskip}Este es el [Pueblo Hagure] de Oedo...
+^Siempre hay mucho ambiente, pero hoy está un poco callado...
+^Y con razón...
+{T60}{clr}Goemon y Ebisumaru, el dúo más ruidoso, no se ven por ningún lado...
+^{end}
+@475
+{noskip}Resulta que Goemon se fue a las [Tierras del Sur]...
+^al Campeonato Nacional de Lanzamiento de Monedas...
+^{end}
+@476
+{noskip}Y Ebisumaru anda en las
+[Tierras de la Nieve]...
+^compitiendo en el Gran Torneo Nacional de Comer Rápido.
+^{end}
+@477
+{noskip}Pero la calma no iba a durar mucho...
+^{end}
+@478
+{noskip}Desde los confines del espacio, un objeto misterioso venía volando hacia la Tierra...
+^{end}
+@479
+{noskip}Voz misteriosa:
+¡MUAJAJAJAJAJAJAJAJA!
+^¡Gente de la Tieeerra!
+¡¡Escúchenme bieeen!!
+^{end}
+@480
+{noskip}¡Yo recorro todo el universo de cabo a NABO!
+^¡Conquisto estrella tras estrella! Soy el {c0C}Rey de la Conquista{c0D}...
+^¡¡{c0C}Dynamites{c0D},
+el Caballero Galáctico!!
+^Hasta el planeta legendario que ningún otro alien pudo conquistar, la Tieeerra...
+^¡he venido desde lejísimos, solo para conquistarlo!
+^¡Y voy a empezar por conquistar este tal Japooón!
+¡¡DYNAMIIIITES!!
+^{end}
+@481
+{noskip}¡JAAAJAJAJAJAJAJAJA
+JAJAJAJAJAJAJAJAJAJA
+JAJAJAJAJAJAJAJAJA!
+{T60}{clr}{end}
+@482
+{noskip}Yae: Esto es terrible. ¡Hay que hacer algo, y rápido!
+^Sasuke: Mmmmmh...
+Qué alien-dono tan descarado, de gozaru.
+^Creo que en este caso...
+{T60}{clr}convendría pedirles ayuda a Goemon-dono y compañía, de gozaru...
+^Yae: Tienes razón.
+{T60}{clr}No sabemos qué tan fuerte es ese alien, el tal Dynamites...
+^Sasuke: Pero hoy, ni a Goemon-dono ni a Ebisumaru-dono...
+^los he visto por ningún lado, de gozaru.
+^Yae: Pues no queda otra...
+¡Vamos a separarnos para buscarlos!
+^{end}
+@483
+{noskip}Con su Ejército de Michis Mecánicos, Dynamites...
+^¡empezó a conquistar Japón, región por región!
+^Y al arruinar los torneos del Sur y de la Nieve...
+^la furia de Goemon y Ebisumaru llegó al tope...
+^{end}
+@484
+{noskip}Goemon: ¡Rayos! ¡Esos gatos me la van a pagar!
+^Ebisumaru: Con la comida no se juega, ¿eeeh...?
+{T90}{setf 001f}{end}
+@485
+{noskip}Dynamites: ¡Hmpf!
+{T60}{clr}Ya se me acabaron los aparatos de conquista que traje...
+^así que voy por más. ¡Y en una semana vengo de VISITA!
+^...¡Digo, de INVASIÓN!
+¡DYNAMIIITES! ¡Sayonara!
+¡MUAJAJAJAJA!
+^Ebisumaru: ¡Ay, no! ¡Si nos visita tan seguido, va a ser una lata!
+^Goemon: ¡Maldición!
+¡¡Vuelve acáááá!!
+^{end}
+@486
+{noskip}<0c.20>Cronómetro de Peligro:
+YA CASI ES PELIGROSO, NYA.
+^<0c.20>Cronómetro de Peligro:
+UY, NO, CREO QUE YA SE PASÓ, NYA...
+^{end}
+@487
+{noskip}Dynamites: {blink<}¡Ay, nooo!{blink>}
+{T60}{clr}Si uso el cohete espacial de mi espalda más de tres minutos...
+{T60}{clr}se prende fuego lo que llevo en la cintura...
+{T60}{clr}algo tan poderoso que podría destruir el universo entero...
+{T60}{clr}¡mi {dA}Súper Dinamicinturón{dB}! ¡Se me había olvidado!
+^Goemon: ¡¿Q-qué dijiste?!
+{T60}{clr}{end}
+@488
+{noskip}Dynamites: ¡Ay! ¡A-ay...!
+^Ebisumaru: Uy, esto ya se puso feooo...
+^Dynamites: ¡Ay! ¡A-ay!
+¡Ayayayayayay...!
+^{end}
+@489
+{noskip}Goemon y Ebisumaru: ¿Eh...?
+^{end}
+@490
+{noskip}Dynamites:
+{cells 1}{blink<}¡NUOOOOOOOOOOOOOH!{blink>}
+^¡Q-que alguien
+me detengaaaaa!
+^Aunque, la verdad...
+{T60}{clr}me duele la panza, ¡pero qué bueno que hice mis abdominaleeeeees!
+^{end}
+@491
+{noskip}Ebisumaru: Uy, uy, uy, uy...
+Salió volando quién sabe a dónde...
+^{end}
+@492
+{noskip}Goemon: ¿Y esa era la explosión que iba a destruir el universo?
+^Ebisumaru: Yo creo que como nunca lo había usado...
+^se le humedeció la pólvora, ¿no cree...?
+^Goemon: Pero... ¿de veras esto va a acabar así?
+^{end}
+@493
+{noskip}Mientras tanto...
+^{end}
+@494
+{noskip}{dA}Yae{dB} y {dA}Sasuke{dB} seguían buscando a Goemon y compañía por todo Japón...
+^{end}
+@495
+{noskip}Goemon: Oigan, oigan...
+¡¿De veras está bien asíii?!
+^{end}
+@496
+{noskip}Ebisumaru: Pues yo digo que así está bien, ¿no...?
+{T90}{setf 0020}{end}

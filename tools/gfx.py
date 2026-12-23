@@ -2,7 +2,8 @@
 Colours are palette indices 0-3; every cell keeps its palette unless changed with pal()."""
 import os, sys
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-import lz, scenes
+import lz, scenes, lang_es
+from mkfont import LANG
 from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = 0xe * 0x4000 - 0x4000            # job lists live in bank 0E: file offset = E + address
@@ -32,6 +33,7 @@ def _game(s, bold=0):
 
 def mask(s, name='RetroSans', size=16, bold=0, gap=0, lead=0):
     """1-bit mask of a string, cropped to its ink; '\\n' makes centred lines."""
+    if LANG == 'es': s, name, bold = lang_es.look(s, name, bold)
     if name == 'game': return _game(s, bold)
     lines = []
     for ln in s.split('\n'):

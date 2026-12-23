@@ -1,0 +1,557 @@
+@295
+{clr}Tendero: ¡Adelante, compadre!
+¿Qué va a llevar?{wait}
+{end}
+@296
+{bb 06}{if 01 d09a 1 #297}{bb 07}{if 01 d09a 1 #298}{clr}<0c.08>Me va a disculpar, compadre, pero no le alcanza el dinero...
+|¿Le muestro otra cosa?
+(A: Sí  B: Salir){wait}
+{end}
+@297
+{clr}<0c.08>Oiga, compadre, si de esos ya tiene uno.
+|¿Le muestro otra cosa?
+(A: Sí  B: Salir){wait}
+{end}
+@298
+{clr}<0c.27>¡Muchas gracias, compadre!
+|¿Se le ofrece algo más?
+(A: Sí  B: Salir){wait}
+{end}
+@299
+{clr}Tendero: ¡Pase, pase usté!
+¿Qué se va a llevar?{wait}
+{end}
+@300
+{bb 06}{if 01 d09a 1 #301}{bb 07}{if 01 d09a 1 #302}{clr}<0c.08>Uuuh, qué pena, pero no le alcanza pa' eso.
+|¿Y otra cosita no quiere?
+(A: Sí  B: Salir){wait}
+{end}
+@301
+{clr}<0c.08>Pero si de eso ya tiene uno usté.
+|¿Y otra cosita no quiere?
+(A: Sí  B: Salir){wait}
+{end}
+@302
+{clr}<0c.27>¡Dios se lo pague, patroncito!
+|¿Qué más va a querer usté?
+(A: Sí  B: Salir){wait}
+{end}
+@303
+Tendero: ¡Pasa, hijito!
+¿Qué vas a querer, eeeh?{wait}
+{end}
+@304
+{bb 0e}{if 01 d09a 1 #307}{bb 06}{if 01 d09a 1 #305}{bb 07}{if 01 d09a 1 #306}{clr}<0c.08>Ay, hijito, parece que no te alcanza, eeeh.
+|¿Vas a querer otra cosa, hijito?
+(A: Sí  B: Salir){wait}
+{end}
+@305
+{clr}<0c.08>De ese parece que ya tienes uno, hijito.
+|¿Vas a querer otra cosa, hijito?
+(A: Sí  B: Salir){wait}
+{end}
+@306
+{clr}<0c.27>¡Muchas gracias, hijito!
+|¿Te hace falta algo más, hijito?
+(A: Sí  B: Salir){wait}
+{end}
+@307
+{clr}<0c.08>Aunque compres más, ya no te caben más vidas, hijito.
+|¿Te hace falta algo más, hijito?
+(A: Sí  B: Salir){wait}
+{end}
+@308
+Tendero: ¡Bienvenido, guge!
+¿Tú qué querer, gugege?{wait}
+{end}
+@309
+{bb 06}{if 01 d09a 1 #310}{bb 07}{if 01 d09a 1 #311}{clr}<0c.08>¡Uy!
+Tú no tener dinero, gugege.
+|¿Tú querer otra cosa, guge?
+(A: Sí  B: Salir){wait}
+{end}
+@310
+{clr}<0c.08>Tú ya tener eso, gugegege.
+|¿Tú querer otra cosa, guge?
+(A: Sí  B: Salir){wait}
+{end}
+@311
+{clr}<0c.27>¡Zankiu, gugege!
+|¿Tú querer más, gugegege?
+(A: Sí  B: Salir){wait}
+{end}
+@319
+Posadero: ¡Adelante, compadre!
+|¿Qué se le ofrece hoy?
+{choice 02}{goto #320}Dormir{goto #321}Salir{goto #322}Diario{choose}
+@320
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #325}{clr}<0c.27>¡Pues véngase, compadre, que lo llevo a su cuarto!{wait}
+{bb 17}{end}
+@321
+{clr}<0c.03>¡Aquí lo esperamos, compadre!{wait}
+{end}
+@322
+{clr}<0c.03>Se borra lo anterior. ¿Seguro?
+{choice 02}{goto #323}¡Sí!{goto #326}No{choose}
+@323
+{clr}{bb 13}{if 01 d09a 1 #324}<0c.24>¡Ya quedó guardado, compadre!{wait}
+{goto #326}
+@324
+{clr}<0c.08>Ay, no se pudo guardar...{wait}
+{goto #326}
+@325
+{clr}<0c.08>Aquí no hay cuartos de menos de 60 ryo, compadre. Qué pena...{wait}
+{goto #326}
+@326
+{clr}¿Se le ofrece algo más?
+{choice 02}{goto #320}Dormir{goto #321}Salir{goto #322}Diario{choose}
+@327
+Posadero: ¡Pase, pase usté!
+|¿En qué lo ayudo?
+{choice 02}{goto #328}Dormir{goto #329}Salir{goto #330}Diario{choose}
+@328
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #333}{clr}<0c.27>¡Venga pa'cá, que ahí está su cuartito!{wait}
+{bb 17}{end}
+@329
+{clr}<0c.03>¡Vuelva pronto, patroncito!{wait}
+{end}
+@330
+{clr}<0c.03>Se borra lo de antes, ¿eh?
+{choice 02}{goto #331}¡Bueno!{goto #334}No{choose}
+@331
+{clr}{bb 13}{if 01 d09a 1 #332}<0c.24>¡Listo, ya quedó guardadito!{wait}
+{goto #334}
+@332
+{clr}<0c.08>Uuuh, no se guardó...{wait}
+{goto #334}
+@333
+{clr}<0c.08>Uuuh, patroncito, sin 60 ryo no se puede quedar...{wait}
+{goto #334}
+@334
+{clr}¿Qué más se le ofrece a usté?
+{choice 02}{goto #328}Dormir{goto #329}Salir{goto #330}Diario{choose}
+@335
+Posadero: ¡Bienvenido!
+|¿Qué se le ofrece hoy?
+{choice 02}{goto #336}Dormir{goto #337}Salir{goto #338}Diario{choose}
+@336
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #341}{clr}<0c.27>Permítame acompañarlo a su habitación.{wait}
+{bb 17}{end}
+@337
+{clr}<0c.03>¡Lo esperamos pronto!{wait}
+{end}
+@338
+{clr}<0c.03>Se borra lo anterior. ¿Seguro?
+{choice 02}{goto #339}¡Sí!{goto #342}No{choose}
+@339
+{clr}{bb 13}{if 01 d09a 1 #340}<0c.24>¡Su partida se guardó!{wait}
+{goto #342}
+@340
+{clr}<0c.08>No se pudo guardar...{wait}
+{goto #342}
+@341
+{clr}<0c.08>Ay, ay, ay... Con menos de 60 ryo, aquí como que no se puede...{wait}
+{goto #342}
+@342
+{clr}¿Se le ofrece algo más?
+{choice 02}{goto #336}Dormir{goto #337}Salir{goto #338}Diario{choose}
+@343
+Posadero: ¡Gigigi, bienvenido!
+|¿Qué querer hoy, gigigigi?
+{choice 02}{goto #344}Dormir{goto #345}Salir{goto #346}Diario{choose}
+@344
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #349}{clr}<0c.27>Yo llevar a cuarto, jejejeje, giiigigigigigi.{wait}
+{bb 17}{end}
+@345
+{clr}<0c.03>¡Tú volver, gigigigigigi!{wait}
+{end}
+@346
+{clr}<0c.03>Lo de antes borrarse, ¿gigigi?
+{choice 02}{goto #347}¡Sí!{goto #350}No{choose}
+@347
+{clr}{bb 13}{if 01 d09a 1 #348}<0c.24>¡Ya estar guardado, gigigigi!{wait}
+{goto #350}
+@348
+{clr}<0c.08>No poder guardar, gigigi...{wait}
+{goto #350}
+@349
+{clr}<0c.08>¡Gugyaaa!
+¡Tú no tener 60 ryo, gigigi!{wait}
+{goto #350}
+@350
+{clr}¿Tú querer algo más, gigigi?
+{choice 02}{goto #344}Dormir{goto #345}Salir{goto #346}Diario{choose}
+@351
+{win 02 01 ff}{c}☠ Cuarto Ciruelo ☠
+{T60}{end}
+@352
+{win 02 01 ff}{c}☆ Cuarto Bambú ☆
+{T60}{end}
+@353
+{win 02 01 ff}{c}♥ Cuarto Pino ♥
+{T60}{end}
+@354
+{ifset 0020 #358}Adivino: ¡Funyarakajooo!
+|¿Le leo la suerte por 25 ryo?
+{choice 02}{goto #355}Sí, por favor{goto #356}No, gracias{choose}
+@355
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #357}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues muy bien, compadre, aquí va!
+|¡Fingyaaa! ¡Honyaraka!
+¡Jojojoooy!
+|"¡Cuando el viento de resoplidos se calme, el camino estará abajo!"
+|...¡Eso fue lo que salió, compadre!{wait}
+{end}
+@356
+{clr}<0c.03>¡Pues bye-biii, compadre!{wait}
+{end}
+@357
+{clr}<0c.08>¡Sin dinero no hay suerte, compadre!{wait}
+{end}
+@358
+Adivino Shooting:
+¡BANG! ¡BANG!
+|¿Shooting por 30 ryo?
+{choice 02}{goto #359}Yae{goto #360}Sasuke{goto #356}No{choose}
+@359
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #357}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Let's go!
+¡SHOOTING EN LA CASCADA!{wait}
+<0c.25><14.0b>{end}
+@360
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #357}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Let's go!
+¡SHOOTING EN EL CIELO!{wait}
+<0c.25><14.0c>{end}
+@361
+{ifset 0020 #365}Adivino: ¡Buuuurp!
+|¿Tu suerte por 25 ryo, zo-na?
+{choice 02}{goto #362}Sí, por favor{goto #363}No, gracias{choose}
+@362
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #364}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues a ver qué dice, zo-na!
+|¡Kitsune udon! ¡Tempura soba!
+¡Espagueti y ramen extragrande!
+|¡Sluuurp! ¡Sluuurp!
+¡RESBA-SLUUUUURP!
+|"¡Si te resbalas y te resbalas, un {dA}SALTO{dB} te frenaaará!"
+|...¡Eso fue lo que salió, zo-na!{wait}
+{end}
+@363
+{clr}<0c.03>¡Pues hasta luego, zo-na!{wait}
+{end}
+@364
+{clr}<0c.08>¡No te alcanza, zo-na!
+¡Ponte a trabajar, zo-na!{wait}
+{end}
+@365
+Adivino Shooting:
+¡BOING! ¡BOI-OI-OING!
+|¿Shooting por 30 ryo, zo-na?
+{choice 02}{goto #366}Yae{goto #367}Sasuke{goto #363}No{choose}
+@366
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #364}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡SHOOTING EN LA CASCADA,
+GOOOOOOOOOOOO!{wait}
+<0c.25><14.0b>{end}
+@367
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #364}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡SHOOTING EN EL CIELO,
+GOOOOOOOOOOOO!{wait}
+<0c.25><14.0c>{end}
+@368
+{ifset 0020 #372}Adivino: ¡Ura-ura-uraaa!
+|¿Ver suerte por 25 ryo, uraaa?
+{choice 02}{goto #369}Sí, por favor{goto #370}No, gracias{choose}
+@369
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #371}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Ura, ura!
+¡Yo ver suerte, uraaa!
+|Ura, ura, ura, ura,
+ura, ura, ura, ura...
+|{blink<}¡Uraaaaaaa!{blink>}
+|"¡Magma caliente, un toque y {dA}OUT{dB}! ¡Tener cuidado, uraaa!"
+|...Eso salir, ura.{wait}
+{end}
+@370
+{clr}<0c.03>¡Entonces good-bye, uraaa!{wait}
+{end}
+@371
+{clr}<0c.08>¡No alcanzar dinero, ura!
+¡Ura, ura, dinero, ura!{wait}
+{end}
+@372
+Adivino Shooting:
+¡Disparar, ura! ¡Disparar, ura!
+|¿Shooting por 30 ryo, ura?
+{choice 02}{goto #373}Yae{goto #374}Sasuke{goto #370}No{choose}
+@373
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #371}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Ura! ¡Ura!
+¡SHOOTING CASCADA, ura!{wait}
+<0c.25><14.0b>{end}
+@374
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #371}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Ura! ¡Ura!
+¡SHOOTING CIELO, ura!{wait}
+<0c.25><14.0c>{end}
+@375
+{ifset 0020 #379}Adivino: ¡Usagigigigiiin!
+|¿Tu suerte por 25 ryo, mimi?
+{choice 02}{goto #376}Sí, por favor{goto #377}No, gracias{choose}
+@376
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #378}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues a escuchar tu suerte, mimiii!
+|Mimi, usa, mimimin,
+usa, mimimimiiin...
+|... ... ...
+|Como no eres Conejiano, no le entiendo bien, mimiii...
+|...¡Pero te voy a dar un consejo de la suerte, mimi!
+|Dicen que si logras vencer a Dynamites...
+|los adivinos de todos lados van a poner otro tipo de negocio, mimiii.
+|...Eso fue lo que salió, mimi.{wait}
+{end}
+@377
+{clr}<0c.03>¡Pues bye-bye, mimiii!{wait}
+{end}
+@378
+{clr}<0c.08>¡Óyeme, desgraciado!
+¡¡No te alcanza, MIMI!!{wait}
+{end}
+@379
+Adivino Shooting:
+¡Mimi-shot! ¡BANG, BANG!
+|¿Shooting por 30 ryo, mimi?
+{choice 02}{goto #380}Yae{goto #381}Sasuke{goto #377}No{choose}
+@380
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #378}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Mimiiin!
+¡SHOOTING CASCADA, mimi!{wait}
+<0c.25><14.0b>{end}
+@381
+{var 84 d097 30}{bb 02}{if 01 d09a 1 #378}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Mimiiin!
+¡SHOOTING CIELO, mimi!{wait}
+<0c.25><14.0c>{end}
+@382
+Biblioteca: ¡Los enemigos que vences se anotan en el libro!{wait}
+{goto #383}
+@383
+{clr}¿Ver [Wanted: los Malvados]?
+{choice 02}{goto #384}¡A ver!{goto #385}No, gracias{choose}
+@385
+{clr}<0c.03>Vuelva pronto, por favor ♥{wait}
+{end}
+@386
+Cocinero: ¡Adelante, compadre!
+¿Qué le sirvo?{wait}
+{end}
+@387
+{clr}{bb 16}{if 01 d09a 1 #388}<0c.0d>¡Muchas gracias, compadre!
+{var 84 d095 300}{bb 01}{clr}¿Le sirvo algo más?
+(A: Sí  B: Salir){wait}
+{end}
+@388
+{clr}<0c.08>¡Pues para comerse eso no le alcanza el dinero!{wait}
+{end}
+@389
+Cocinero: ¡Pase, pase usté!
+¿Qué va a comer?{wait}
+{end}
+@390
+{clr}{bb 16}{if 01 d09a 1 #391}<0c.0d>¡Dios se lo pague, patroncito!
+{var 84 d095 300}{bb 01}{clr}¿Le sirvo otro poquito?
+(A: Sí  B: Salir){wait}
+{end}
+@391
+{clr}<0c.08>Uuuh, pa' comerse eso no le alcanza el dinero...{wait}
+{end}
+@392
+Cocinero: ¡Bienvenido!
+¿Qué le vamos a servir?{wait}
+{end}
+@393
+{clr}{bb 16}{if 01 d09a 1 #394}<0c.0d>¡Muchas gracias!
+{var 84 d095 300}{bb 01}{clr}¿Le sirvo algo más?
+(A: Sí  B: Salir){wait}
+{end}
+@394
+{clr}<0c.08>¡Joven, no le alcanza el dinero!{wait}
+{end}
+@395
+Cocinero: ¡Bienvenido, piroon♪!
+¿Qué va a pedir?{wait}
+{end}
+@396
+{clr}{bb 16}{if 01 d09a 1 #397}<0c.0d>¿Rico, pirokyuun? ♪
+¡Muchas gracias, kyukyuun! ♪
+{var 84 d095 300}{bb 01}{clr}¿Va a comer más, piroon?
+(A: Sí  B: Salir){wait}
+{end}
+@397
+{clr}<0c.08>¡No se puede, kyuun! ♪ ¡No le alcanza, kyukyuun! ♪{wait}
+{end}
+@398
+Casa de té: Nuestros dangos son el orgullo de la casa. ¿Cuál le doy?{wait}
+{end}
+@399
+{clr}{bb 16}{if 01 d09a 1 #400}<0c.0d>¡¡Muchas gracias!!
+{var 84 d095 300}{bb 01}{clr}¿Se come otro dango?
+(A: Sí  B: Salir){wait}
+{end}
+@400
+{clr}<0c.08>¡Oiga, no le alcanza el dinero!{wait}
+{end}
+@416
+Feriante: ¡Pum, pum! ¡Haz reventar esos fuegos, beshi!{wait}
+{goto #417}
+@417
+{clr}Pura Pólvora: 10 ryo
+{choice 02}{goto #418}Jugar{goto #419}No{goto #420}Reglas{choose}
+@419
+{clr}<0c.03>¡Cuando se te antoje, aquí te espero, beshi!{wait}
+{end}
+@421
+{clr}<0c.08>¡Uy!
+¡No te alcanza, beshi!{wait}
+{end}
+@422
+Feriante: ¡Adivina para dónde mira el gato que gira!{wait}
+{goto #423}
+@423
+{clr}Neko Trompo: 10 ryo
+{choice 02}{goto #424}Jugar{goto #425}No{goto #426}Reglas{choose}
+@425
+{clr}<0c.03>¡Cuando se te antoje, vuelve, chonmage!{wait}
+{end}
+@427
+{clr}<0c.08>¡Grrrrrr!
+¡No te alcanza el dinero!{wait}
+{end}
+@428
+Feriante: ¡Ñam, ñam! ¡Coma hasta que reviente, compadre!{wait}
+{goto #429}
+@429
+{clr}Atracón de Wanko Soba: 10 ryo
+{choice 02}{goto #430}Jugar{goto #431}No{goto #432}Reglas{choose}
+@431
+{clr}<0c.03>¡Cuando se le antoje, aquí lo espero, compadre!{wait}
+{end}
+@433
+{clr}<0c.08>¿Y eso?
+¡No le alcanza, compadre!{wait}
+{end}
+@434
+Feriante: ¡Rema, rema esa balsa! ¡Y sin chocar, eh!{wait}
+{goto #435}
+@435
+{clr}Rey de la Balsa: 10 ryo
+{choice 02}{goto #436}Jugar{goto #437}No{goto #438}Reglas{choose}
+@437
+{clr}<0c.03>¡Cuando tengas ganas, regresa!{wait}
+{end}
+@439
+{clr}<0c.08>¡Nuoooooooh!
+¡¡No te alcanza!!{wait}
+{end}
+@440
+Feriante: ¡Epa, epa! ¡Tú, ese no es el paso!{wait}
+{goto #441}
+@441
+{clr}Bailarín Colado: 10 ryo
+{choice 02}{goto #442}Jugar{goto #443}No{goto #444}Reglas{choose}
+@443
+{clr}<0c.03>¡Cuando se te antoje, date otra vuelta!{wait}
+{end}
+@445
+{clr}<0c.08>¡Hermano!
+¡No te alcanza el dinero!{wait}
+{end}
+@446
+Don Link: ¡Duelos de minijuegos con cable link!{wait}
+{goto #447}
+@447
+{clr}¿Quieres un duelo por link?
+{choice 02}{goto #448}¡Sí!{goto #449}No, gracias{choose}
+@448
+{clr}{ifset 0021 #450}<0c.08>¿Mmm? ¡Tú no has jugado ningún minijuego!
+|¡Juega uno aunque sea una vez, y aquí queda registrado!{wait}
+{end}
+@449
+{clr}<0c.03>¡Cuando se te antoje un duelo, aquí ando!{wait}
+{end}
+@450
+{clr}<0c.03>¡Espera un momento!
+<14.0a>{end}
+@451
+{clr}<0c.08>¡Parece que el [Cable Link] no está conectado!{wait}
+{goto #447}
+@452
+{clr}<0c.08>Hubo un [Error de Link]...{wait}
+{goto #447}
+@453
+{clr}<0c.08>¿Oh? ¡Sin el mismo minijuego en los dos, no hay link!{wait}
+{goto #447}
+@454
+Don Robot: ¡Pelea seguida contra dos robots karakuri gigantes!{wait}
+{goto #455}
+@455
+{clr}¿Aceptas el reto, robo?
+{choice 02}{goto #456}¡Sí!{goto #457}No, gracias{choose}
+@456
+{clr}<0c.03>¡Que comience la batalla, robo!{wait}
+<0c.25><14.0d>{end}
+@457
+{clr}<0c.03>¡Aquí te espero, robo!{wait}
+{end}
+@458
+{clr}¡Esa técnica es de todo un robomaniaco, robo!{wait}
+{goto #455}
+@459
+{clr}<0c.08>Qué debilucho eres, robo...{wait}
+{goto #455}
+@460
+Jefe Solitario: ¡Aquí se pelea contra un solo jefe!{wait}
+{goto #461}
+@461
+{clr}¿Contra qué [jefe] peleas?
+{choice 02}{goto #462}X{goto #463}G{goto #464}W{goto #465}Salir{choose}
+@462
+{noskip}<0c.03>{clr}De aquí en adelante...
+|tu arma y tu salud quedan como al principio.
+|¡Y nada de objetos ni de vidas extra!
+|¡Que comience la batallaaa!{wait}
+<0c.25><14.0f>{end}
+@463
+{noskip}<0c.03>{clr}De aquí en adelante...
+|tu arma y tu salud quedan como al principio.
+|¡Y nada de objetos ni de vidas extra!
+|¡Que comience la batallaaa!{wait}
+<0c.25><14.10>{end}
+@464
+{noskip}<0c.03>{clr}De aquí en adelante...
+|tu arma y tu salud quedan como al principio.
+|¡Y nada de objetos ni de vidas extra!
+|¡Que comience la batallaaa!{wait}
+<0c.25><14.11>{end}
+@465
+{clr}<0c.03>¡Date otra vuelta!
+¡¡Aquí te espero!!{wait}
+{end}
+@466
+{clr}¡Muchacho!
+¡¡Very great good, de veras!!{wait}
+{goto #461}
+@467
+{clr}<0c.08>¡Flojito! ¡¡Muy flojito!!
+¡¡¡Estás bien verde!!!{wait}
+{goto #461}
+@468
+Jefe Triple: ¡Aquí se pelea contra tres jefes!{wait}
+{goto #469}
+@469
+{clr}¡Son [tres] peleas seguidas!
+{choice 02}{goto #470}¡Acepto!{goto #471}No{choose}
+@470
+{noskip}<0c.03>{clr}De aquí en adelante...
+|tu arma y tu salud quedan como al principio.
+|¡Y nada de objetos ni de vidas extra!
+|¡Que comience la batalla!{wait}
+<0c.25><14.0e>{end}
+@471
+{clr}<0c.03>¡¡Prepara bien ese corazón y vuelve!!{wait}
+{end}
+@472
+{clr}¡¡Con esto, ya eres del club de los jefes!!{wait}
+{goto #469}
+@473
+{clr}<0c.08>¡¡Malísimooo!!{wait}
+{goto #469}

@@ -1,5 +1,8 @@
-"""Build the English ROM. python -X utf8 tools/build.py [out.gbc]"""
-import sys, os, re, glob, hashlib; sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+"""Build a translated ROM. python -X utf8 tools/build.py [en|es] [out.gbc]"""
+import sys, os, re, glob, hashlib
+ARGS = sys.argv[1:] if __name__ == '__main__' else []
+if ARGS and ARGS[0] in ('en', 'es'): os.environ['GOEMON_LANG'] = ARGS.pop(0)      # read by mkfont
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from script import rom as ROM, off, msgs, walk, ROOT, NMSG
 from gbasm import asm
 import mkfont
@@ -8,9 +11,21 @@ SHA1 = 'fc44dd6ac4a91ab32dc7096a364406433b48b7d8'
 BANKS = [0x3c, 0x3d, 0x3e]            # script banks (empty in the original); 3f = graphics/code
 TOK = re.compile(r'\{[^}]*\}|<[0-9a-f]{2}\.[0-9a-f]{2}>|\||\^|\n|.', re.S)
 
+LANG = mkfont.LANG
 def load():
+    """Messages of the language; what it does not define (number layouts, proper names) comes from the English files."""
+    out = load_lang('en')
+    if LANG != 'en':
+        new = load_lang(LANG); assert set(new) <= set(out)
+        for i in range(39, 62):                     # same place names as 16-38, in another window
+            new.setdefault(i, '{clr}' + new[i - 23].split('ff}', 1)[1].replace('{pause}', ''))
+        same = [i for i in out if i not in new and re.search('[A-Za-z]{3}', re.sub(r'\{[^}]*\}', '', out[i])) and i not in (0, 1, 2, 5) and not 147 <= i <= 160]
+        if same: print('WARN still English:', same)
+        out.update(new)
+    return out
+def load_lang(lang):
     out = {}
-    for f in sorted(glob.glob(os.path.join(ROOT, 'text', 'en_*.txt'))):
+    for f in sorted(glob.glob(os.path.join(ROOT, 'text', lang + '_*.txt'))):
         cur = None
         for line in open(f, encoding='utf8').read().split('\n'):
             m = re.match(r'^@([\d,-]+)$', line)
@@ -184,7 +199,7 @@ def controls(s):
     s = ''.join(expand(s)).replace('{var 84 d095 5a}{bb 01}', '{T90}').replace('{var 84 d095 3c}{bb 01}', '{T60}')
     return [c for c in CTRL.findall(s)]
 
-def main(out='build/goemon-en.gbc', strict=True):
+def main(out=f'build/goemon-{LANG}.gbc', strict=True):
     assert hashlib.sha1(ROM).hexdigest() == SHA1, 'wrong base ROM'
     rom = bytearray(ROM); warn = []
     # --- font + VWF code in bank 3's empty tail
@@ -214,6 +229,7 @@ def main(out='build/goemon-en.gbc', strict=True):
     for i, s in en.items():
         try: toks = layout(i, s, warn); enc[i] = encode(toks)
         except (Err, KeyError, ValueError) as e: warn.append(f'#{i}: {e!r}'); continue
+        if i >= 474 and '{wait}' in toks: warn.append(f'#{i}: cutscene page too long')
         a, b = controls(jp[i]), controls(s)
         if a != b:
             import difflib
@@ -246,6 +262,7 @@ def main(out='build/goemon-en.gbc', strict=True):
     try:
         import extra; extra.apply(rom, S, warn)
     except ImportError: pass
+    if LANG == 'es' and extra.lang_es.missing: warn.append(f'graphics still in English: {sorted(m for m in extra.lang_es.missing)}')
     # --- header checksums
     h = 0
     for x in rom[0x134:0x14d]: h = (h - x - 1) & 255
@@ -255,4 +272,4 @@ def main(out='build/goemon-en.gbc', strict=True):
     print(f'{out}: {len(enc)}/{NMSG} messages, script bytes', {hex(b): pos[b] - 0x4000 for b in BANKS}, 'code', len(blob))
     for w in warn: print('WARN', w)
     return len(warn)
-if __name__ == '__main__': sys.exit(1 if main(*sys.argv[1:2]) else 0)
+if __name__ == '__main__': sys.exit(1 if main(*ARGS) else 0)

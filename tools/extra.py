@@ -1,8 +1,9 @@
-"""English graphics: every redrawn screen, one function each. build.py calls apply()."""
+"""Translated graphics: every redrawn screen, one function each. build.py calls apply()."""
 import os, sys
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 import gfx
-from gfx import Screen, Rom, mask, Image, ImageDraw
+from gfx import Screen, Rom, mask, Image, ImageDraw, LANG, lang_es
+ES = LANG == 'es'
 
 
 def strokes(shape, w, h, pen, z=8):
@@ -28,6 +29,11 @@ BIG = {
     'O': (18, [[(9, 3.2), (4.2, 5), (3.2, 11), (4.2, 17), (9, 18.8), (13.8, 17), (14.8, 11), (13.8, 5), (9, 3.2)]]),
     'E': (16, [[(13, 3.4), (3.4, 3.2), (3.2, 18.8), (13, 18.6)], [(4, 11), (11.4, 10.8)]]),
     'M': (21, [[(3.2, 19), (4, 3.4), (10.5, 12.5), (17, 3.4), (17.8, 19)]]),
+    'F': (15, [[(3.2, 19), (3.4, 3.2), (12.6, 3.4)], [(4, 11), (11, 10.8)]]),
+    'L': (15, [[(3.4, 3.2), (3.2, 18.8), (12.6, 18.6)]]),
+    'D': (17, [[(3.4, 3.4), (3.4, 18.6), (8.5, 18.6), (13.4, 15), (13.8, 11), (13.4, 7), (8.5, 3.4), (3.4, 3.4)]]),
+    'I': (8, [[(4, 3.2), (4, 19)]]),
+    '¡': (9, [[(4.4, 9.4), (4.6, 18.8)], [(4.3, 3.4), (4.4, 3.4)]]),
     'N': (18, [[(3.2, 19), (3.4, 3.2), (14.6, 18.6), (14.8, 3.2)]]),
 }
 
@@ -103,14 +109,14 @@ def paint_logo(T):
     R1 = {(x, y) for x, y in box(40, 56, 136, 80)}
     put(R1, night)
     put({(42, 60), (133, 58), (131, 64), (44, 65)}, white)
-    m, w = ink('GALAXY KNIGHT', 0, 0, name='RetroSans'); h = max(y for x, y in m) + 1; m = {(x + 88 - w // 2, y + 57) for x, y in m}
+    m, w = ink('CABALLERO GALÁCTICO', 0, 0, name='game') if ES else ink('GALAXY KNIGHT', 0, 0, name='RetroSans'); h = max(y for x, y in m) + 1; m = {(x + 88 - w // 2, y + 57) for x, y in m}
     put(m, lambda x, y: white if y < 57 + h // 2 else cyan)
     D = word('DYNAMITES', 0, 0, MID, .64, .62, 3.0); w = max(x for x, y in D) + min(x for x, y in D) + 1; D = {(x + 88 - w // 2, y + 65) for x, y in D}
     put(grow(D, 1), night)
     put(D, lambda x, y: white if y < 70 or (x, y - 1) not in D and y < 74 else cyan if y < 74 or (y == 74 and x & 1) else pink)
     # APPEARS!! on a gold burst
     sky4, _, red, gold = pals(TITLE_PAL)[4]
-    m, w = ink('APPEARS!!', 0, 0, name='game', bold=1); X = 80 + (56 - w) // 2; m = {(x + X, y + 83) for x, y in m}
+    m, w = ink('¡APARECE!' if ES else 'APPEARS!!', 0, 0, name='game', bold=1); X = 80 + (56 - w) // 2; m = {(x + X, y + 83) for x, y in m}
     put(box(80, 80, 136, 94), black); put(box(81, 81, 135, 93), gold); put(m, red)
     return done
 
@@ -180,7 +186,7 @@ def title_palette(rom):
 def continue_(R):
     s = Screen(R, [0x529d])
     s.fill(24, 20, 112, 24, 0)
-    s.text(24, 24, 'CONTINUE?', 1, shadow=2, align='c', width=112, name='CannedPixels')
+    s.text(24, 24 + 3 * ES, 'CONTINUE?', 1, shadow=2, align='c', width=112, name='CannedPixels')
     s.fill(40, 69, 84, 46, 0)
     s.text(57, 74, 'Yeah!', 1, shadow=2, name='NanoPlus', bold=1)
     s.text(57, 98, 'Nope!', 1, shadow=2, name='NanoPlus', bold=1)
@@ -198,8 +204,9 @@ def filemenu(R):
     s = Screen(R, [0x52ff]); s.base = 0x1c00
     def row(y, t, x=16, w=99):
         s.fill(x - 2, y + 4, w, 15, 3); s.text(x, y + 8, t, 0, name='game', bold=0)
-    s.fill(30, 99, 36, 16, 3); s.fill(98, 99, 30, 16, 3)
-    s.text(40, 104, 'Copy', 0, name='game'); s.text(104, 104, 'Erase', 0, name='game')
+    s.fill(30, 99, 36, 16, 3); s.fill(98, 99, 30 + 16 * ES, 16, 3)
+    o = 5 if ES else 0      # ¿Copiar? shares the tiles of Copiar
+    s.text(40 + o, 104, 'Copy', 0, name='game'); s.text(104 + o, 104, 'Erase', 0, name='game')
     row(120, 'Copy it?', w=92); row(144, 'Erase it?', w=92)
     row(168, 'No save data.', w=128); row(192, 'Save broken.', w=128); row(216, 'Save failed.', w=128)
     return s
@@ -218,7 +225,7 @@ def player(R):
 def boards(R):
     """Minigame scoreboards."""
     a = Screen(R, [0x4bc9]); y = 127
-    for x, w, t in ((7, 29, 'TIME'), (54, 27, 'sec'), (88, 24, 'SCORE'), (133, 20, '')):
+    for x, w, t in ((7, 29, 'TPO.' if ES else 'TIME'), (54, 27, 'sec'), (88, 24, 'PTOS.' if ES else 'SCORE'), (133, 20, '')):
         a.fill(x, y, w, 9, 0); t and a.text((x + 7) // 8 * 8, y + 2, t, 1, name='game')
     b = Screen(R, [0x4c01]); b.fill(16, 16, 32, 16, 1); b.fill(112, 16, 32, 16, 1)
     b.text(17, 20, 'TIME', 3, name='RetroSans', bold=1); b.text(120, 24, 'sec', 3, name='game', bold=1)
@@ -263,6 +270,9 @@ def bosses(R):
             (0x4aed, 109, 24, 'Valley Girl Robo', (3, 1), 40, 'NYAGAL W'),
             (0x50fd, 109, 16, 'Science Escape Robo', (3, 1), 38, 'ROCKAT V3'),
             (0x519d, 109, 8, 'Conquest Kitty King Robo', (3, 1), 8, 'DADAN DYNAMITES ZX')):
+        if ES:
+            small = 'Robot ' + {'JUMBO NYARMOR X': 'Bonito Seco', 'BULLNYAGO G': 'Patas Frías', 'NYAGAL W': 'Chica Fashion', 'ROCKAT V3': 'Escape Científico'}.get(big, 'Michi Rey Conquista')
+            col = col[::-1]; big = big.replace('ROCKAT', 'KOHENYA')
         s = Screen(R, [a]); q = s.im.load()
         s.small = small
         rows = [y for y in range(96, 150) if any(q[x, y] for x in range(160))]
@@ -272,7 +282,7 @@ def bosses(R):
         y0, y1 = s.box; y0 = max(y0, y1 - 27); q = s.im.load()
         cells = {(x // 8, y // 8) for y in range(y0, y1 + 1) for x in range(160) if q[x, y]}
         s.fill(0, y0, 160, y1 - y0 + 1, 0)
-        n, r = small.rsplit(' ', 1)
+        n, r = small.split(' ', 1) if ES else small.rsplit(' ', 1)
         Y = (y1 - 11) // 8 * 8; _, _, w, _ = s.text(xs, Y - 8, n, col[0], name='game'); s.text(xs + w + 5, Y - 8, r, col[1], name='game')
         s.text(xb, Y + 2, big, 2, name='NanoPlus' if len(big) < 12 else 'RetroSans', bold=1 if len(big) < 12 else 0)
         res.append(s)
@@ -305,11 +315,11 @@ def results(R):
         for x, y in cells:
             s.im.paste(clean.crop((x * 8, y * 8, x * 8 + 8, y * 8 + 8)), (x * 8, y * 8)); s.at[K[1]][y * 32 + x] = s.at[K[0]][y * 32 + x]
         if a == 0x5503: s.fill(104, 32, 46, 6, paper)
-        for p, word in ((0, 'CONGRATS!'), (1, 'BRAVO!')):
-            s.p = p; h = 32; sx = 0.94 if p == 0 else 1.3
+        for p, word in ((0, '¡FELICIDADES!' if ES else 'CONGRATS!'), (1, '¡BRAVO!' if ES else 'BRAVO!')):
+            s.p = p; h = 32; sx = (0.8 if p == 0 else 1.2) if ES else 0.94 if p == 0 else 1.3
             W = sum(int(BIG[c][0] * sx) for c in word); x = (160 - W) // 2; q = s.im.load()
             for c in word:
-                w, sh = BIG[c]; w2 = int(w * sx); m = strokes([[(u * sx, v * h / 22) for u, v in l] for l in sh], w2, h, 5.4).load()
+                w, sh = BIG[c]; w2 = int(w * sx); m = strokes([[(u * sx, v * h / 22) for u, v in l] for l in sh], w2, h, 4.4 if ES and p == 0 else 5.4).load()
                 for j in range(h):
                     for i in range(w2):
                         if m[i, j] and x + i < 160:
@@ -361,15 +371,21 @@ def signs(R):
     def at(t): return t // 2 % 16 * 8, t // 32 * 16
     def write(pieces, name, ink, bg, area):
         im = Image.new('P', (64, 16), bg)
-        m = mask(name, 'game', bold=len(name) < 5); im.paste(ink, (6 + (24 - m.width) // 2, 4), m)
-        m = mask('AREA', 'game'); im.paste(ink, (36, 4), m)
+        if ES:      # the shared half says LANDIA: SURLANDIA, NIEVELANDIA...
+            m = mask(name, 'game'); im.paste(ink, (31 - m.width, 4), m)
+            m = mask('LAND', 'game'); im.paste(ink, (32, 4), m); x = 33 + m.width; im.paste(ink, (x, 4, x + 1, 11)); im.paste(ink, (x + 2, 4), mask('A', 'game'))
+        else:
+            m = mask(name, 'game', bold=len(name) < 5); im.paste(ink, (6 + (24 - m.width) // 2, 4), m)
+            m = mask('AREA', 'game'); im.paste(ink, (36, 4), m)
         im = im.rotate(-90, expand=True)            # reads downwards
         for k, t in enumerate(pieces):
             if k > 1 and not area: break
             X, Y = at(t); y0, y1 = (4 if k == 0 else 0), (12 if k == 3 else 16)
             s.im.paste(im.crop((2, k * 16 + y0, 14, k * 16 + y1)), (X + 2, Y + y0))
-    write((0x20, 0x24, 0x28, 0x2c), 'SOUTH', 3, 2, 1); write((0x30, 0x34), 'SNOW', 3, 2, 0); write((0x38, 0x3c), 'MID', 3, 2, 0)
-    write((0x40, 0x44), 'UNDER', 3, 2, 0); write((0x48, 0x4c, 0x50, 0x54), 'MOON', 1, 3, 1); write((0x58, 0x5c), 'SPACE', 1, 3, 0)
+    if ES: N = 'SOUTH', 'SNOW', 'MEDIO', 'ABAJO', 'LUNA', 'COSMO'
+    else: N = 'SOUTH', 'SNOW', 'MID', 'UNDER', 'MOON', 'SPACE'
+    write((0x20, 0x24, 0x28, 0x2c), N[0], 3, 2, 1); write((0x30, 0x34), N[1], 3, 2, 0); write((0x38, 0x3c), N[2], 3, 2, 0)
+    write((0x40, 0x44), N[3], 3, 2, 0); write((0x48, 0x4c, 0x50, 0x54), N[4], 1, 3, 1); write((0x58, 0x5c), N[5], 1, 3, 0)
     return s
 
 
@@ -436,7 +452,7 @@ def pictures(R):
     a = Screen(R, [0x5661]); b = Screen(R, [0x5698])
     for s, x, t in ((a, 9, 'SOUTH'), (b, 140, 'SNOW')):
         s.fill(x + 1, 12, 12, 24, 3); m = mask(t, 'game').convert('L').rotate(-90, expand=True).convert('1')
-        s.im.paste(0, (x + 4, 12 + (24 - m.height) // 2 + (2 if t == 'SNOW' else 0)), m)
+        s.im.paste(0, (x + 4, 12 + (24 - m.height) // 2 + ((1 if ES else 2) if t == 'SNOW' else 0)), m)
     for s, x, y, t in ((a, 144, 64, 'G'), (b, 3, 3, 'E')):
         if t == 'E': s.fill(2, 2, 14, 14, 3); ImageDraw.Draw(s.im).rectangle((1, 3, 7, 13), outline=1); s.text(3, 5, 'E', 1, name='game'); continue
         ImageDraw.Draw(s.im).rectangle((x, y, x + 12, y + 12), fill=3, outline=1); s.text(x, y + 3, t, 1, name='RetroSans', align='c', width=14)
@@ -463,7 +479,7 @@ def score(R):
             f = dict(name='NanoPlus') if big else dict(name='RetroSans') if mask(t, 'RetroSans').width <= w else dict(name='game')
             s.text(16, y + (2 if big else 5), t, 2, align='c', width=w, **f)
         if p < 4:
-            s.fill(16, 120, 48, 16, 0); s.text(16, 122, 'PRIZE', 2, align='c', width=48, name='NanoPlus')
+            s.fill(16, 120, 48, 16, 0); s.text(16, 122 + 2 * ES, 'PRIZE', 2, align='c', width=48, name='NanoPlus')
             s.fill(128, 120, 16, 16, 0); s.text(128, 126, 'RYO', 2, align='c', width=16, name='game')
         else:
             for x, t in ((56, 'WIN'), (120, 'LOSE')): s.fill(x, 120, 24, 16, 0); s.text(x, 125, t, 2, align='c', width=24, name='game', bold=1)
@@ -525,7 +541,7 @@ def gallery(R):
 def tally(R):
     """After the ending: lucky cat tally banner, and the PERFECT stamp (80x48, tilted, cut into three 16-row strips)."""
     s = Screen(R, [0x5459], [0x409c], staged=5); s.base = 0x1800
-    s.fill(18, 4, 124, 18, 3); s.text(18, 7, 'LUCKY CATS', 0, name='NanoPlus', bold=1, gap=1, align='c', width=124)
+    s.fill(18, 4, 124, 18, 3); s.text(18, 7 + 2 * ES, 'LUCKY CATS', 0, name='NanoPlus', bold=1, gap=1, align='c', width=124)
     t = Sheet(R, 0x5459, (0x20, 0x603a)); im = t.im
     cells = [(c, 17 + 8 * i, 0) for i, c in enumerate(range(8, 14))] + [(c, 1 + 8 * i, 16) for i, c in enumerate(range(14, 22))] + [(c, 1 + 8 * i, 32) for i, c in enumerate(range(22, 29))]
     at = lambda c: (c % 16 * 8, c // 16 * 16)
@@ -613,6 +629,15 @@ def streets(R):
         for y, r in enumerate(('#.#..#.#..#', '#.#..#.#..#', '#.##.#.##.#', '#.##.#.##.#', '#.#.##.#.##', '#.#.##.#.##', '#.#..#.#..#', '#.#..#.#..#')):
             for x, c in enumerate(r):
                 if c == '#': im.putpixel((2 + x, 6 + y), 0)
+    T35 = dict(P='## # ### #  #  ', O='#### ## ## ####', S=' ###   #   ### ', A=' # # ##### ## #', D='## # ## ## ### ', L='#  #  #  #  ###', I='### #  #  # ###')
+    def tiny(w, rows=5):       # 3x5 letters side by side -> strings
+        return [' '.join(T35[c][3 * y:3 * y + 3] for c in w) for y in range(5)]
+    def stamp(im, rows, x, y, ink):
+        for j, r in enumerate(rows):
+            for i, c in enumerate(r):
+                if c == '#': im.putpixel((x + i, y + j), ink)
+    if ES:
+        def inn(im, d): d.rectangle((1, 2, 14, 15), fill=2); stamp(im, tiny('POS'), 2, 4, 0); stamp(im, tiny('ADA'), 2, 10, 0)
     def shop(im, d): d.rectangle((2, 2, 29, 2), fill=0); d.rectangle((0, 3, 31, 14), fill=0); word(im, 'SHOP', 0, 5, 32, 3, name='RetroSans')
     def shop2(im, d): d.rectangle((0, 0, 31, 7), fill=0); word(im, 'SHOP', 0, 0, 32, 3, name='RetroSans')
     def food(im, d):
@@ -624,6 +649,14 @@ def streets(R):
                 for x, c in enumerate(r):
                     if c == '#': im.putpixel((left + x, y), 3)
     def library(im, d): d.rectangle((2, 2, 45, 19), fill=3); word(im, 'LIBRARY', 1, 8, 46, 1, name='RetroSans')
+    if ES:
+        def shop(im, d): d.rectangle((2, 2, 29, 2), fill=0); d.rectangle((0, 3, 31, 14), fill=0); word(im, 'TIENDA', 0, 5, 32, 3, name='game')
+        def shop2(im, d): d.rectangle((0, 0, 31, 7), fill=0); word(im, 'TIENDA', 0, 0, 32, 3, name='game')
+        def food(im, d):
+            d.rectangle((1, 0, 14, 14), fill=1); d.rectangle((17, 0, 30, 14), fill=1)
+            stamp(im, ('### ### #  #', '#   # # #  #', '#   # # ## #', '##  # # ## #', '#   # # # ##', '#   # # # ##', '#   # # #  #', '#   ### #  #'), 2, 0, 3)
+            stamp(im, ('###   ## ', '#  # #  #', '#  # #  #', '#  # #  #', '#  # ####', '#  # #  #', '#  # #  #', '###  #  #'), 19, 0, 3)
+        def library(im, d): d.rectangle((2, 2, 45, 19), fill=3); word(im, 'BlBLlOTECA', 1, 8, 46, 1, name='game')
     for n, f in (('inn', inn), ('shop', shop), ('food', food), ('library', library), ('shop2', shop2), ('food2', food)): sign(n, f)
     # doorway plates, one tile per character: 入口 and 出口 (both leave the town) -> EX/IT, 出入口 -> arrows/EX/IT.
     # 出 is thus EX in the towns, but arrows in the two tile sets whose plates have all three characters
@@ -631,6 +664,8 @@ def streets(R):
     arrows = (' #    # ', '##    ##', '########', '##    ##', ' #    # ', '        ', '        ', '        ')
     ex = ('        ', '### # # ', '#   # # ', '##   #  ', '#   # # ', '### # # ', '        ', '        ')
     it = ('        ', ' # ###  ', ' #  #   ', ' #  #   ', ' #  #   ', ' #  #   ', '        ', '        ')
+    if ES:      # SA/LI/DA over the two tiles
+        c = [r + ' ' for r in tiny('SA') + ['       '] + tiny('LI')[:3] + tiny('LI')[4:] + ['       '] + tiny('DA')]; ex, it = c[:8], c[8:]
     b = bytes(R.B[0x30 * 0x4000 + 0x59ce - 0x4000])
     for off, a in ((0x6d0, None), (0x6f0, ex), (0x6e0, it)):
         h = hashlib.md5(b[off:off + 16]).hexdigest()[:12]

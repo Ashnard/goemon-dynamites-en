@@ -1,0 +1,277 @@
+@132
+{c}Wanted: los Malvados
+
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{num10}:{num13}
+{var 04 d007 42}{cells 12}{num10}{end}
+@161
+Juego nuevo{end}
+@162
+Camino Humareda{end}
+@163
+Pueblo Calorón{end}
+@164
+Puente Resoplido{end}
+@165
+Monedalandia{end}
+@166
+Monte Nevadito{end}
+@167
+Aldea Tiritona{end}
+@168
+Loma Resbalafría{end}
+@169
+Friolandia{end}
+@170
+Desierto Fulgor{end}
+@171
+Tenebrosolo{end}
+@172
+Paso del Dango{end}
+@173
+Patas Arriba{end}
+@174
+Hagure Falso{end}
+@175
+Subterránea{end}
+@176
+Hagure Primitivo{end}
+@177
+Gran Camino{end}
+@178
+Yupi-Yupi{end}
+@179
+Autopista Luuuna{end}
+@180
+Brincópolis{end}
+@181
+Ruinas Brinco{end}
+@182
+Star Dynamites{end}
+@183
+Ni Loco{end}
+@184
+Dos Jefes{end}
+@185
+Nyapon{end}
+@186
+Nyadon Azul{end}
+@187
+Nyadon Rojo{end}
+@188
+Nyadon Amarillo{end}
+@189
+Michi Cañón{end}
+@190
+Michicóptero{end}
+@191
+Nyaguardia Amarillo{end}
+@192
+Nyaguardia Morado{end}
+@193
+Michi Aro{end}
+@194
+Nyamita{end}
+@195
+Mosquetenya{end}
+@196
+Nyapon Katana{end}
+@197
+Nyahover{end}
+@198
+Michicóptero Gun{end}
+@199
+Kid Farol{end}
+@200
+Dr. Farol{end}
+@201
+Lady Farol{end}
+@202
+Hyottoko Cañón{end}
+@203
+Corremonedas{end}
+@204
+Llamita Débil{end}
+@205
+Darumiau{end}
+@206
+Máscara Hockey{end}
+@207
+Prima-Bola{end}
+@208
+Tirador Hockey{end}
+@209
+Pez Frito Volador{end}
+@210
+Camarón Volador{end}
+@211
+Gólem de Hielo{end}
+@212
+Hormigón Saburo{end}
+@213
+Hormigón Jiro{end}
+@214
+Hormigón Ichiro{end}
+@215
+Piramidooo{end}
+@216
+Piramidooo Aéreo{end}
+@217
+Piramidooo Fuego{end}
+@218
+Michiescorpión{end}
+@219
+Mecamono{end}
+@220
+Miaumpiñón{end}
+@221
+Tengu Pateador{end}
+@222
+Michi Bola{end}
+@223
+Michi Nadador{end}
+@224
+Besugo Saltarín{end}
+@225
+Nyambú{end}
+@226
+Clavadooo{end}
+@227
+Espinya{end}
+@228
+Michi Búho{end}
+@229
+Mecaguardia M-1{end}
+@230
+Tanque Vecino T-2{end}
+@231
+Girovecino H-3{end}
+@232
+Hagane-chan P-4{end}
+@233
+Michi Misil{end}
+@234
+Mosquetenya Mk.2{end}
+@235
+Murcimichi{end}
+@236
+Miautopo{end}
+@237
+Michiranodón{end}
+@238
+Michirex{end}
+@239
+Michisaurio{end}
+@240
+Totem-kun{end}
+@241
+Totem Tapa{end}
+@242
+Totem Cuerpo{end}
+@243
+Totem Base{end}
+@244
+Michi Volador{end}
+@245
+Nyakker{end}
+@246
+Neo Michi Cañón{end}
+@247
+Nyamper{end}
+@248
+Michi Shuriken{end}
+@249
+Tornillín{end}
+@250
+Michi Menos{end}
+@251
+Michi Más{end}
+@252
+Alien Tanque{end}
+@253
+Rana Espacial{end}
+@254
+Alien Calamacóptero{end}
+@255
+Mantis Espacial{end}
+@256
+V-Gólem{end}
+@257
+Nyorooo{end}
+@258
+Conejo Cañón{end}
+@259
+Horianaza{end}
+@260
+Conejo Fantasma{end}
+@261
+Michi Trooper{end}
+@262
+Michi Ovni Morado{end}
+@263
+Michi Ovni Rojo{end}
+@264
+Michi Ovni Verde{end}
+@265
+Michi Danza Morado{end}
+@266
+Michi Danza Rojo{end}
+@267
+Michi Danza Verde{end}
+@268
+Michi Trompo Rosa{end}
+@269
+Michi Trompo Azul{end}
+@270
+Bomba Roja{end}
+@271
+Bomba Azul{end}
+@272
+Michi Rider John{end}
+@273
+Michi Rider Johnny{end}
+@274
+Michi Dark{end}
+@275
+Besonauta{end}
+@276
+Jumbo Nyarmor X{end}
+@277
+Bullnyago G{end}
+@278
+Nyagal W{end}
+@279
+Kohenya V3{end}
+@280
+Dadan Dynamites ZX{end}
+@281
+Cascabel{end}
+@282
+Olla de Arroz{end}
+@283
+16 Toneladas{end}
+@284
+Erizopincho{end}
+@285
+Mininyago{end}
+@286
+Minipon{end}
+@287
+Calamar Seco{end}
+@288
+Serrucho{end}
+@289
+Daruma{end}
+@290
+Teja{end}
+@291
+Kabuto Tímido{end}
+@292
+Kabuto Anémico{end}
+@293
+Espinozack{end}
+@294
+Nyazzam{end}
