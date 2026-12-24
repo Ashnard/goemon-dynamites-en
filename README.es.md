@@ -5,7 +5,7 @@
 Traducción no oficial, hecha por fans, de *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 Está traducida directamente del japonés. La historia, los pueblos, las tiendas, los minijuegos, los menús, el final, los créditos y los textos dibujados como gráficos están en español.
 
-**Versión 1.0-rc2** (candidata a versión final) - [descarga el parche](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc2)
+**Versión 1.0-rc3** (candidata a versión final) - [descarga el parche](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc3)
 
 ## Capturas
 
@@ -13,7 +13,7 @@ Está traducida directamente del japonés. La historia, los pueblos, las tiendas
 |---|---|---|
 | ![Goemon en las Tierras del Sur](screenshots/es/intro.png) | ![Dynamites, el Caballero Galáctico](screenshots/es/dynamites.png) | ![Tendero: ¡Pase, con confianza!](screenshots/es/shop.png) |
 | ![La posada](screenshots/es/inn.png) | ![La fonda](screenshots/es/food.png) | ![Minijuego](screenshots/es/minigame.png) |
-| ![¿Continuar? ¡Claro! ¡Paso!](screenshots/es/continue.png) | ![Kohenya V3](screenshots/es/boss.png) | ![Pelea de robots gigantes](screenshots/es/impact.png) |
+| ![¿Continuar? ¡Claro! ¡Paso!](screenshots/es/continue.png) | ![Cohegato V3, Robot Escape Científico](screenshots/es/boss.png) | ![Pelea de robots gigantes](screenshots/es/impact.png) |
 
 ## Cómo aplicar el parche
 
@@ -25,11 +25,11 @@ Necesitas tu propia copia de la ROM japonesa:
 | CRC32 | `2EA8D9D4` |
 | SHA-1 | `fc44dd6ac4a91ab32dc7096a364406433b48b7d8` |
 
-1. Descarga `goemon_dynamites_es_v1.0-rc2.bps` de la [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc2).
+1. Descarga `goemon_dynamites_es_v1.0-rc3.bps` de la [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc3).
 2. Abre un programa para parches BPS, como Floating IPS (Flips) o RomPatcher.js.
 3. Elige el parche y tu ROM japonesa, y guarda el resultado como un archivo `.gbc` nuevo.
 
-La ROM ya parchada tiene el SHA-1 `a3f41053b3de0a075f78d7205bf41fa6e9e10e67`.
+La ROM ya parchada tiene el SHA-1 `2681e31645c6a482993ab084833034c8ec2b0498`.
 
 Empieza una partida nueva o usa una partida guardada dentro del juego. No uses savestates de la versión japonesa ni de la inglesa.
 

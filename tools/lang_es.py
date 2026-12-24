@@ -45,5 +45,6 @@ def look(s, name, bold):
 
 # strings the Spanish drawing code passes directly
 import re
-SPANISH = {'TPO.', 'PTOS.', 'CABALLERO GALÁCTICO', '¡APARECE!', 'Robot', 'Bonito Seco', 'Patas Frías', 'Chica Fashion', 'Escape Científico', 'Michi Rey Conquista',
-           'JUMBO NYARMOR X', 'BULLNYAGO G', 'NYAGAL W', 'KOHENYA V3', 'DADAN DYNAMITES ZX', 'MEDIO', 'ABAJO', 'LUNA', 'COSMO', 'LAND', 'A', 'TIENDA', 'BlBLlOTECA'}
+SPANISH = {'TPO.', 'PTOS.', 'CABALLERO GALÁCTICO', '¡APARECE!', 'Robot', 'Sabor Atún', 'Friolento', 'Chica Fashion', 'Escape Científico', 'Nya-Rey de la Conquista',
+           'JUMBO NYARMOR X', 'BRRNYAGO G', 'NYAGYARU W', 'COHEGATO V3', 'DADAN DYNAMITES ZX', 'MEDIO', 'ABAJO', 'LUNA', 'COSMO', 'LAND', 'A', 'TIENDA', 'BlBLlOTECA'}
+SPANISH |= set('ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789')      # boss names are drawn letter by letter

@@ -262,6 +262,28 @@ def hud(R):
     return s
 
 
+# clear N, W and X for the boss names: the fonts' own ones close up and read as H
+CARD = {
+    'N': '##....## ###...## ####..## ####..## ##.##.## ##.##.## ##..#### ##..#### ##...### ##....## ##....##',
+    'W': '##....## ##....## ##....## ##....## ##.##.## ##.##.## ##.##.## ##.##.## ######## ###..### ##....##',
+    'x': '##..## ##..## .####. ..##.. .####. ##..## ##..##',
+    'n': '##..## ###.## ###.## ###### ##.### ##.### ##..##',
+}
+
+
+def card(s, x, y, t, ink):
+    """Boss name, letter by letter, with the CARD shapes where there is one."""
+    big = len(t) < 12; q = s.im.load()
+    for c in t:
+        if c == ' ': x += 6; continue
+        g = CARD.get(c if big else c.lower())
+        if g: px = [(i, j) for j, r in enumerate(g.split()) for i, v in enumerate(r) if v == '#']
+        else:
+            m = gfx.mask(c, 'NanoPlus' if big else 'RetroSans', bold=int(big)); k = m.load(); px = [(i, j) for j in range(m.height) for i in range(m.width) if k[i, j]]
+        for i, j in px: q[x + i, y + j] = ink
+        x += max(i for i, j in px) + 2
+
+
 def bosses(R):
     out = []
     for a, ys, xs, small, col, xb, big in (
@@ -271,8 +293,8 @@ def bosses(R):
             (0x50fd, 109, 16, 'Science Escape Robo', (3, 1), 38, 'ROCKAT V3'),
             (0x519d, 109, 8, 'Conquest Kitty King Robo', (3, 1), 8, 'DADAN DYNAMITES ZX')):
         if ES:
-            small = 'Robot ' + {'JUMBO NYARMOR X': 'Bonito Seco', 'BULLNYAGO G': 'Patas Frías', 'NYAGAL W': 'Chica Fashion', 'ROCKAT V3': 'Escape Científico'}.get(big, 'Michi Rey Conquista')
-            col = col[::-1]; big = big.replace('ROCKAT', 'KOHENYA')
+            small = 'Robot ' + {'JUMBO NYARMOR X': 'Sabor Atún', 'BULLNYAGO G': 'Friolento', 'NYAGAL W': 'Chica Fashion', 'ROCKAT V3': 'Escape Científico'}.get(big, 'Nya-Rey de la Conquista')
+            col = col[::-1]; big = {'BULLNYAGO G': 'BRRNYAGO G', 'NYAGAL W': 'NYAGYARU W', 'ROCKAT V3': 'COHEGATO V3'}.get(big, big); xb = {'NYAGYARU W': 42, 'COHEGATO V3': 40}.get(big, xb)
         s = Screen(R, [a]); q = s.im.load()
         s.small = small
         rows = [y for y in range(96, 150) if any(q[x, y] for x in range(160))]
@@ -284,7 +306,8 @@ def bosses(R):
         s.fill(0, y0, 160, y1 - y0 + 1, 0)
         n, r = small.split(' ', 1) if ES else small.rsplit(' ', 1)
         Y = (y1 - 11) // 8 * 8; _, _, w, _ = s.text(xs, Y - 8, n, col[0], name='game'); s.text(xs + w + 5, Y - 8, r, col[1], name='game')
-        s.text(xb, Y + 2, big, 2, name='NanoPlus' if len(big) < 12 else 'RetroSans', bold=1 if len(big) < 12 else 0)
+        if ES: card(s, xb, Y + 2, big, 2)
+        else: s.text(xb, Y + 2, big, 2, name='NanoPlus' if len(big) < 12 else 'RetroSans', bold=1 if len(big) < 12 else 0)
         res.append(s)
     return res
 

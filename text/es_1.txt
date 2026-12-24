@@ -314,8 +314,8 @@ Dicen que si agarras los Maneki-neko que hay en el camino...
 Esos michis mecánicos que andan de malvados...
 |dicen que bajan de una nave grandota que flota allá en el cielo de Oedooo...{hold}{end}
 @81
-Los michitos no debelían poltalse mal...
-|Mejol que se metan al kotatsu con nosotlos, ¿veldá? ♪{hold}{end}
+¡Michitos malos! ¡No, no, no!
+|Mejor vénganse al kotatsu con nosotos, ¿shí? ♪{hold}{end}
 @82
 Adivina, adivinador: ¿qué cosa es una sola, pero siempre dice que son dos?
 |... ... ...
@@ -378,24 +378,24 @@ El Planeta Conquista, el de Dynamites...
 |Yo que me iba a lucir en grande...
 |¡en el Campeonato de Lanzamiento de Monedas, y me lo echaron a perder!
 |¡¿Qué es lo que andan tramando?!{wait}
-<11.1d>{clr}<12.01>Nyapon: ¡Yo soy un robot conquistador espacial, nya!
+<11.1d>{clr}<12.01>Nyapon: ¡Mi nyasona es un robot conquistador espacial, nya!
 |¡Por órdenes de Dynamites-sama, el Caballero Galáctico, estamos conquistando Japooón, nya!
-|¡Nyadie estorba a Dynamites-sama mientras yo esté aquí, nyaaa!
+|¡Nyadie estorba a Dynamites-sama sin vérselas connyamigo, nyaaa!
 |<0c.27>
-{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{blink<}¡Michi mecánico, HENSHIN!{blink>}
 {wait}<12.00>{end}
 @95
 {win 03 06 ff}{noskip}<12.01>Nyahover: ¡Nya, nyaaa!
-|¡Eres el primero que llega hasta acá, nyaaa!{wait}
+|¡Usted es el primero que llega hasta acá, nyaaa!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: ¡Ustedes...!
 |Mi gran ilusión, probar los manjares de todo el país...
 ¡y me la echaron a perdeeer!
 |¡¡Esta sí que no se las perdono, fíjense!!{wait}
-<11.1d>{clr}<12.01>Nyahover: ¡No me dinyas!
-|Parece que tienes quejas de nuestra conquista, nya.
-|¡Pues ahora te quito las nyanas de quejarte, nyaaa!
+<11.1d>{clr}<12.01>Nyahover: ¡No me dinya!
+|Parece que usted tiene quejas de nuestra conquista, nya.
+|¡Pues con mucho gusto le quito las nyanas de quejarse, nyaaa!
 |<0c.27>
-{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{blink<}¡Michi mecánico, HENSHIN!{blink>}
 {wait}<12.00>{end}
 @96
 {win 03 06 ff}{noskip}{bb 0d}{if 01 d09a 1 #97}<11.1e>Goemon: ¡Oye, tú!
@@ -406,7 +406,7 @@ El Planeta Conquista, el de Dynamites...
 |¡Yo estoy mucho más linda, nya!
 |¡Ven, que te hago cariñitos con las garras, nyaaa!
 |<0c.27>
-{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{blink<}¡Michi mecánico, HENSHIN!{blink>}
 {wait}<12.00>{end}
 @97
 {noskip}<11.1e>Ebisumaru: ¡¿Usted fue quien dejó así al Pueblo Hagure?!
@@ -416,7 +416,7 @@ El Planeta Conquista, el de Dynamites...
 |Más que los dangos de esa tal Omitsu...
 |¡Yo te voy a servir algo mejor: golpes, hasta que te hartes, nya!
 |<0c.27>
-{blink<}¡Nekonyan karakuri, HENSHIN!{blink>}
+{blink<}¡Michi mecánico, HENSHIN!{blink>}
 {wait}<12.00>{end}
 @98
 {win 02 05 ff}{noskip}{cells 2}{dA}[{dB}{cells 1}{blink<}¡Área superada!{blink>}{cell}{dA}]{dB}

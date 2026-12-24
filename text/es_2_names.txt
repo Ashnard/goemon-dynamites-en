@@ -240,11 +240,11 @@ Besonauta{end}
 @276
 Jumbo Nyarmor X{end}
 @277
-Bullnyago G{end}
+Brrnyago G{end}
 @278
-Nyagal W{end}
+Nyagyaru W{end}
 @279
-Kohenya V3{end}
+Cohegato V3{end}
 @280
 Dadan Dynamites ZX{end}
 @281
