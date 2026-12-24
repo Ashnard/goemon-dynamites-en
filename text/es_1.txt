@@ -117,46 +117,46 @@ duelo{end}
 ¡Lo andaba buscando, de gozaru!{wait}
 <12.00>{clr}<11.1e>Goemon: ¡Hola, Sasuke!
 ¿Qué haces por acá?{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites, de gozaru!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites!{wait}
 <12.00>{clr}<11.1e>Goemon: ¡¿Qué dijiste?!
 |Una fortaleza...
 |¿No es esa hierba mala que crece sola en el jardín?{wait}
-<11.1d>{clr}<12.01>Sasuke: Eso no es una fortaleza, es MALEZA, de gozaru...
-|¡Y solo se parecen en el "-aleza", de gozaru!{wait}
+<11.1d>{clr}<12.01>Sasuke: Eso no es una fortaleza, es MALEZA...
+|¡Y solo se parecen en el "-aleza"!{wait}
 <12.00>{clr}<11.1f>Goemon: ... ... ...{wait}
 <11.1e>{clr}¡B-bueno, da igual! Nos metemos a esa fortaleza voladora...
 |¡y le damos su merecido al tal Dynamites!{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
-|¡Agárrese de este servidor!
-¡Llegamos a la fortaleza de un solo brinco, de gozaru!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡A la orden!
+|¡Agárrese bien de mí!
+¡Llegamos a la fortaleza de un solo brinco!{wait}
 <12.00><0c.1d><0b.19>{end}
 @65
 {noskip}<12.01>Sasuke: ¡Ebisumaru-dono!
 ¡Lo andaba buscando, de gozaru!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: ¡Vaya, si es Sasuke! ¿Qué te trae por estos rumbos?{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites, de gozaru!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡Acabo de hallar la entrada a la fortaleza voladora de Dynamites!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: ¡¿Qué?! ¡¿En serio?!
 ¡¿Una TORTALEZA voladora?!
 |¡Seguro está llenita de tortas de todos los sabores!{wait}
-<11.1d>{clr}<12.01>Sasuke: Disculpe, ¿de casualidad...
-|...está confundiendo "fortaleza" con "torta", de gozaru?
-|Ese chiste es muy rebuscado. Los niños no le van a entender, de gozaru...{wait}
+<11.1d>{clr}<12.01>Sasuke: Con todo respeto, ¿no será...
+|...que confunde usted "fortaleza" con "torta"?
+|Ese chiste es muy rebuscado. Los niños no le van a entender...{wait}
 <12.00>{clr}<11.1f>Ebisumaru: ... ... ...
 |<11.1e>...¡Ñ-ñojojojojojo!
 |Bueno, dejemos eso de lado. ¡Vamos a meternos a esa fortaleza voladora!{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
-|¡Agárrese de este servidor!
-¡Llegamos a la fortaleza de un solo brinco, de gozaru!{wait}
+<11.1d>{clr}<12.01>Sasuke: ¡A la orden!
+|¡Agárrese bien de mí!
+¡Llegamos a la fortaleza de un solo brinco!{wait}
 <12.00><0c.1d><0b.19>{end}
 @66
-{noskip}{win 03 06 ff}<12.01>Sasuke: Este servidor irá por Yae-chan-dono, de gozaru.{wait}
+{noskip}{win 03 06 ff}<12.01>Sasuke: Yo iré por Yae-chan-dono, de gozaru.{wait}
 <12.00>{clr}{bb 0d}{if 01 d09a 1 #67}<11.1e>Goemon: ¡Bien! ¡Nosotros nos adelantamos!{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+<11.1d>{clr}<12.01>Sasuke: ¡A la orden!
 ¡Con permiso!{wait}
 <12.00>{end}
 @67
 {noskip}<11.1e>Ebisumaru: ¡Pues nosotros nos vamos adelantando!{wait}
-<11.1d>{clr}<12.01>Sasuke: ¡Enterado, de gozaru!
+<11.1d>{clr}<12.01>Sasuke: ¡A la orden!
 ¡Con permiso!{wait}
 <12.00>{end}
 @68
@@ -301,10 +301,10 @@ Se me olvidó traer mi Arma Definitiva...
 Dicen que por todos lados andan unos michis mecánicos haciendo maldades.
 |Hasta el Campeonato de Lanzamiento de Monedas quedó hecho un desastre.{hold}{end}
 @77
-Óigame bien, compadre: ¡aquí en el pueblo no ande golpeando gente porque sí!
+Óigame bien: ¡aquí en el pueblo no ande golpeando gente porque sí!
 |¡Si lo hace, los guardias lo van a dejar lleno de moretones!{hold}{end}
 @78
-¡Cuidado, compadre, que en el pueblo hay ladrones!
+¡Mucho cuidado, que en el pueblo hay ladrones!
 |Pero si le roban, ¡un hombre de verdad va y lo recupera!{hold}{end}
 @79
 Dicen que si agarras los Maneki-neko que hay en el camino...

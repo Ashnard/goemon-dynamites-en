@@ -1,19 +1,19 @@
 @295
-{clr}Tendero: ¡Adelante, compadre!
+{clr}Tendero: ¡Pase, con confianza!
 ¿Qué va a llevar?{wait}
 {end}
 @296
-{bb 06}{if 01 d09a 1 #297}{bb 07}{if 01 d09a 1 #298}{clr}<0c.08>Me va a disculpar, compadre, pero no le alcanza el dinero...
+{bb 06}{if 01 d09a 1 #297}{bb 07}{if 01 d09a 1 #298}{clr}<0c.08>Uy, lo siento mucho, pero no le alcanza el dinero...
 |¿Le muestro otra cosa?
 (A: Sí  B: Salir){wait}
 {end}
 @297
-{clr}<0c.08>Oiga, compadre, si de esos ya tiene uno.
+{clr}<0c.08>Oiga, pero si de esos ya tiene uno.
 |¿Le muestro otra cosa?
 (A: Sí  B: Salir){wait}
 {end}
 @298
-{clr}<0c.27>¡Muchas gracias, compadre!
+{clr}<0c.27>¡Muchas gracias, qué amable!
 |¿Se le ofrece algo más?
 (A: Sí  B: Salir){wait}
 {end}
@@ -81,26 +81,26 @@ Tú no tener dinero, gugege.
 (A: Sí  B: Salir){wait}
 {end}
 @319
-Posadero: ¡Adelante, compadre!
+Posadero: ¡Pase, pase, está en su casa!
 |¿Qué se le ofrece hoy?
 {choice 02}{goto #320}Dormir{goto #321}Salir{goto #322}Diario{choose}
 @320
-{var 84 d097 60}{bb 02}{if 01 d09a 1 #325}{clr}<0c.27>¡Pues véngase, compadre, que lo llevo a su cuarto!{wait}
+{var 84 d097 60}{bb 02}{if 01 d09a 1 #325}{clr}<0c.27>¡Venga, venga, que lo llevo a su cuarto!{wait}
 {bb 17}{end}
 @321
-{clr}<0c.03>¡Aquí lo esperamos, compadre!{wait}
+{clr}<0c.03>¡Vuelva cuando quiera, aquí lo esperamos!{wait}
 {end}
 @322
 {clr}<0c.03>Se borra lo anterior. ¿Seguro?
 {choice 02}{goto #323}¡Sí!{goto #326}No{choose}
 @323
-{clr}{bb 13}{if 01 d09a 1 #324}<0c.24>¡Ya quedó guardado, compadre!{wait}
+{clr}{bb 13}{if 01 d09a 1 #324}<0c.24>¡Listo, ya quedó guardado!{wait}
 {goto #326}
 @324
 {clr}<0c.08>Ay, no se pudo guardar...{wait}
 {goto #326}
 @325
-{clr}<0c.08>Aquí no hay cuartos de menos de 60 ryo, compadre. Qué pena...{wait}
+{clr}<0c.08>Aquí no hay cuartos de menos de 60 ryo. Qué pena...{wait}
 {goto #326}
 @326
 {clr}¿Se le ofrece algo más?
@@ -195,17 +195,17 @@ Posadero: ¡Gigigi, bienvenido!
 |¿Le leo la suerte por 25 ryo?
 {choice 02}{goto #355}Sí, por favor{goto #356}No, gracias{choose}
 @355
-{var 84 d097 25}{bb 02}{if 01 d09a 1 #357}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues muy bien, compadre, aquí va!
+{var 84 d097 25}{bb 02}{if 01 d09a 1 #357}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues muy bien, aquí va!
 |¡Fingyaaa! ¡Honyaraka!
 ¡Jojojoooy!
 |"¡Cuando el viento de resoplidos se calme, el camino estará abajo!"
-|...¡Eso fue lo que salió, compadre!{wait}
+|...¡Eso fue lo que salió!{wait}
 {end}
 @356
-{clr}<0c.03>¡Pues bye-biii, compadre!{wait}
+{clr}<0c.03>¡Pues bye-biii!{wait}
 {end}
 @357
-{clr}<0c.08>¡Sin dinero no hay suerte, compadre!{wait}
+{clr}<0c.08>¡Sin dinero no hay suerte, amigo!{wait}
 {end}
 @358
 Adivino Shooting:
@@ -331,11 +331,11 @@ Biblioteca: ¡Los enemigos que vences se anotan en el libro!{wait}
 {clr}<0c.03>Vuelva pronto, por favor ♥{wait}
 {end}
 @386
-Cocinero: ¡Adelante, compadre!
+Cocinero: ¡Pase, está calentito!
 ¿Qué le sirvo?{wait}
 {end}
 @387
-{clr}{bb 16}{if 01 d09a 1 #388}<0c.0d>¡Muchas gracias, compadre!
+{clr}{bb 16}{if 01 d09a 1 #388}<0c.0d>¡Muchas gracias, buen provecho!
 {var 84 d095 300}{bb 01}{clr}¿Le sirvo algo más?
 (A: Sí  B: Salir){wait}
 {end}
@@ -391,17 +391,17 @@ Casa de té: Nuestros dangos son el orgullo de la casa. ¿Cuál le doy?{wait}
 {clr}<0c.08>¡Oiga, no le alcanza el dinero!{wait}
 {end}
 @416
-Feriante: ¡Pum, pum! ¡Haz reventar esos fuegos, beshi!{wait}
+Feriante: ¡Pum, pum! ¡Has de reventar esos fuegos!{wait}
 {goto #417}
 @417
 {clr}Pura Pólvora: 10 ryo
 {choice 02}{goto #418}Jugar{goto #419}No{goto #420}Reglas{choose}
 @419
-{clr}<0c.03>¡Cuando se te antoje, aquí te espero, beshi!{wait}
+{clr}<0c.03>¡Cuando se te antoje, has de volver!{wait}
 {end}
 @421
 {clr}<0c.08>¡Uy!
-¡No te alcanza, beshi!{wait}
+¡No te alcanza! ¡Has de traer más!{wait}
 {end}
 @422
 Feriante: ¡Adivina para dónde mira el gato que gira!{wait}
@@ -410,24 +410,24 @@ Feriante: ¡Adivina para dónde mira el gato que gira!{wait}
 {clr}Neko Trompo: 10 ryo
 {choice 02}{goto #424}Jugar{goto #425}No{goto #426}Reglas{choose}
 @425
-{clr}<0c.03>¡Cuando se te antoje, vuelve, chonmage!{wait}
+{clr}<0c.03>¡Cuando se te antoje, vuelve, y con el moño bien puesto!{wait}
 {end}
 @427
 {clr}<0c.08>¡Grrrrrr!
 ¡No te alcanza el dinero!{wait}
 {end}
 @428
-Feriante: ¡Ñam, ñam! ¡Coma hasta que reviente, compadre!{wait}
+Feriante: ¡Ñam, ñam! ¡Coma, coma hasta que reviente!{wait}
 {goto #429}
 @429
 {clr}Atracón de Wanko Soba: 10 ryo
 {choice 02}{goto #430}Jugar{goto #431}No{goto #432}Reglas{choose}
 @431
-{clr}<0c.03>¡Cuando se le antoje, aquí lo espero, compadre!{wait}
+{clr}<0c.03>¡Cuando se le antoje, aquí lo espero con la mesa puesta!{wait}
 {end}
 @433
 {clr}<0c.08>¿Y eso?
-¡No le alcanza, compadre!{wait}
+¡Si no le alcanza el dinero!{wait}
 {end}
 @434
 Feriante: ¡Rema, rema esa balsa! ¡Y sin chocar, eh!{wait}
