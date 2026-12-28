@@ -55,7 +55,7 @@ Si encuentras un error, abre un issue con una captura.
 Con Python 3, `Pillow` y tu ROM japonesa en esta carpeta como `rom.gbc`:
 
 ```sh
-python -X utf8 tools/build.py es    # build/goemon-es.gbc
+python -X utf8 tools/build.py es
 ```
 
 Los textos están en `text/es_*.txt` y los textos de los gráficos en `tools/lang_es.py`. Los créditos de herramientas y fuentes están en el [README en inglés](README.md#credits).

@@ -5,7 +5,7 @@
 An unofficial English fan translation of *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 The story, towns, shops, minigames, menus, ending, credits and text drawn as graphics are in English.
 
-**Version 1.0-rc4** (release candidate) - [releases](https://github.com/Ashnard/goemon-dynamites-en/releases)
+**Version 1.0-rc5** (release candidate) - [releases](https://github.com/Ashnard/goemon-dynamites-en/releases)
 
 ## Screenshots
 
@@ -25,11 +25,11 @@ You need your own copy of the Japanese ROM:
 | CRC32 | `2EA8D9D4` |
 | SHA-1 | `fc44dd6ac4a91ab32dc7096a364406433b48b7d8` |
 
-1. If you downloaded the ZIP, extract `goemon_dynamites_en_v1.0-rc4.bps`.
+1. If you downloaded the ZIP, extract `goemon_dynamites_en_v1.0-rc5.bps`.
 2. Open a BPS patcher, such as Floating IPS (Flips) or RomPatcher.js.
 3. Choose the patch and your Japanese ROM, then save the result as a new `.gbc` file.
 
-The patcher checks the ROM for you and refuses the wrong file. The patched ROM has SHA-1 `12b99aa545d927f3c9f79d8501205881576033cc`.
+The patcher checks the ROM for you and refuses the wrong file. The patched ROM has SHA-1 `1800a40ff57857aaf12dd2da5c8434f5bd0d7df6`.
 
 Start a fresh game or use a normal in-game save. Do not use emulator savestates made with the Japanese version.
 
@@ -38,7 +38,7 @@ Start a fresh game or use a normal in-game save. Do not use emulator savestates 
 - Characters use Konami's official English names where they have one: Goemon, Ebisumaru, Sasuke, Yae.
 - Puns are rewritten to work in English.
 - Money is shown as R, for ryo.
-- Some scenery stays in Japanese: festival lanterns, kites, fortune banners, the teahouse flag and curtain, and the shopfronts in the intro picture.
+- Some minor scenery still stays in Japanese, such as the shopfronts in the intro picture.
 
 ## Known limits
 
@@ -53,9 +53,12 @@ If you find a mistake or a glitch, please open an issue with a screenshot.
 You need Python 3 with `Pillow`. Put your own Japanese ROM in this folder as `rom.gbc`, then run:
 
 ```sh
-python -X utf8 tools/build.py    # build/goemon-en.gbc
-python -X utf8 tools/build.py es # build/goemon-es.gbc
+python -X utf8 tools/build.py    # English
+python -X utf8 tools/build.py es # Spanish
 ```
+
+The ROM goes to `build/`, named by title, language and version, for example
+`Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc5).gbc`.
 
 The English text is in `text/`. See the [technical notes](docs/technical.md) and [font licences](docs/fonts.md).
 

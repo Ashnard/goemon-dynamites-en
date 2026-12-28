@@ -1,6 +1,6 @@
 # Technical notes
 
-Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/goemon-en.gbc` and needs only Python 3 with Pillow. The original is never modified.
+Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc5).gbc` and needs only Python 3 with Pillow. The original is never modified.
 
 **Text.** Message table `25:4000`, 497 entries of (bank, lo, hi). Shown by `call $36D2` (A = window type, BC = id).
 English scripts are in `text/en_*.txt`, names in `text/glossary.md`, control codes in `tools/script.py`.
@@ -9,7 +9,7 @@ New text sits in the formerly empty banks 3C-3E; the variable-width drawing code
 **Choices.** The byte after a choice (`BF`) is always `00`: pressing B continues there, which closes the conversation. `build.py` adds it.
 
 **Compressed graphics.** Format and job lists are described at the top of `tools/lz.py`. Job lists live in bank 0E.
-`tools/gfx.py` unpacks a screen, lets it be redrawn, and re-packs tiles and maps. `tools/extra.py` has one function per screen.
+`tools/gfx.py` unpacks a screen, lets it be redrawn, and re-packs tiles and maps. `tools/extra.py` has one function per screen. `tools/field_art.py` redraws English-only field and minigame tiles addressed by fixed tile numbers.
 Some maps are first built in WRAM and copied by code (`staged=`). Some status bars use fixed tile numbers (`stable`).
 
 **Uncompressed graphics.** Status bar tiles have two copies: compressed `13:5AC1` and raw `17:5260`.

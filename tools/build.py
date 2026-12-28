@@ -12,6 +12,9 @@ BANKS = [0x3c, 0x3d, 0x3e]            # script banks (empty in the original); 3f
 TOK = re.compile(r'\{[^}]*\}|<[0-9a-f]{2}\.[0-9a-f]{2}>|\||\^|\n|.', re.S)
 
 LANG = mkfont.LANG
+# output file: title (language) (version); plain ASCII so flash carts and emulators can show it
+NAME = {'en': 'Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc5)',
+        'es': 'Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc4)'}[LANG]
 def load():
     """Messages of the language; what it does not define (number layouts, proper names) comes from the English files."""
     out = load_lang('en')
@@ -199,7 +202,7 @@ def controls(s):
     s = ''.join(expand(s)).replace('{var 84 d095 5a}{bb 01}', '{T90}').replace('{var 84 d095 3c}{bb 01}', '{T60}')
     return [c for c in CTRL.findall(s)]
 
-def main(out=f'build/goemon-{LANG}.gbc', strict=True):
+def main(out=f'build/{NAME}.gbc', strict=True):
     assert hashlib.sha1(ROM).hexdigest() == SHA1, 'wrong base ROM'
     rom = bytearray(ROM); warn = []
     # --- font + VWF code in bank 3's empty tail
@@ -259,9 +262,8 @@ def main(out=f'build/goemon-{LANG}.gbc', strict=True):
             if t in where: d[p:p+2] = bytes([where[t][1] & 255, where[t][1] >> 8])
         rom[off(bk, a):off(bk, a) + len(d)] = d
         rom[tb + 3*i:tb + 3*i + 3] = bytes([bk, a & 255, a >> 8])
-    try:
-        import extra; extra.apply(rom, S, warn)
-    except ImportError: pass
+    import extra
+    extra.apply(rom, S, warn)
     if LANG == 'es' and extra.lang_es.missing: warn.append(f'graphics still in English: {sorted(m for m in extra.lang_es.missing)}')
     # --- header checksums
     h = 0
