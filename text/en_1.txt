@@ -259,8 +259,8 @@ And OCTO-lutely!!
 |I come from the far, far reaches of Planet Conquest! The Conquest King of all space!
 |The Galaxy Knight, Dynamites!!{wait}
 <12.00>{clr}<11.1e>Goemon: You think you're so high and mighty, huh?!
-|Conquest King, Corn-Quest King, I don't care WHAT you are!
-You're a pain in my neck!!
+|Conquest King, Sailor Suit Queen, who cares?!
+|You're a pain in my neck!!
 |Listen up, pal! You put Hagure Town back the way it was, and make it snappy!!{wait}
 <11.1d>{clr}<12.03>Dynamites: MWAHA HA HA
 HA HA HA HA HA HA HA HA!
@@ -297,7 +297,7 @@ And OCTO-lutely!!
 |<12.04>I am, after all, the Conquest King!!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: You'll do no such thing!
 |Conquering the nation's food is the sacred duty of the Ebisumaru clan...
-|a secret handed down to me from father to only son!
+|passed down to just one heir in each generation!
 |I'll never forgive you for this! Never!!{wait}
 <11.1d>{clr}<12.01>Dynamites: Ohooo!
 |In other words, you wish to challenge me... How amusing!
@@ -376,7 +376,7 @@ Do you care for zero gravity?{wait}
 <12.00><0a.04>{end}
 @74
 {win 03 06 ff}{noskip}<0b.04>{bb 0d}{if 01 d09a 1 #75}<11.1e>Goemon: Bleeeugh, that was gross... ☠
-|Darn it! Now you've really gone and done it!!
+|Damn it! You're gonna pay for this!!
 |
 {cells 1}{blink<}Come on! Impaaaaact!!{blink>}{wait}
 <0a.04><11.1d>{end}
@@ -403,13 +403,13 @@ They say if you pick up the Lucky Cats you find on your travels...
 Them clockwork cats causin' all the trouble...
 |come down from some big ol' flyin' machine up in the sky over Oedo, so they saaay.{hold}{end}
 @81
-The kitties shouldn't oughta be bad...
-|They should come and get all warm under the kotatsu with us ♪{hold}{end}
+The kitties should quit bein' naughty...
+|and snuggle under the kotatsu with us ♪{hold}{end}
 @82
-What's always "two", even when there's only one of it?
+What's warm and ends in "two" even if you only have one?
 |... ... ...
 |... ... ... ... ...
-|The answer is... a TUTU!
+|A kota-TWO!
 |... ...
 |Just kidding...{hold}{end}
 @83
@@ -490,8 +490,8 @@ And you spoiled it~~~!!
 |And where'd you take my sweet Omitsu?!{wait}
 <11.1d>{clr}<12.01>Hagane: Nya, nya, nya, nya!
 |Never mind that Omitsu woman...
-|I'm much cuter than she is, meow!
-|So come here and let me play with you, meow~~~!
+|I'm much sweeter than she is, meow!
+|Come get a little sugar from my claws, meow~~~!
 |<0c.27>
 {blink<}Clockwork Kitty, TRANSFORM!{blink>}
 {wait}<12.00>{end}
@@ -579,7 +579,7 @@ Goemon!!{wait}
 {win 03 06 ff}{noskip}Ebisumaru: Nyo-ho ♥
 Dango!
 |(GRUUUUUMBLE)
-|I know I ought to hurry, but one can't fight on an empty stomach...
+|I should hurry, but you can't fight on an empty... um...
 |{win 00 ff}{win 03 06 ff}<0c.22>☆ Meanwhile, Goemon was...{hold}
 {setf 001a}{end}
 @107
@@ -593,7 +593,7 @@ Goemon!!
 |<11.1e>Goemon: So this Dynamites guy is behind the whole thing!
 |We can't just sit here! Let's get back to Hagure Town!{wait}
 <11.1d>{clr}<12.01>Ebisumaru: Goemon...
-|Before that, I'd like just ten more dango...{wait}
+|Before that, just ten more skewers of dango...{wait}
 <12.00>{clr}<0b.14>Goemon and Ebisumaru can now trade places!
 (Pause the game to switch!)
 {var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}

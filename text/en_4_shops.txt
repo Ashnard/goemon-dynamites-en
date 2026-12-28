@@ -238,7 +238,7 @@ SLURRR-SLIIIIP~~~!
 {end}
 @364
 {clr}<0c.08>Thou hast not the coin!
-Go and get thee a job!!{wait}
+Then work harder, thou sluggard!!{wait}
 {end}
 @365
 Shooting Fortune Teller:
@@ -259,7 +259,7 @@ GOOOOOOOOOOOO!{wait}
 {choice 02}{goto #369}Yes, please{goto #370}No, thanks{choose}
 @369
 {var 84 d097 25}{bb 02}{if 01 d09a 1 #371}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}Ula, ula!
-Me tell fortune, ulaaa!
+Me see your fut-ulaaa!
 |Ula, ula, ula, ula,
 ula, ula, ula, ula...
 |{blink<}Ulaaaaa~~~!{blink>}
@@ -270,7 +270,7 @@ ula, ula, ula, ula...
 {clr}<0c.03>Then goodbye, ulaaa!{wait}
 {end}
 @371
-{clr}<0c.08>You no have money, ula!
+{clr}<0c.08>You short on money, ula!
 Ula, ula! Money, ula!!{wait}
 {end}
 @372
@@ -298,7 +298,7 @@ hop, ear-ear-ear-eaaars...
 |You're not a Bunnarian, so I can't get a clear reading, ears...
 |...But I'll give you a lucky tip instead, ears!
 |If you manage to beat Dynamites...
-|the fortune tellers all over will turn into a whole new kind of shop, ears!
+|every fortune teller will open a new kind of shop, ears!
 |...So I hear, ears!{wait}
 {end}
 @377
@@ -410,7 +410,7 @@ Gamester: Boom, boom! Blow them fireworks sky-high, you should!{wait}
 More money, have you should!!{wait}
 {end}
 @422
-Gamester: Guess which way the spinning cat'll end up facing!{wait}
+Gamester: Betcha can't guess which way that spinning cat'll face!{wait}
 {goto #423}
 @423
 {clr}Lucky Cat Twirl: 10 ryo a go
@@ -518,7 +518,7 @@ Robo Master: Fight two giant clockwork robots in a row!{wait}
 {clr}Your technique is worthy of a true robomaniac, robo!{wait}
 {goto #455}
 @459
-{clr}<0c.08>What a feeble robo you are, robo...{wait}
+{clr}<0c.08>You're a real pushover, robo!{wait}
 {goto #455}
 @460
 Lonely Boss: This is where you fight a single boss!{wait}

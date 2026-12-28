@@ -28,7 +28,7 @@ MWAHA HA HA HA HA HA HA!
 Listen, and listen well!!
 ^{end}
 @480
-{noskip}I have the whole universe by the shoulders AND the shorts!
+{noskip}I've got the whole universe by the shoulders AND the crotch!
 ^I go from star to star conquering them all! The {c0C}Conquest King{c0D}...
 ^the Galaxy Knight,
 {c0C}Dynamites{c0D}!!
@@ -60,7 +60,7 @@ A most brazen alien indeed.
 ^and the rage of Goemon and Ebisumaru reached its peak...
 ^{end}
 @484
-{noskip}Goemon: Why, you...! Those rotten cats are gonna pay for this!!
+{noskip}Goemon: Why, you...! That rotten cat's gonna pay for this!!
 ^Ebisumaru: Hell hath no fury like a man denied his dinner...
 {T90}{setf 001f}{end}
 @485
@@ -81,10 +81,10 @@ ACTUALLY, THIS MIGHT BE RATHER BAD, MEOW...
 ^{end}
 @487
 {noskip}Dynamites: {blink<}Oh, nooo!{blink>}
-{T60}{clr}If I use the space rocket on my back for more than three minutes...
-{T60}{clr}then strapped around my waist...
-{T60}{clr}I have a belt powerful enough to destroy the whole universe...
-{T60}{clr}my {dA}Super Dynamite Belt{dB}! And I forgot that it would ignite!
+{T60}{clr}I forgot! If my rocket runs for three minutes or more...
+{T60}{clr}it'll set off the belt around my waist...
+{T60}{clr}my {dA}Super Dynamite Belt{dB}!
+{T60}{clr}That thing could blow up the whole universe!
 ^Goemon: Wh-what did you say?!
 {T60}{clr}{end}
 @488
@@ -101,7 +101,7 @@ Wawawawawawa...!
 {cells 2}{blink<}NWOOOOOOOOOOOOH!{blink>}
 ^S-somebody
 stop meeeeeeee~~~!!
-^Although...
+^Still...
 {T60}{clr}my tummy hurts a bit, but I'm so glad I've been doing my sit-uuuuuuuuuuups!
 ^{end}
 @491

@@ -288,13 +288,13 @@ def bosses(R):
     out = []
     for a, ys, xs, small, col, xb, big in (
             (0x488d, 109, 8, 'Bonito-Flake Robo', (1, 1), 10, 'JUMBO NYARMOR X'),
-            (0x49c3, 101, 16, 'Chilly-Toes Robo', (3, 1), 40, 'BULLNYAGO G'),
+            (0x49c3, 101, 16, 'Chilly-Toes Robo', (3, 1), 40, 'BRRNYAGO G'),
             (0x4aed, 109, 24, 'Valley Girl Robo', (3, 1), 40, 'NYAGAL W'),
             (0x50fd, 109, 16, 'Science Escape Robo', (3, 1), 38, 'ROCKAT V3'),
             (0x519d, 109, 8, 'Conquest Kitty King Robo', (3, 1), 8, 'DADAN DYNAMITES ZX')):
         if ES:
-            small = 'Robot ' + {'JUMBO NYARMOR X': 'Sabor Atún', 'BULLNYAGO G': 'Friolento', 'NYAGAL W': 'Chica Fashion', 'ROCKAT V3': 'Escape Científico'}.get(big, 'Nya-Rey de la Conquista')
-            col = col[::-1]; big = {'BULLNYAGO G': 'BRRNYAGO G', 'NYAGAL W': 'NYAGYARU W', 'ROCKAT V3': 'COHEGATO V3'}.get(big, big); xb = {'NYAGYARU W': 42, 'COHEGATO V3': 40}.get(big, xb)
+            small = 'Robot ' + {'JUMBO NYARMOR X': 'Sabor Atún', 'BRRNYAGO G': 'Friolento', 'NYAGAL W': 'Chica Fashion', 'ROCKAT V3': 'Escape Científico'}.get(big, 'Nya-Rey de la Conquista')
+            col = col[::-1]; big = {'NYAGAL W': 'NYAGYARU W', 'ROCKAT V3': 'COHEGATO V3'}.get(big, big); xb = {'NYAGYARU W': 42, 'COHEGATO V3': 40}.get(big, xb)
         s = Screen(R, [a]); q = s.im.load()
         s.small = small
         rows = [y for y in range(96, 150) if any(q[x, y] for x in range(160))]

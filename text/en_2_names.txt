@@ -338,7 +338,7 @@ Smoochonaut{end}
 @276
 Jumbo Nyarmor X{end}
 @277
-Bullnyago G{end}
+Brrnyago G{end}
 @278
 Nyagal W{end}
 @279
