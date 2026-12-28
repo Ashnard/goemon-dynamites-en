@@ -258,7 +258,7 @@ def link(R):
 def hud(R):
     s = Screen(R, [0x505e])
     # The game replaces the tile at x=80 with a digit, keeping its flip bits.
-    for base, x, t in ((0x1800, 66 if ES else 65, 'FOE'), (0x1c00, 16, 'RYO'), (0x1c00, 120, 'OIL')):
+    for base, x, t in ((0x1800, 65, 'FOE'), (0x1c00, 16, 'RYO'), (0x1c00, 120, 'OIL')):
         s.base = base; s.fill(x, 9, 15, 14, 1); s.text(x, 16, t, 3, align='c', width=14, name='game')
     return s
 
@@ -308,13 +308,12 @@ def bosses(R):
         Y = (y1 - 11) // 8 * 8; _, _, w, _ = s.text(xs, Y - 8, n, col[0], name='game'); s.text(xs + w + 5, Y - 8, r, col[1], name='game')
         if ES: card(s, xb, Y + 2, big, 2)
         else: s.text(xb, Y + 2, big, 2, name='NanoPlus' if len(big) < 12 else 'RetroSans', bold=1 if len(big) < 12 else 0)
-        # Only palette 6 stays hidden during the silhouette. English RC5
-        # extends this palette over every cell containing the new name.
-        if not ES:
-            for y in range(Y - 8, Y + 16, 8):
-                for x in range(0, 160, 8):
-                    if s.im.crop((x, y, x + 8, y + 8)).getbbox():
-                        s.pal(x, y, 8, 8, 6)
+        # Only palette 6 stays hidden during the silhouette. RC5 extends
+        # this palette over every cell containing the new name.
+        for y in range(Y - 8, Y + 16, 8):
+            for x in range(0, 160, 8):
+                if s.im.crop((x, y, x + 8, y + 8)).getbbox():
+                    s.pal(x, y, 8, 8, 6)
         res.append(s)
     return res
 
@@ -720,7 +719,7 @@ def apply(rom, S, warn, only=None, show=None):
             try: r = t.commit(k)
             except SystemExit as e: warn.append(str(e)); continue
             print('  gfx %-14s %3d tiles freed, %3d left' % ((k,) + r))
-    if not ES and not only:
+    if not only:
         import field_art
         field_art.apply(R, rom)
     # free space: bank 3F, then the blank tail of every other graphics bank and of the script bank

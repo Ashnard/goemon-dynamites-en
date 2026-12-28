@@ -1,6 +1,8 @@
-"""English field and minigame artwork addressed by the game's fixed tile IDs."""
+"""Field and minigame artwork addressed by the game's fixed tile IDs."""
 from PIL import Image, ImageDraw
-from gfx import E, mask, sheet_bytes, sprite_sheet
+from gfx import E, LANG, mask, sheet_bytes, sprite_sheet
+
+ES = LANG == 'es'
 
 
 def panel(block, ids, cols):
@@ -41,7 +43,7 @@ def stamp(im, x, y, rows, ink):
 
 
 # Three pixels per letter on shop badges and the shared halves of signs.
-SMALL = dict(A='25755', B='65656', C='34443', D='65556', E='74647', I='72227', M='57555',
+SMALL = dict(A='25755', B='65656', C='34443', D='65556', E='74647', G='34553', I='72227', L='44447', M='57555',
              N='57775', O='75557', P='75644', R='75655', S='74317',
              T='72222', U='55557', W='55572', X='55255')
 
@@ -115,28 +117,38 @@ def apply(R, rom):
     word(im, 'SHAKE', 3, 1, outline=1)
     put()
     im, d, put = panel(block(0x5f19), [0x24,0x26,0x28,0x25,0x27,0x29], 3)
-    d.rectangle((0,0,23,8), 0)
+    d.rectangle((0,0,23,9 if ES else 8), 0)
     word(im, 'HIT!', 3, 1, outline=1)
     put()
     # The entrance and exit share their right half.
-    for start, label in ((0x2a,'IN'), (0x32,'OUT')):
+    labels = ('PASA','SALE') if ES else ('IN','OUT')
+    for start, label in ((0x2a,labels[0]), (0x32,labels[1])):
         im, d, put = panel(block(0x5f19), [start,start+2,0x2e,0x30,start+1,start+3,0x2f,0x31], 4)
         d.rectangle((3,3,28,12), 1)
-        tiny(im,10,5,label,3)
+        tiny(im,11 if ES else 10,5,label,3)
         d.polygon([(22,4),(26,8),(22,11)],3)
         d.rectangle((19,7,23,8),3)
         put()
     im, d, put = panel(block(0x61b5), [0x37,0x39,0x3b,0x3a], 2)
     d.rectangle((0,3,15,11), 3)
-    tiny(im,8,5,'EXIT',0)
+    tiny(im,8,5,'SAL' if ES else 'EXIT',0)
     put()
-    # The lower halves of the Moon Rabbit inn curtains already say INN.
+    # The lower halves of the Moon Rabbit inn curtains already say INN/ADA.
     im, d, put = panel(block(0x67a4), [8,7], 2)
     d.rectangle((2,3,13,7), 1)
+    if ES:
+        for j, row in enumerate(('##  ###  ##', '# # # # #  ', '##  # #  # ', '#   # #   #')):
+            for i, c in enumerate(row):
+                if c == '#':
+                    im.putpixel((2+i, 4+j), 0)
     put()
     im, d, put = panel(block(0x6792), range(0x74,0x7c), 4)
-    d.rectangle((3,3,28,13), 0)
-    word(im, 'SHOP', 3, 5, bold=1)
+    if ES:
+        d.rectangle((1,2,30,13), 0)
+        word(im, 'SHOP', 3, 5, bold=0)
+    else:
+        d.rectangle((3,3,28,13), 0)
+        word(im, 'SHOP', 3, 5, bold=1)
     put()
     im, d, put = panel(block(0x65fa), [15,21,22,25,26]+[(block(0x65e8),n) for n in (84,83,82)], 4)
     d.rectangle((4,4,27,11), 0)
@@ -149,7 +161,7 @@ def apply(R, rom):
     # Only six rows may be visible above the status bar.
     im, d, put = panel(block(0x662b), [26,23,22,21], 2)
     d.rectangle((0,0,15,15),0)
-    tiny(im,8,1,'BOOM',3)
+    tiny(im,8,1,'PUM' if ES else 'BOOM',3)
     stamp(im,4,7,['#..#..#','.#####.','..###..','#######','..###..','.#####.','#..#..#'],3)
     put()
     # Wind and blast kites. Keep the bottom seam and the existing paw kite.
@@ -178,8 +190,12 @@ def apply(R, rom):
 def arcade(block, rom):
     im, d, put = panel(block(0x6785), range(44,32,-1), 3)
     d.rectangle((0,0,23,31),2)
-    word(im, 'GAME', 0, 6)
-    word(im, 'HALL', 0, 18)
+    if ES:
+        for t, y in (('SALA',2), ('DE',12), ('JUEGO',22)):
+            word(im, t, 0, y)
+    else:
+        word(im, 'GAME', 0, 6)
+        word(im, 'HALL', 0, 18)
     put()
     im, d, put = panel(block(0x6785), range(20,32), 6)
     d.rectangle((2,2,45,13),2)
@@ -187,11 +203,18 @@ def arcade(block, rom):
     put()
     im, d, put = panel(block(0x6773), list(range(113,103,-1))+[103,107], 6)
     d.rectangle((6,3,41,12),0)
-    for j, c in enumerate('GAMES'):
-        word(im, c, (2,1,3,1,2)[j],4,x=8+7*j)
+    if ES:
+        ms = [mask(c, 'game') for c in 'JUEGOS']
+        x = 6 + (36 - (sum(m.width for m in ms) + len(ms) - 1)) // 2
+        for m, col in zip(ms, (2,1,3,1,3,2)):
+            im.paste(col, (x, 4), m); x += m.width + 1
+    else:
+        for j, c in enumerate('GAMES'):
+            word(im, c, (2,1,3,1,2)[j],4,x=8+7*j)
     put()
     # Miniature shop badges also flash in two palette variants inside.
-    for i, label in enumerate(('POP','SPIN','EAT','ROW','DANCE')):
+    labels = ('PUM','GIRA','COME','REMA','BAILA') if ES else ('POP','SPIN','EAT','ROW','DANCE')
+    for i, label in enumerate(labels):
         def badge(buf, start, ink, bg):
             im, d, put = panel(buf, range(start,start+4), 2)
             d.rectangle((1,1,14,14),bg)
@@ -250,8 +273,12 @@ def fortune(block):
     ids = [(block(0x4289),i) for i in (2,1,0)] + [52,51,50,42,41,40,32,31,30]
     im, d, put = panel(block(0x4295),ids,3)
     d.rectangle((0,0,23,31),3)
-    word(im, 'GOOD',0,6)
-    word(im, 'LUCK',0,18)
+    if ES:
+        tiny(im,12,8,'BUENA',0)
+        tiny(im,12,19,'SUERTE',0)
+    else:
+        word(im, 'GOOD',0,6)
+        word(im, 'LUCK',0,18)
     put()
 
 

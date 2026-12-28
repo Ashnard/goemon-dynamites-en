@@ -5,7 +5,7 @@
 Traducción no oficial, hecha por fans, de *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 Está traducida directamente del japonés. La historia, los pueblos, las tiendas, los minijuegos, los menús, el final, los créditos y los textos dibujados como gráficos están en español.
 
-**Versión 1.0-rc4** (candidata a versión final) - [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases)
+**Versión 1.0-rc5** (candidata a versión final) - [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases)
 
 ## Capturas
 
@@ -25,11 +25,11 @@ Necesitas tu propia copia de la ROM japonesa:
 | CRC32 | `2EA8D9D4` |
 | SHA-1 | `fc44dd6ac4a91ab32dc7096a364406433b48b7d8` |
 
-1. Si descargaste el ZIP, extrae el parche `goemon_dynamites_es_v1.0-rc4.bps`.
+1. Si descargaste el ZIP, extrae el parche `goemon_dynamites_es_v1.0-rc5.bps`.
 2. Abre un programa para parches BPS, como Floating IPS (Flips) o RomPatcher.js.
 3. Elige el parche y tu ROM japonesa, y guarda el resultado como un archivo `.gbc` nuevo.
 
-La ROM ya parchada tiene el SHA-1 `b7ed2e1f420278c8a7f12152c3674227bdd79f37`.
+La ROM ya parchada tiene el SHA-1 `31e175b3944a4ea7afb806036271c53ef7c8fd9f`.
 
 Empieza una partida nueva o usa una partida guardada dentro del juego. No uses savestates de la versión japonesa ni de la inglesa.
 
@@ -40,7 +40,7 @@ Empieza una partida nueva o usa una partida guardada dentro del juego. No uses s
 - El español es latino neutro. Algunos pueblos tienen su propia manera de hablar, como en el original.
 - Los juegos de palabras se rehicieron para que funcionen en español.
 - El dinero aparece como R, de ryo.
-- Parte del escenario sigue en japonés: faroles de festival, cometas, papeles de la suerte, la bandera y la cortina de la casa de té, y las tiendas del dibujo de la introducción.
+- Queda algún detalle mínimo en japonés, como los escaparates del dibujo de la introducción.
 
 ## Límites conocidos
 
@@ -57,6 +57,9 @@ Con Python 3, `Pillow` y tu ROM japonesa en esta carpeta como `rom.gbc`:
 ```sh
 python -X utf8 tools/build.py es
 ```
+
+La ROM se guarda en `build/` con el nombre del título, idioma y versión, por ejemplo
+`Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc5).gbc`.
 
 Los textos están en `text/es_*.txt` y los textos de los gráficos en `tools/lang_es.py`. Los créditos de herramientas y fuentes están en el [README en inglés](README.md#credits).
 
