@@ -66,7 +66,7 @@ Tendero: ¡Bienvenido, guge!
 {end}
 @309
 {bb 06}{if 01 d09a 1 #310}{bb 07}{if 01 d09a 1 #311}{clr}<0c.08>¡Uy!
-Tú no tener dinero, gugege.
+A ti no alcanzarte, gugege.
 |¿Tú querer otra cosa, guge?
 (A: Sí  B: Salir){wait}
 {end}
@@ -208,9 +208,9 @@ Posadero: ¡Gigigi, bienvenido!
 {clr}<0c.08>¡Sin dinero no hay suerte, amigo!{wait}
 {end}
 @358
-Adivino Shooting:
+Adivino tirador:
 ¡BANG! ¡BANG!
-|¿Shooting por 30 ryo?
+|¿Tiro al blanco por 30 ryo?
 {choice 02}{goto #359}Yae{goto #360}Sasuke{goto #356}No{choose}
 @359
 {var 84 d097 30}{bb 02}{if 01 d09a 1 #357}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Let's go!
@@ -241,9 +241,9 @@ Adivino Shooting:
 ¡Ponte a trabajar, zo-na!{wait}
 {end}
 @365
-Adivino Shooting:
+Adivino tirador:
 ¡BOING! ¡BOI-OI-OING!
-|¿Shooting por 30 ryo, zo-na?
+|¿Jugar por 30 ryo, zo-na?
 {choice 02}{goto #366}Yae{goto #367}Sasuke{goto #363}No{choose}
 @366
 {var 84 d097 30}{bb 02}{if 01 d09a 1 #364}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡SHOOTING EN LA CASCADA,
@@ -259,7 +259,7 @@ GOOOOOOOOOOOO!{wait}
 {choice 02}{goto #369}Sí, por favor{goto #370}No, gracias{choose}
 @369
 {var 84 d097 25}{bb 02}{if 01 d09a 1 #371}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Ura, ura!
-¡Yo ver suerte, uraaa!
+¡Yo leer tu ventura, uraaa!
 |Ura, ura, ura, ura,
 ura, ura, ura, ura...
 |{blink<}¡Uraaaaaaa!{blink>}
@@ -274,9 +274,9 @@ ura, ura, ura, ura...
 ¡Ura, ura, dinero, ura!{wait}
 {end}
 @372
-Adivino Shooting:
+Adivino tirador:
 ¡Disparar, ura! ¡Disparar, ura!
-|¿Shooting por 30 ryo, ura?
+|¿Jugar por 30 ryo, ura?
 {choice 02}{goto #373}Yae{goto #374}Sasuke{goto #370}No{choose}
 @373
 {var 84 d097 30}{bb 02}{if 01 d09a 1 #371}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Ura! ¡Ura!
@@ -287,13 +287,13 @@ Adivino Shooting:
 ¡SHOOTING CIELO, ura!{wait}
 <0c.25><14.0c>{end}
 @375
-{ifset 0020 #379}Adivino: ¡Usagigigigiiin!
+{ifset 0020 #379}Adivino: ¡Conejijijín!
 |¿Tu suerte por 25 ryo, mimi?
 {choice 02}{goto #376}Sí, por favor{goto #377}No, gracias{choose}
 @376
 {var 84 d097 25}{bb 02}{if 01 d09a 1 #378}{var 84 d097 25}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Pues a escuchar tu suerte, mimiii!
-|Mimi, usa, mimimin,
-usa, mimimimiiin...
+|Oreja, conejo, orejín,
+conejo, orejijijín...
 |... ... ...
 |Como no eres Conejiano, no le entiendo bien, mimiii...
 |...¡Pero te voy a dar un consejo de la suerte, mimi!
@@ -309,9 +309,9 @@ usa, mimimimiiin...
 ¡¡No te alcanza, MIMI!!{wait}
 {end}
 @379
-Adivino Shooting:
-¡Mimi-shot! ¡BANG, BANG!
-|¿Shooting por 30 ryo, mimi?
+Adivino tirador:
+¡Disparorejas! ¡BANG, BANG!
+|¿Jugar por 30 ryo, mimi?
 {choice 02}{goto #380}Yae{goto #381}Sasuke{goto #377}No{choose}
 @380
 {var 84 d097 30}{bb 02}{if 01 d09a 1 #378}{var 84 d097 30}{bb 04}<0c.27>{var 84 d095 1e}{bb 01}{clr}¡Mimiiin!
@@ -325,7 +325,7 @@ Adivino Shooting:
 Biblioteca: ¡Los enemigos que vences se anotan en el libro!{wait}
 {goto #383}
 @383
-{clr}¿Ver [Wanted: los Malvados]?
+{clr}¿Ver [Galería de villanos]?
 {choice 02}{goto #384}¡A ver!{goto #385}No, gracias{choose}
 @385
 {clr}<0c.03>Vuelva pronto, por favor ♥{wait}
@@ -404,7 +404,7 @@ Feriante: ¡Pum, pum! ¡Has de reventar esos fuegos!{wait}
 ¡No te alcanza! ¡Has de traer más!{wait}
 {end}
 @422
-Feriante: ¡Adivina para dónde mira el gato que gira!{wait}
+Feriante: ¡A ver si aciertas hacia dónde mira el gato, caray!{wait}
 {goto #423}
 @423
 {clr}Neko Trompo: 10 ryo
@@ -547,7 +547,7 @@ Jefe Triple: ¡Aquí se pelea contra tres jefes!{wait}
 |¡Que comience la batalla!{wait}
 <0c.25><14.0e>{end}
 @471
-{clr}<0c.03>¡¡Prepara bien ese corazón y vuelve!!{wait}
+{clr}<0c.03>¡¡Vuelve cuando te armes de valor!!{wait}
 {end}
 @472
 {clr}¡¡Con esto, ya eres del club de los jefes!!{wait}

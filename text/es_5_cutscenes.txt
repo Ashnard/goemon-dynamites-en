@@ -60,8 +60,8 @@ Qué alien-dono tan descarado, de gozaru.
 ^la furia de Goemon y Ebisumaru llegó al tope...
 ^{end}
 @484
-{noskip}Goemon: ¡Rayos! ¡Esos gatos me la van a pagar!
-^Ebisumaru: Con la comida no se juega, ¿eeeh...?
+{noskip}Goemon: ¡Rayos! ¡Ese gato me las va a pagar!
+^Ebisumaru: ¡Da miedo un glotón con rencor, ¿eeeh?!
 {T90}{setf 001f}{end}
 @485
 {noskip}Dynamites: ¡Hmpf!

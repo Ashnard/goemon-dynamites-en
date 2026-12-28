@@ -208,7 +208,7 @@ JAJAJAJAJAJAJAJAJAJA!
 |<12.04>¡¡Por algo soy el Rey de la Conquista!!{wait}
 <12.00>{clr}<11.1e>Ebisumaru: ¡Ah, no! ¡Eso sí que no!
 |¡"Conquistar" los manjares de todo el país es la misión...
-|que en mi familia pasa de padre a hijo único!
+|que mi familia confía a un solo heredero por generación!
 |¡Eso sí no se lo perdono, fíjese!{wait}
 <11.1d>{clr}<12.01>Dynamites: ¡Ohooo!
 |O sea que me estás retando... ¡Qué divertido!
@@ -324,7 +324,7 @@ Adivina, adivinador: ¿qué cosa es una sola, pero siempre dice que son dos?
 |... ...
 |Ay, qué malo salió...{hold}{end}
 @83
-Se dice que los Maneki-neko tienen un súper poder milagroso...
+Se dice que los Maneki-neko tienen un superpoder milagroso...
 |que saca tu fuerza escondida.{hold}{end}
 @84
 ¡Ay, nooo! ¡Yo odio el fríooo!
@@ -403,8 +403,8 @@ El Planeta Conquista, el de Dynamites...
 |¡¿Y dónde tienen a Omitsu-chan, la reina de mi corazón?!{wait}
 <11.1d>{clr}<12.01>Hagane-chan: ¡Nya, nya, nya, nya!
 |Ya olvida a esa tal Omitsu...
-|¡Yo estoy mucho más linda, nya!
-|¡Ven, que te hago cariñitos con las garras, nyaaa!
+|¡Yo soy mucho más linda, nya!
+|¡Ya verás qué lindas son mis garras, nyaaa!
 |<0c.27>
 {blink<}¡Michi mecánico, HENSHIN!{blink>}
 {wait}<12.00>{end}
@@ -460,7 +460,7 @@ esperaran!!
 |{win 04 05 03 ff}¡MUAJAJAJAJA
 JAJAJAJAJA!
 |¡Mmm, bien! ¡¡Muy bien!!
-|¡Así me gusta...
+|¡Así me gusta!
 |¡¡Sí que vale la pena conquistarlos!!
 |Ya que me han divertido tanto...
 |les voy a mostrar mi verdadero poder...
@@ -507,7 +507,7 @@ Goemon...{hold}
 |<11.1e>Goemon: ¡O sea que todo es obra del tal Dynamites!
 |¡No hay tiempo que perder! ¡Vámonos volando al Pueblo Hagure de Oedo!{wait}
 <11.1d>{clr}<12.01>Ebisumaru: Goemon-han...
-|Pero antes, solo otros diez dangos...{wait}
+|Pero antes, solo diez brochetas más de dango...{wait}
 <12.00>{clr}<0b.14>¡Ya puedes cambiar entre Goemon y Ebisumaru!
 (¡Hazlo desde la pausa!)
 {var 84 d095 b4}{bb 01}<0b.06>{hold}{setf 001b}{end}
@@ -603,5 +603,5 @@ Goemon...{hold}
 {clr}<0c.08>No se pudo guardar...{wait}
 {end}
 @130
-{clr}<0c.03>Pues váyase con cuidado...{wait}
+{clr}<0c.03>Pues ve con cuidado...{wait}
 {end}

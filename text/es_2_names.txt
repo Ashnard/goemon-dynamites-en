@@ -1,5 +1,5 @@
 @132
-{c}Wanted: los Malvados
+{c}Galería de villanos
 
 {num10}:{num13}
 {num10}:{num13}
@@ -106,7 +106,7 @@ Tirador Hockey{end}
 @209
 Pez Frito Volador{end}
 @210
-Camarón Volador{end}
+Camarón Fritovador{end}
 @211
 Gólem de Hielo{end}
 @212
@@ -166,13 +166,13 @@ Michirex{end}
 @239
 Michisaurio{end}
 @240
-Totem-kun{end}
+Tótem-kun{end}
 @241
-Totem Tapa{end}
+Tótem Tapa{end}
 @242
-Totem Cuerpo{end}
+Tótem Cuerpo{end}
 @243
-Totem Base{end}
+Tótem Base{end}
 @244
 Michi Volador{end}
 @245

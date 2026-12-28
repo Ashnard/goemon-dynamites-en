@@ -5,7 +5,7 @@
 Traducción no oficial, hecha por fans, de *Ganbare Goemon: Seikūshi Dynamites Arawaru!!* (Konami, 2000).
 Está traducida directamente del japonés. La historia, los pueblos, las tiendas, los minijuegos, los menús, el final, los créditos y los textos dibujados como gráficos están en español.
 
-**Versión 1.0-rc3** (candidata a versión final) - [descarga el parche](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc3)
+**Versión 1.0-rc4** (candidata a versión final) - [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases)
 
 ## Capturas
 
@@ -25,11 +25,11 @@ Necesitas tu propia copia de la ROM japonesa:
 | CRC32 | `2EA8D9D4` |
 | SHA-1 | `fc44dd6ac4a91ab32dc7096a364406433b48b7d8` |
 
-1. Descarga `goemon_dynamites_es_v1.0-rc3.bps` de la [página de versiones](https://github.com/Ashnard/goemon-dynamites-en/releases/tag/v1.0-es-rc3).
+1. Si descargaste el ZIP, extrae el parche `goemon_dynamites_es_v1.0-rc4.bps`.
 2. Abre un programa para parches BPS, como Floating IPS (Flips) o RomPatcher.js.
 3. Elige el parche y tu ROM japonesa, y guarda el resultado como un archivo `.gbc` nuevo.
 
-La ROM ya parchada tiene el SHA-1 `2681e31645c6a482993ab084833034c8ec2b0498`.
+La ROM ya parchada tiene el SHA-1 `b7ed2e1f420278c8a7f12152c3674227bdd79f37`.
 
 Empieza una partida nueva o usa una partida guardada dentro del juego. No uses savestates de la versión japonesa ni de la inglesa.
 
