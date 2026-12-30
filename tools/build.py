@@ -13,8 +13,8 @@ TOK = re.compile(r'\{[^}]*\}|<[0-9a-f]{2}\.[0-9a-f]{2}>|\||\^|\n|.', re.S)
 
 LANG = mkfont.LANG
 # output file: title (language) (version); plain ASCII so flash carts and emulators can show it
-NAME = {'en': 'Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc5)',
-        'es': 'Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc5)'}[LANG]
+NAME = {'en': 'Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc6)',
+        'es': 'Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc6)'}[LANG]
 def load():
     """Messages of the language; what it does not define (number layouts, proper names) comes from the English files."""
     out = load_lang('en')

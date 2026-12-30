@@ -43,7 +43,7 @@ def stamp(im, x, y, rows, ink):
 
 
 # Three pixels per letter on shop badges and the shared halves of signs.
-SMALL = dict(A='25755', B='65656', C='34443', D='65556', E='74647', G='34553', I='72227', L='44447', M='57555',
+SMALL = dict(A='25755', B='65656', C='34443', D='65556', E='74647', F='74644', G='34553', I='72227', L='44447', M='57555',
              N='57775', O='75557', P='75644', R='75655', S='74317',
              T='72222', U='55557', W='55572', X='55255')
 
@@ -121,11 +121,19 @@ def apply(R, rom):
     word(im, 'HIT!', 3, 1, outline=1)
     put()
     # The entrance and exit share their right half.
-    labels = ('PASA','SALE') if ES else ('IN','OUT')
+    labels = ('PASA','SAL') if ES else ('IN','OUT')
     for start, label in ((0x2a,labels[0]), (0x32,labels[1])):
         im, d, put = panel(block(0x5f19), [start,start+2,0x2e,0x30,start+1,start+3,0x2f,0x31], 4)
-        d.rectangle((3,3,28,12), 1)
-        tiny(im,11 if ES else 10,5,label,3)
+        # Only the first 16 columns are unique to each sign.
+        d.rectangle((0,2,31,13),2)
+        d.rectangle((1,3,30,12),1)
+        d.line((1,1,30,1),3)
+        d.line((2,13,29,13),3)
+        if label == 'IN':
+            # Give the diagonal of N a fourth column at this size.
+            stamp(im,6,5,['###.#..#','.#..##.#','.#..##.#','.#..#.##','###.#..#'],3)
+        else:
+            tiny(im,9 if ES else 10,5,label,3)
         d.polygon([(22,4),(26,8),(22,11)],3)
         d.rectangle((19,7,23,8),3)
         put()
@@ -137,10 +145,10 @@ def apply(R, rom):
     im, d, put = panel(block(0x67a4), [8,7], 2)
     d.rectangle((2,3,13,7), 1)
     if ES:
-        for j, row in enumerate(('##  ###  ##', '# # # # #  ', '##  # #  # ', '#   # #   #')):
-            for i, c in enumerate(row):
-                if c == '#':
-                    im.putpixel((2+i, 4+j), 0)
+        tiny(im,8,3,'POS',3)
+    else:
+        # Complete the first two rows of the INN lettering on the lower tiles.
+        stamp(im,2,6,['#.#..#.#..#'] * 2,3)
     put()
     im, d, put = panel(block(0x6792), range(0x74,0x7c), 4)
     if ES:
@@ -185,6 +193,9 @@ def apply(R, rom):
     arcade(block, rom)
     games(block)
     fortune(block)
+    powerups(block)
+    extra_doors(block, rom)
+    dance_fan(block)
 
 
 def arcade(block, rom):
@@ -199,7 +210,7 @@ def arcade(block, rom):
     put()
     im, d, put = panel(block(0x6785), range(20,32), 6)
     d.rectangle((2,2,45,13),2)
-    word(im, 'LINK', 3, 4, 'RetroSans', bold=1)
+    word(im, 'LINK', 3, 4, 'RetroSans')
     put()
     im, d, put = panel(block(0x6773), list(range(113,103,-1))+[103,107], 6)
     d.rectangle((6,3,41,12),0)
@@ -213,13 +224,30 @@ def arcade(block, rom):
             word(im, c, (2,1,3,1,2)[j],4,x=8+7*j)
     put()
     # Miniature shop badges also flash in two palette variants inside.
-    labels = ('PUM','GIRA','COME','REMA','BAILA') if ES else ('POP','SPIN','EAT','ROW','DANCE')
+    labels = ('PUM' if ES else 'POP','spin','bowl','paddle','notes')
+    # The 14px badges flash in inverse colours. Keep the symbols monochrome.
+    icons = {
+        'spin': ('...#####....','..#######..#','.##.....####','##.......###',
+                 '##......####','............','............','####......##',
+                 '###.......##','####.....##.','#..#######..','....#####...'),
+        'bowl': ('..#..#..#...','.#..#..#....','..#..#..#...','............',
+                 '############','#..........#','.##########.','.##########.',
+                 '..########..','...######...','....####....','...######...'),
+        'paddle': ('.........#..','........###.','........####','.......##.#.',
+                   '......##....','.....##.....','..####......','.####.......',
+                   '#####.......','####........','###.........','.##.........'),
+        'notes': ('........####','...#########','...#########','...##.....##',
+                  '...##.....##','...##.....##','...##...####','...##..#####',
+                  '.####..####.','#####.......','####........','.##.........'),
+    }
     for i, label in enumerate(labels):
         def badge(buf, start, ink, bg):
             im, d, put = panel(buf, range(start,start+4), 2)
             d.rectangle((1,1,14,14),bg)
-            for y, line in ((2,label[:2]),(8,label[2:])) if len(label)>3 else ((5,label),):
-                tiny(im,8,y,line,ink)
+            if label in icons:
+                stamp(im,2,2,icons[label],ink)
+            else:
+                tiny(im,8,5,label,ink)
             put()
         original = block(0x6785)[64*i:64*i+64]
         badge(block(0x6785),4*i,1 if i<3 else 2,3)
@@ -235,7 +263,16 @@ def games(block):
     ids = [(block(0x4c13),i) for i in (26,27,37,38,39)] + [127,126,125] + list(range(123,115,-1))
     im, d, put = panel(block(0x4c01), ids, 8)
     d.rectangle((3,1,60,13),1)
-    word(im, 'GOAL!', 3, 2, 'NanoPlus', bold=1)
+    if ES:
+        # NanoPlus puts the inverted mark below the baseline. Match the
+        # closing mark within the eleven rows available above the rail.
+        m = mask('GOAL!', 'NanoPlus', bold=1)
+        assert m.size == (47,13)
+        m = m.crop((0,0,47,11))
+        m.paste(m.crop((44,0,47,11)).transpose(Image.Transpose.ROTATE_180), (0,0))
+        im.paste(3, ((im.width-m.width)//2,2), m)
+    else:
+        word(im, 'GOAL!', 3, 2, 'NanoPlus', bold=1)
     put()
     # Festival lanterns. The two colours share the central tile.
     bank = block(0x4d93)
@@ -251,34 +288,138 @@ def games(block):
 
 
 def fortune(block):
-    # Use the seer's crystal ball on both doors and a star on his hood.
-    for job, ids in ((0x6754,[126,125,118,117]), (0x67a4,[12,11,10,9])):
+    # Each town has its own storefront tiles. Snow uses pink at index 1.
+    for job, ids in ((0x6754,[126,125,118,117]), (0x67a4,[12,11,10,9]),
+                     (0x671c,[19,18,17,16]), (0x66fd,[7,6,5,4])):
         im, d, put = panel(block(job),ids,2)
-        d.rectangle((1,1,14,14),2)
+        bg = 1 if job == 0x671c else 2
+        d.rectangle((1,1,14,14),bg)
         d.ellipse((3,2,12,11),fill=3,outline=0)
-        d.line((5,5,6,4),2)
+        d.line((5,5,6,4),bg)
         d.rectangle((4,12,11,13),0)
         put()
-    im, d, put = panel(block(0x4277),[35],1)
-    for y in range(8):
-        for x in range(8):
-            if im.getpixel((x,y)) == 2:
-                im.putpixel((x,y),1)
-    stamp(im,0,1,['...#....','...#....','.#####..','..###...','..#.#...','.#...#..'],2)
-    put()
+    # The snow room has its own wall scrolls and a second pose of the seer.
+    for job in (0x4277,0x45be):
+        for tile in (35,52):
+            im, d, put = panel(block(job),[tile],1)
+            for y in range(8):
+                for x in range(8):
+                    if im.getpixel((x,y)) == 2:
+                        im.putpixel((x,y),1)
+            stamp(im,0,1,['...#....','...#....','.#####..','..###...','..#.#...','.#...#..'],2)
+            put()
+    for job in (0x4581,0x45d0):
+        for ids,ink,lines in (([22,21,14,13,7,6],2,('BUE','NA') if ES else ('GO','OD')),
+                              ([18,17,11,10,5,4],1,('MA','LA') if ES else ('BAD',))):
+            im,d,put=panel(block(job),ids,2)
+            d.rectangle((1,0,14,21),3)
+            for j,line in enumerate(lines):
+                y = 11-3*len(lines)+7*j
+                if line == 'GO':
+                    stamp(im,4,y,['.###.###','#....#.#','#.##.#.#','#..#.#.#','.###.###'],ink)
+                elif line == 'NA':
+                    stamp(im,4,y,['#..#..#.','##.#.#.#','#.##.###','#..#.#.#','#..#.#.#'],ink)
+                else:
+                    tiny(im,8,y,line,ink)
+            put()
     im, d, put = panel(block(0x4295), [57,56,55,49,48,47],3)
     d.rectangle((0,0,23,15),3)
-    word(im, 'BAD',0,4,bold=1)
+    word(im, 'BAD',0,4,bold=1)  # lang_es maps BAD to MALA.
     put()
     ids = [(block(0x4289),i) for i in (2,1,0)] + [52,51,50,42,41,40,32,31,30]
     im, d, put = panel(block(0x4295),ids,3)
     d.rectangle((0,0,23,31),3)
     if ES:
-        tiny(im,12,8,'BUENA',0)
-        tiny(im,12,19,'SUERTE',0)
+        # The game font needs 25 pixels for BUENA on a 24-pixel scroll.
+        stamp(im,1,12,[
+            '###..#..#.###.#..#..##.',
+            '#..#.#..#.#...#..#.#..#',
+            '#..#.#..#.#...##.#.#..#',
+            '###..#..#.###.##.#.####',
+            '#..#.#..#.#...#.##.#..#',
+            '#..#.#..#.#...#..#.#..#',
+            '###...##..###.#..#.#..#'],0)
     else:
-        word(im, 'GOOD',0,6)
-        word(im, 'LUCK',0,18)
+        word(im, 'GOOD',0,12)
+    put()
+
+
+def powerups(block):
+    # The fire emblem is the bottom right tile of Goemon's weapon icon.
+    im,d,put = panel(block(0x5c3d),[15],1)
+    d.rectangle((1,1,5,5),0)
+    stamp(im,1,1,['#####','##...','####.','##...','##...'],2)
+    put()
+    # Counter display and field pickup use different sprite sizes.
+    for job in (0x41a2,0x4364):
+        im,d,put = panel(block(job),[26,28,27,29],2)
+        d.rectangle((3,2,12,13),2)
+        stamp(im,5,2,['.#....','##....','.#.###','.#....','###...'],3)
+        tiny(im,8,9,'UP',3)
+        put()
+    for job in (0x47c5,0x480e,0x4944,0x4a74,0x5a4d,0x5c49):
+        im,d,put = panel(block(job),[4,5],1)
+        d.rectangle((1,2,6,14),2)
+        stamp(im,1,3,['.#....','##....','.#.###','.#....','###...'],3)
+        tiny(im,4,9,'UP',3)
+        put()
+
+
+def dance_fan(block):
+    # Left column of this 32px fan is positioned three pixels lower.
+    im,d,put = panel(block(0x4dd6),[0,2,4,6,1,3,5,7],4)
+    for x in range(5,27):
+        for y in range(7,15):
+            im.putpixel((x,y-3 if x<8 else y),3 if y<13 else 2)
+    if ES:
+        stamp(im,9,6,['.....##.......','....##........','..............',
+                      '##.####.#....#','...#....#....#','##.###..#....#',
+                      '##.#....#.....','##.####.####.#','##............'],1)
+    else:
+        stamp(im,8,7,['#.#.###.#...#.#','#.#..#..##.##.#','###..#..#.#.#.#',
+                      '#.#..#..#...#..','#.#.###.#...#.#'],1)
+    put()
+
+
+def extra_doors(block,rom):
+    # The two バ in サバイバル shared both halves. Reuse the left blank
+    # margin of FREE on its right to free two independent tiles for them.
+    assert rom[0xec996:0xec99e] == bytes.fromhex('575a65589a9dbb4c')
+    assert rom[0xecb96:0xecb9e] == bytes.fromhex('5467544f4e4d4e59')
+    rom[0xec999],rom[0xec99d] = 0x57,0x9a
+    rom[0xecb98],rom[0xecb9c] = 0x58,0x4c
+    a,b = block(0x63b8),block(0x63ca)
+    def board(ids):
+        im,d,put = panel(b,[(a,t-128) if t>=128 else t-70 for t in ids],len(ids)//2)
+        d.rectangle((0,3,im.width-1,12),2)
+        return im,put
+    im,put = board([0x57,0x5a,0x65,0x9a,0x9d,0xbb])
+    if ES:
+        stamp(im,8,5,['#..#.##..###.###','#..#.#.#.#.#.#..','#..#.##..##..##.',
+                      '#..#.#.#.#.#.#..','##.#.##..#.#.###'],0)
+    else:
+        tiny(im,16,5,'FREE',0)
+    put()
+    im,put = board([0x55,0x54,0x67,0x58,0x4f,0x51,0x50,0x4e,0x4d,0x4c,0x59,0x99])
+    if ES:
+        # Condense the two I's to leave a fourth column for the diagonal of N.
+        x = 0
+        for c in 'SUPERVIVENCIA':
+            if c == 'I':
+                stamp(im,x,5,['#']*5,0)
+                x += 2
+            elif c == 'N':
+                stamp(im,x,5,['#..#','##.#','#.##','#..#','#..#'],0)
+                x += 5
+            elif c == 'V':
+                stamp(im,x,5,['#.#']*4+['.#.'],0)
+                x += 4
+            else:
+                tiny(im,x+2,5,c,0)
+                x += 4
+        assert x-1 == im.width
+    else:
+        word(im,'SURVIVAL',0,4,bold=1)
     put()
 
 

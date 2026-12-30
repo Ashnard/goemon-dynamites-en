@@ -14,7 +14,7 @@ TEXT = {
     'Choose a game!': '¡Elige un juego!', 'Choose the same game!': '¡Elijan el mismo!',
     'FOE': 'ENE', 'OIL': 'ACE',
     'HIT': 'DALE', 'HERE': 'AQUÍ', 'SHAKE': 'AGITA', 'DOWN': 'BAJA', 'STOP': 'ALTO', 'SHOP': 'TIENDA',
-    'GOAL!': 'META!', 'BAD': 'MALA',
+    'GOAL!': '¡META!', 'BAD': 'MALA',
     'Pad:': 'Cruceta:', 'Button:': 'Botón:', 'fireworks': 'cohetes', 'Pad: move raft': 'Cruceta: mover balsa', 'Button: row!': 'Botón: ¡a remar!',
     'Left: pick left': 'Izq.: el izquierdo', 'Up/Dn: pick middle': 'Arr./Ab.: el de en medio', 'Right: pick right': 'Der.: el derecho',
     'Pad: mash it!!': 'Cruceta: ¡¡dale duro!!', 'Button: mash it!!': 'Botón: ¡¡dale duro!!',

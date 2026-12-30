@@ -1,6 +1,6 @@
 # Technical notes
 
-Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc5).gbc` and needs only Python 3 with Pillow. `python -X utf8 tools/build.py es` writes `build/Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc5).gbc`. The original is never modified.
+Build: `python -X utf8 tools/build.py` reads `rom.gbc`, writes `build/Ganbare Goemon - Galaxy Knight Dynamites Appears!! (Eng) (v1.0-rc6).gbc` and needs only Python 3 with Pillow. `python -X utf8 tools/build.py es` writes `build/Ganbare Goemon - El Caballero Galactico Dynamites Aparece! (Esp) (v1.0-rc6).gbc`. The original is never modified.
 
 **Text.** Message table `25:4000`, 497 entries of (bank, lo, hi). Shown by `call $36D2` (A = window type, BC = id).
 English scripts are in `text/en_*.txt`, names in `text/glossary.md`, control codes in `tools/script.py`.

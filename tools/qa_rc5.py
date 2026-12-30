@@ -242,10 +242,10 @@ def minigames():
     page('Towns and games')
 
 
-def main():
+def main(path=None, route=None):
     global core, states
     OUT.mkdir(exist_ok=True, parents=True)
-    states = read_states()
+    states = read_states() if route is None else {}
     core = c.CDLL(str(Path(sys.argv[1]).resolve()))
     core.retro_set_environment(environment)
     core.retro_set_video_refresh(video)
@@ -257,7 +257,8 @@ def main():
     core.retro_unserialize.restype = B
     core.retro_serialize.restype = B
     core.retro_init()
-    path, = Path('build').glob('*Eng*rc5*.gbc')
+    if path is None:
+        path, = Path('build').glob('*Eng*rc5*.gbc')
     data = path.read_bytes()
     print('ROM SHA-1', hashlib.sha1(data).hexdigest())
     buf = c.create_string_buffer(data)
@@ -265,6 +266,9 @@ def main():
     if not core.retro_load_game(c.byref(game)):
         raise RuntimeError('Could not load ROM')
     try:
+        if route is not None:
+            route()
+            return
         take('Cold boot',run(610))
         for i, state in states.items():
             load(state)

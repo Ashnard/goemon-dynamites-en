@@ -114,10 +114,16 @@ def paint_logo(T):
     D = word('DYNAMITES', 0, 0, MID, .64, .62, 3.0); w = max(x for x, y in D) + min(x for x, y in D) + 1; D = {(x + 88 - w // 2, y + 65) for x, y in D}
     put(grow(D, 1), night)
     put(D, lambda x, y: white if y < 70 or (x, y - 1) not in D and y < 74 else cyan if y < 74 or (y == 74 and x & 1) else pink)
-    # APPEARS!! on a gold burst
+    # Slanted gold pennant with a stepped lower shadow.
     sky4, _, red, gold = pals(TITLE_PAL)[4]
     m, w = ink('¡APARECE!' if ES else 'APPEARS!!', 0, 0, name='game', bold=1); X = 80 + (56 - w) // 2; m = {(x + X, y + 83) for x, y in m}
-    put(box(80, 80, 136, 94), black); put(box(81, 81, 135, 93), gold); put(m, red)
+    put(box(80, 80, 136, 96), sky4)
+    face = {(x, y) for y in range(81, 93)
+            for x in range(84 - (y-81)//4, 135 - (y-81)//4)}
+    put(grow(face, 1) | {(x, y+2) for x, y in face}, black)
+    put(face, gold)
+    put({(x, y) for x, y in face if y == 92 or (x-1,y) not in face}, red)
+    put(m, black)
     return done
 
 
@@ -487,7 +493,7 @@ def pictures(R):
         ImageDraw.Draw(s.im).rectangle((x, y, x + 12, y + 12), fill=3, outline=1); s.text(x, y + 3, t, 1, name='RetroSans', align='c', width=14)
     c = Screen(R, [0x4650]); c.fill(18, 54, 11, 13, 2); c.fill(34, 54, 11, 13, 2)
     c.text(18, 56, 'GA', 3, name='game', bold=0); c.text(35, 56, 'ME', 3, name='game', bold=0)
-    d = Screen(R, [0x469f]); d.fill(58, 51, 44, 10, 2); d.text(58, 52, 'LINK', 3, name='RetroSans', bold=1, gap=1, align='c', width=44)
+    d = Screen(R, [0x469f]); d.fill(58, 51, 44, 10, 2); d.text(58, 52, 'LINK', 3, name='RetroSans', gap=1, align='c', width=44)
     return [a, b, c, d]
 
 
